@@ -126,6 +126,8 @@ export default function ChatPanel({
   onRejectProposal,
   onFocusProposalOp,
   config = {},
+  focus = null,
+  onClearFocus,
   onActivity,
   disabled = false,
   disabledReason = null,
@@ -240,6 +242,7 @@ export default function ChatPanel({
         sessionId,
         autoApprove,
         config,
+        focus,
       );
       console.debug("chat completion reply:", res.reply);
       const assistantMsg = {
@@ -420,6 +423,22 @@ export default function ChatPanel({
         </div>
       )}
 
+      {focus && (
+        <div className="chat-focus-chip" title={focus.description || focus.structure || ""}>
+          <span className="chat-focus-label">Context:</span>
+          <span className="chat-focus-name">{focus.label}</span>
+          <span className="chat-focus-count">{focus.element_ids?.length ?? 0} elements</span>
+          <button
+            type="button"
+            className="chat-focus-clear"
+            onClick={onClearFocus}
+            aria-label="Ask about the whole diagram again"
+            title="Ask about the whole diagram again"
+          >
+            ×
+          </button>
+        </div>
+      )}
       <div className="chat-input-area">
         <textarea
           value={input}
@@ -427,7 +446,9 @@ export default function ChatPanel({
           onKeyDown={handleKeyDown}
           placeholder={disabled
             ? (disabledReason ?? "Chat is unavailable for this file.")
-            : "Ask for an improvement, repair, or explanation..."}
+            : focus
+              ? `Ask about "${focus.label}"...`
+              : "Ask for an improvement, repair, or explanation..."}
           rows={2}
           className="chat-textarea"
           disabled={disabled}

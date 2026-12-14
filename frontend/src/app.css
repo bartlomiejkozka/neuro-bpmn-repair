@@ -2633,3 +2633,634 @@ html, body, #root {
     border-left: none;
   }
 }
+
+/* ── event-log import ── */
+.diagram-action--busy {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+/* ── hierarchy tab (process-tree decomposition) ── */
+.hierarchy,
+.hierarchy-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--clr-surface);
+}
+
+.hierarchy-empty {
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-text-muted);
+}
+
+.hierarchy-body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.hierarchy-sidebar {
+  width: 290px;
+  min-width: 0;
+  max-width: calc(100% - 320px);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-right: 1px solid var(--clr-border);
+  background: var(--clr-sidebar);
+  overflow: hidden;
+}
+
+.hierarchy-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--clr-text-secondary);
+}
+
+.hierarchy-levels {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+
+.hierarchy-level {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 2px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-surface);
+  color: var(--clr-text-secondary);
+  font-family: var(--font-ui);
+  cursor: pointer;
+}
+
+.hierarchy-level:hover {
+  border-color: var(--clr-accent);
+}
+
+.hierarchy-level--active {
+  border-color: var(--clr-accent);
+  background: var(--clr-accent-subtle);
+  color: var(--clr-accent);
+}
+
+.hierarchy-level-num {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.hierarchy-level-label {
+  font-size: 9.5px;
+  font-weight: 600;
+}
+
+.hierarchy-hint,
+.hierarchy-muted {
+  font-size: 11.5px;
+  color: var(--clr-text-muted);
+}
+
+.hierarchy-tree {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 4px 0;
+  border: 1px solid var(--clr-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--clr-surface);
+}
+
+.hierarchy-node-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding-right: 6px;
+}
+
+.hierarchy-node-row--selected {
+  background: var(--clr-accent-subtle);
+}
+
+.hierarchy-node-toggle {
+  width: 18px;
+  flex-shrink: 0;
+  border: none;
+  background: none;
+  color: var(--clr-text-muted);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.hierarchy-node-label {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 4px;
+  border: none;
+  background: none;
+  color: var(--clr-text);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hierarchy-node-row--selected .hierarchy-node-label {
+  color: var(--clr-accent);
+  font-weight: 700;
+}
+
+.hierarchy-node-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hierarchy-node-count {
+  font-size: 10.5px;
+  color: var(--clr-text-muted);
+}
+
+.hierarchy-node-ai {
+  padding: 0 4px;
+  border-radius: var(--radius-sm);
+  background: var(--clr-info-bg);
+  color: var(--clr-info);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.hierarchy-op {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--clr-bg);
+  color: var(--clr-text-secondary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hierarchy-op--fallthrough {
+  background: var(--clr-warning-bg);
+  color: var(--clr-warning);
+}
+
+.hierarchy-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11.5px;
+  color: var(--clr-text-secondary);
+}
+
+.hierarchy-stats-warn {
+  color: var(--clr-warning);
+}
+
+.hierarchy-spinner {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--clr-border);
+  border-top-color: var(--clr-accent);
+  border-radius: 50%;
+  animation: hierarchy-spin 0.8s linear infinite;
+}
+
+@keyframes hierarchy-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hierarchy-main {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hierarchy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--clr-border-subtle);
+  flex-wrap: wrap;
+}
+
+.hierarchy-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.hierarchy-crumb {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 3px 6px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--clr-accent);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hierarchy-crumb:hover {
+  background: var(--clr-accent-subtle);
+}
+
+.hierarchy-crumb--current {
+  color: var(--clr-text);
+  cursor: default;
+}
+
+.hierarchy-crumb-sep {
+  color: var(--clr-text-muted);
+}
+
+.hierarchy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hierarchy-action {
+  padding: 5px 10px;
+  white-space: nowrap;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-surface);
+  color: var(--clr-text);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hierarchy-action:hover:not(:disabled) {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+}
+
+.hierarchy-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hierarchy-action--repair:hover:not(:disabled) {
+  border-color: var(--clr-error);
+  color: var(--clr-error);
+}
+
+.hierarchy-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--clr-border-subtle);
+  font-size: 13px;
+}
+
+.hierarchy-description {
+  flex-basis: 100%;
+  font-size: 12.5px;
+  color: var(--clr-text-secondary);
+}
+
+.hierarchy-canvas-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  outline: none;
+}
+
+.hierarchy-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.hierarchy-zoom {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hierarchy-zoom button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-surface);
+  color: var(--clr-text);
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.hierarchy-zoom button:hover {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+}
+
+.hierarchy-loading,
+.hierarchy-error {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 4px 10px;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+}
+
+.hierarchy-loading {
+  background: var(--clr-info-bg);
+  color: var(--clr-info);
+}
+
+.hierarchy-error {
+  background: var(--clr-error-bg);
+  color: var(--clr-error);
+}
+
+/* collapsed subprocesses are the drill-down targets */
+.hierarchy-subprocess {
+  cursor: pointer;
+}
+
+.hierarchy-subprocess .djs-visual > rect {
+  stroke: var(--clr-accent) !important;
+  stroke-width: 2px !important;
+  fill: var(--clr-accent-subtle) !important;
+}
+
+.hierarchy-subprocess:hover .djs-visual > rect {
+  stroke-width: 3px !important;
+}
+
+/* ── chat scoped to a subprocess ── */
+.chat-focus-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 12px 6px;
+  padding: 5px 8px;
+  border: 1px solid var(--clr-accent);
+  border-radius: var(--radius-md);
+  background: var(--clr-accent-subtle);
+  font-size: 12px;
+}
+
+.chat-focus-label {
+  color: var(--clr-text-secondary);
+  font-weight: 700;
+}
+
+.chat-focus-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--clr-accent);
+  font-weight: 700;
+}
+
+.chat-focus-count {
+  color: var(--clr-text-muted);
+}
+
+.chat-focus-clear {
+  border: none;
+  background: none;
+  color: var(--clr-text-secondary);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* drag handle between the subprocess panel and the diagram */
+.hierarchy-resizer {
+  flex: 0 0 6px;
+  margin-left: -3px;
+  margin-right: -3px;
+  position: relative;
+  z-index: 2;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.hierarchy-resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 2px;
+  width: 2px;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.hierarchy-resizer:hover::after,
+.hierarchy-resizer:focus-visible::after {
+  background: var(--clr-accent);
+}
+
+.hierarchy-resizer:focus-visible {
+  outline: none;
+}
+
+body.hierarchy-resizing {
+  cursor: col-resize;
+  user-select: none;
+}
+
+/* LLM naming notice: small, in the sidebar, details on demand */
+.hierarchy-notice {
+  flex-shrink: 0;
+  border: 1px solid var(--clr-warning-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-warning-bg);
+  color: var(--clr-warning);
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+.hierarchy-notice summary {
+  padding: 4px 8px;
+  cursor: pointer;
+  list-style-position: inside;
+}
+
+.hierarchy-notice p {
+  margin: 0;
+  padding: 0 8px 6px;
+  max-height: 120px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+
+.hierarchy-notice-retry {
+  margin: 0 8px 8px;
+  padding: 2px 8px;
+  border: 1px solid var(--clr-warning-border);
+  border-radius: var(--radius-sm, 4px);
+  background: var(--clr-surface);
+  color: var(--clr-warning);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.hierarchy-notice-retry:hover {
+  border-color: var(--clr-warning);
+}
+
+/* Import menu: BPMN model or event log (noise filter only applies to logs) */
+.import-menu {
+  position: relative;
+  display: inline-flex;
+}
+
+.import-menu-caret {
+  margin-left: 2px;
+  font-size: 10px;
+  opacity: 0.85;
+}
+
+.import-menu-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 40;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-surface);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.import-menu-item,
+.import-menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+}
+
+.import-menu-item {
+  cursor: pointer;
+  border-bottom: 1px solid var(--clr-border-subtle, var(--clr-border));
+}
+
+.import-menu-item:hover {
+  background: var(--clr-accent-subtle);
+}
+
+.import-menu-item-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--clr-text);
+}
+
+.import-menu-item-hint {
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--clr-text-secondary);
+}
+
+.import-menu-noise {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 6px 0 2px;
+}
+
+.import-menu-noise-label {
+  margin-right: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--clr-text);
+}
+
+.import-menu-noise-option {
+  min-width: 38px;
+  padding: 3px 8px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  background: var(--clr-surface);
+  color: var(--clr-text-secondary);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.import-menu-noise-option--active {
+  border-color: var(--clr-accent);
+  background: var(--clr-accent-subtle);
+  color: var(--clr-accent);
+}
+
+.import-menu-log-button {
+  align-self: flex-start;
+  margin-top: 6px;
+  min-height: 32px;
+  padding: 5px 12px;
+}
+
+/* why "Repair this subprocess" is unavailable, and issue counts in the tree */
+.hierarchy-action-hint {
+  margin-top: 4px;
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--clr-text-secondary);
+}
+
+.hierarchy-node-issues {
+  flex-shrink: 0;
+  min-width: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--clr-error);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}

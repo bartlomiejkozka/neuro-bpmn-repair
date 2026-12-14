@@ -35,6 +35,16 @@ class ChatMessage(BaseModel):
     content: str
 
 
+class ChatFocus(BaseModel):
+    """the subprocess the user is looking at in the Hierarchy tab"""
+
+    block_id: str
+    label: str
+    element_ids: list[str] = Field(default_factory=list)
+    description: str | None = None
+    structure: str | None = None
+
+
 class ChatResult(BaseModel):
     reply: str
     updated_diagram: BpmnDiagram | None = None
@@ -71,6 +81,7 @@ async def chat_diagram(
     session_id: str | None = None,
     config: ExperimentConfig | None = None,
     snapshot_changes: bool = True,
+    focus: ChatFocus | None = None,
 ) -> ChatResult:
     """run one conversational refinement turn and optionally snapshot diagram output"""
     system_prompt = render_prompt_template(_CHAT_PROMPT, config=config)
@@ -84,6 +95,8 @@ async def chat_diagram(
             f"Current diagram ({(config or ExperimentConfig()).ir_format}):\n"
             f"```{fence}\n{diagram_text}\n```\n\n"
         )
+    if diagram and focus and focus.element_ids:
+        context_prefix += focus_context(diagram, focus, config)
     if issues:
         issues_json = json.dumps(
             [
@@ -170,6 +183,42 @@ async def chat_diagram(
         updated_diagram=updated_diagram,
         rev_id=rev_id,
         session_id=new_session_id,
+    )
+
+
+def focus_context(
+    diagram: BpmnDiagram, focus: ChatFocus, config: ExperimentConfig | None
+) -> str:
+    """a block-scoped section so the model answers about the subprocess on screen
+
+    Analysing one block in isolation is sound for a valid decomposition
+    (van der Aalst 2013, Thm. 2): a behaviour problem of the whole model shows
+    up in the fragment that contains it.
+    """
+    from app.decomposition.fragment import block_element_ids, fragment_diagram
+    from app.decomposition.model_dfg import main_process
+
+    process = main_process(diagram)
+    members = block_element_ids(process, set(focus.element_ids)) | set(focus.element_ids)
+    fragment = fragment_diagram(diagram, process, members, "Focus")
+    fence = diagram_fence(config)
+    text = diagram_payload_text(fragment, config)
+    names = ", ".join(sorted(members))
+    lines = [
+        f'The user is viewing the subprocess "{focus.label}" in the hierarchy view.',
+        "Answer about this subprocess unless the user explicitly asks about the whole model.",
+        "When you change the diagram, change only these elements unless asked otherwise,",
+        "but still return the complete updated diagram.",
+        "In your prose, refer to tasks and gateways by their names or role, not by element ids.",
+    ]
+    if focus.description:
+        lines.append(f"Subprocess summary: {focus.description}")
+    if focus.structure:
+        lines.append(f"Process-tree structure of the subprocess: {focus.structure}")
+    lines.append(f"Element ids in the subprocess: {names}")
+    return (
+        "\n".join(lines)
+        + f"\nSubprocess fragment (start/end events added at its boundary):\n```{fence}\n{text}\n```\n\n"
     )
 
 

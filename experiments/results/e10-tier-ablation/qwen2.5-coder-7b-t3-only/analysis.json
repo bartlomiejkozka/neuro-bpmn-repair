@@ -1,0 +1,1023 @@
+{
+  "by_group": {
+    "disjoint_formal": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 1,
+      "errors_resolved_cases": 0,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 0,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.0,
+      "manual_review_cases": 0,
+      "mean_label_stability_rate": 1.0,
+      "mean_preservation_rate": 0.9952830188679245,
+      "new_deterministic_errors": 0,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 4
+    },
+    "disjoint_semantic": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 0,
+      "errors_resolved_cases": 1,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 0,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.0,
+      "manual_review_cases": 1,
+      "mean_label_stability_rate": 0.9810126582278481,
+      "mean_preservation_rate": 0.9810126582278481,
+      "new_deterministic_errors": 51,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 4
+    },
+    "disjoint_structural": {
+      "cases": 1,
+      "converged_cases": 0,
+      "errors": 1,
+      "errors_resolved_cases": 0,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 0,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.0,
+      "manual_review_cases": 0,
+      "mean_label_stability_rate": 1.0,
+      "mean_preservation_rate": 1.0,
+      "new_deterministic_errors": 0,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 2
+    },
+    "interacting_formal": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 0,
+      "errors_resolved_cases": 0,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 1,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.25,
+      "manual_review_cases": 0,
+      "mean_label_stability_rate": 0.9787234042553192,
+      "mean_preservation_rate": 0.9787234042553192,
+      "new_deterministic_errors": 1,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 4
+    },
+    "single_formal": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 0,
+      "errors_resolved_cases": 0,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 0,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.0,
+      "manual_review_cases": 0,
+      "mean_label_stability_rate": 0.9827586206896552,
+      "mean_preservation_rate": 0.9827586206896552,
+      "new_deterministic_errors": 1,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 2
+    },
+    "single_semantic": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 0,
+      "errors_resolved_cases": 1,
+      "final_complete_cases": 0,
+      "final_resolved": 0,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.0,
+      "first_complete_cases": 0,
+      "first_resolved": 0,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 0.0,
+      "manual_review_cases": 1,
+      "mean_label_stability_rate": 0.9827586206896552,
+      "mean_preservation_rate": 0.9655172413793103,
+      "new_deterministic_errors": 1,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 2
+    },
+    "single_structural": {
+      "cases": 2,
+      "converged_cases": 1,
+      "errors": 0,
+      "errors_resolved_cases": 0,
+      "final_complete_cases": 1,
+      "final_resolved": 1,
+      "final_safe_target_success_cases": 0,
+      "final_target_removal_rate": 0.5,
+      "first_complete_cases": 2,
+      "first_resolved": 2,
+      "first_safe_target_success_cases": 0,
+      "first_target_removal_rate": 1.0,
+      "manual_review_cases": 0,
+      "mean_label_stability_rate": 0.9895833333333333,
+      "mean_preservation_rate": 0.9895833333333333,
+      "new_deterministic_errors": 1,
+      "new_deterministic_warnings": 0,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "rolled_back_cases": 0,
+      "strict_preservation_cases": 1,
+      "targets": 2
+    }
+  },
+  "outcomes": [
+    {
+      "applied_ops": 2,
+      "case_id": "disjoint/F01+F02/18",
+      "converged": false,
+      "error": "ValueError: op[0] add_flow id 'SequenceFlow_61' already exists — use remove_node or add_flow to act on an existing element.",
+      "errors_resolved": false,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 0.9905660377358491,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "disjoint_formal",
+      "iterations": 1,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 106,
+      "preservation_rate": 0.9905660377358491,
+      "preserved_unchanged_elements": 105,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 2,
+      "remaining_warnings": 0,
+      "rolled_back": false,
+      "stop_reason": "proposal_ready",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 0,
+      "case_id": "disjoint/F04+F04/08",
+      "converged": true,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "disjoint_formal",
+      "iterations": 0,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 32,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 32,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 30,
+      "remaining_warnings": 0,
+      "rolled_back": false,
+      "stop_reason": "no_findings",
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 0,
+      "case_id": "disjoint/M01+M02/14",
+      "converged": true,
+      "error": null,
+      "errors_resolved": true,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": true,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "disjoint_semantic",
+      "iterations": 0,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 16,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 16,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 0,
+      "remaining_warnings": 0,
+      "rolled_back": false,
+      "stop_reason": "no_findings",
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 5,
+      "case_id": "disjoint/M01+M04/16",
+      "converged": false,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 35,
+      "first_preservation_rate": 0.9746835443037974,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "disjoint_semantic",
+      "iterations": 2,
+      "label_stability_rate": 0.9620253164556962,
+      "manual_review": "required",
+      "new_deterministic_error_signatures": [
+        [
+          "R007",
+          [
+            "ExclusiveGateway_1"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ExclusiveGateway_4"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ExclusiveGateway_5"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ExclusiveGateway_6"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ExclusiveGateway_7"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ParallelGateway_1"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ParallelGateway_3"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "ParallelGateway_4"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_1"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_10"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_13"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_14"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_15"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_19"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_24"
+          ]
+        ],
+        [
+          "R007",
+          [
+            "Task_5"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_1"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_2"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_3"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_4"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_5"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_6"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_7"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ExclusiveGateway_8"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_1"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_2"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_3"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_4"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_5"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "ParallelGateway_6"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_1"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_10"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_11"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_12"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_13"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_14"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_15"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_17"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_18"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_19"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_2"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_20"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_21"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_22"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_24"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_3"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_5"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_6"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_7"
+          ]
+        ],
+        [
+          "R008",
+          [
+            "Task_8"
+          ]
+        ],
+        [
+          "woflan:soundness",
+          []
+        ]
+      ],
+      "new_deterministic_errors": 51,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 79,
+      "preservation_rate": 0.9620253164556962,
+      "preserved_unchanged_elements": 76,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 54,
+      "remaining_warnings": 5,
+      "rolled_back": false,
+      "stop_reason": "iteration_budget",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 0,
+      "case_id": "disjoint/S03+S03/55",
+      "converged": null,
+      "error": "ValueError: op[0] add_flow id 'SequenceFlow_7' already exists — use remove_node or add_flow to act on an existing element.",
+      "errors_resolved": null,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": null,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "disjoint_structural",
+      "iterations": null,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 78,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 78,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 0,
+      "remaining_warnings": 0,
+      "rolled_back": false,
+      "stop_reason": null,
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 0,
+      "case_id": "interacting/F04+F04/05",
+      "converged": true,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "interacting_formal",
+      "iterations": 0,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 30,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 30,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 21,
+      "remaining_warnings": 1,
+      "rolled_back": false,
+      "stop_reason": "converged",
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 7,
+      "case_id": "interacting/F02+F04/10",
+      "converged": false,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 2,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 1,
+      "first_preservation_rate": 0.9574468085106383,
+      "first_resolved": 1,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "interacting_formal",
+      "iterations": 2,
+      "label_stability_rate": 0.9574468085106383,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [
+        [
+          "R007",
+          [
+            "EndEvent_2"
+          ]
+        ]
+      ],
+      "new_deterministic_errors": 1,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 47,
+      "preservation_rate": 0.9574468085106383,
+      "preserved_unchanged_elements": 45,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 27,
+      "remaining_warnings": 2,
+      "rolled_back": false,
+      "stop_reason": "iteration_budget",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 2,
+      "case_id": "single/F04/47",
+      "converged": true,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 1,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "single_formal",
+      "iterations": 1,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 56,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 56,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 8,
+      "remaining_warnings": 1,
+      "rolled_back": false,
+      "stop_reason": "converged",
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 7,
+      "case_id": "single/F01/13",
+      "converged": false,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 1,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 1,
+      "first_preservation_rate": 0.9655172413793104,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "single_formal",
+      "iterations": 2,
+      "label_stability_rate": 0.9655172413793104,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [
+        [
+          "woflan:soundness",
+          [
+            "EndEvent_1",
+            "ExclusiveGateway_1",
+            "ExclusiveGateway_2",
+            "ExclusiveGateway_4",
+            "SequenceFlow_14",
+            "SequenceFlow_8",
+            "StartEvent_1",
+            "Task_1",
+            "Task_3",
+            "Task_4",
+            "Task_5",
+            "Task_6",
+            "Task_7",
+            "Task_9"
+          ]
+        ]
+      ],
+      "new_deterministic_errors": 1,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 29,
+      "preservation_rate": 0.9655172413793104,
+      "preserved_unchanged_elements": 28,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 4,
+      "remaining_warnings": 3,
+      "rolled_back": false,
+      "stop_reason": "iteration_budget",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 6,
+      "case_id": "single/M04/15",
+      "converged": false,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 1,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 2,
+      "first_preservation_rate": 0.9310344827586207,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "single_semantic",
+      "iterations": 2,
+      "label_stability_rate": 0.9655172413793104,
+      "manual_review": "required",
+      "new_deterministic_error_signatures": [
+        [
+          "woflan:soundness",
+          [
+            "SequenceFlow_10",
+            "SequenceFlow_11",
+            "Task_1",
+            "Task_8"
+          ]
+        ]
+      ],
+      "new_deterministic_errors": 1,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 29,
+      "preservation_rate": 0.9310344827586207,
+      "preserved_unchanged_elements": 27,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 4,
+      "remaining_warnings": 2,
+      "rolled_back": false,
+      "stop_reason": "iteration_budget",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 0,
+      "case_id": "single/M02/01",
+      "converged": true,
+      "error": null,
+      "errors_resolved": true,
+      "expected_targets": 1,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": false,
+      "first_errors_resolved": true,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 0,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "single_semantic",
+      "iterations": 0,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 27,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 27,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 0,
+      "remaining_warnings": 1,
+      "rolled_back": false,
+      "stop_reason": "converged",
+      "strict_unrelated_preservation": true
+    },
+    {
+      "applied_ops": 7,
+      "case_id": "single/S01/09",
+      "converged": false,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 1,
+      "final_complete": false,
+      "final_resolved": 0,
+      "final_safe_target_success": false,
+      "first_complete": true,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 0,
+      "first_preservation_rate": 0.9791666666666666,
+      "first_resolved": 1,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": false,
+      "group": "single_structural",
+      "iterations": 2,
+      "label_stability_rate": 0.9791666666666666,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [],
+      "new_deterministic_errors": 0,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 48,
+      "preservation_rate": 0.9791666666666666,
+      "preserved_unchanged_elements": 47,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 5,
+      "remaining_warnings": 3,
+      "rolled_back": false,
+      "stop_reason": "iteration_budget",
+      "strict_unrelated_preservation": false
+    },
+    {
+      "applied_ops": 2,
+      "case_id": "single/S03/55",
+      "converged": true,
+      "error": null,
+      "errors_resolved": false,
+      "expected_targets": 1,
+      "final_complete": true,
+      "final_resolved": 1,
+      "final_safe_target_success": false,
+      "first_complete": true,
+      "first_errors_resolved": false,
+      "first_new_deterministic_errors": 1,
+      "first_preservation_rate": 1.0,
+      "first_resolved": 1,
+      "first_safe_target_success": false,
+      "first_strict_unrelated_preservation": true,
+      "group": "single_structural",
+      "iterations": 1,
+      "label_stability_rate": 1.0,
+      "manual_review": "not_required",
+      "new_deterministic_error_signatures": [
+        [
+          "woflan:soundness",
+          []
+        ]
+      ],
+      "new_deterministic_errors": 1,
+      "new_deterministic_warning_signatures": [],
+      "new_deterministic_warnings": 0,
+      "preservation_eligible_elements": 79,
+      "preservation_rate": 1.0,
+      "preserved_unchanged_elements": 79,
+      "regression_issues": 0,
+      "rejected_ops": 0,
+      "remaining_errors": 39,
+      "remaining_warnings": 0,
+      "rolled_back": false,
+      "stop_reason": "converged",
+      "strict_unrelated_preservation": true
+    }
+  ],
+  "overall": {
+    "cases": 13,
+    "converged_cases": 6,
+    "errors": 2,
+    "errors_resolved_cases": 2,
+    "final_complete_cases": 1,
+    "final_resolved": 1,
+    "final_safe_target_success_cases": 0,
+    "final_target_removal_rate": 0.05,
+    "first_complete_cases": 2,
+    "first_resolved": 3,
+    "first_safe_target_success_cases": 0,
+    "first_target_removal_rate": 0.15,
+    "manual_review_cases": 2,
+    "mean_label_stability_rate": 0.9868979441839709,
+    "mean_preservation_rate": 0.983519734885137,
+    "new_deterministic_errors": 55,
+    "new_deterministic_warnings": 0,
+    "regression_issues": 0,
+    "rejected_ops": 0,
+    "rolled_back_cases": 0,
+    "strict_preservation_cases": 7,
+    "targets": 20
+  },
+  "policy": {
+    "new_errors": "new tier1/woflan error signatures only; LLM-only extras remain unadjudicated",
+    "preservation": "exact IR equality for pre-existing elements outside the injected footprint",
+    "target_resolution": "absence of a post-repair category+anchor match",
+    "unmatched_findings": "unadjudicated, not automatic new errors"
+  },
+  "schema_version": "e7-analysis-v1",
+  "unavailable_groups": [
+    "interacting_structural"
+  ]
+}

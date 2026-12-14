@@ -433,3 +433,17 @@ def test_cli_version_reads_one_line_without_starting_a_model(monkeypatch):
     monkeypatch.setattr(cli.subprocess, "run", lambda *args, **kwargs: result)
 
     assert cli.cli_version("codex") == "codex-cli 1.2.3"
+
+
+def test_claude_cli_environment_drops_api_keys(monkeypatch):
+    """a key exported for the `anthropic` provider must not override the CLI's own login"""
+    from app.llm.providers.claude_cli import _controlled_environment
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-test")
+    monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", "token")
+    monkeypatch.delenv("CLAUDE_CLI_USE_API_KEY", raising=False)
+    env = _controlled_environment("low")
+    assert "ANTHROPIC_API_KEY" not in env and "ANTHROPIC_AUTH_TOKEN" not in env
+
+    monkeypatch.setenv("CLAUDE_CLI_USE_API_KEY", "1")
+    assert _controlled_environment("low")["ANTHROPIC_API_KEY"] == "sk-test"

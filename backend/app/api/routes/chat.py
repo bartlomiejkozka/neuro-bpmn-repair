@@ -11,7 +11,7 @@ from app.llm.router import TaskType, resolve_model
 from app.llm.tracing import LlmTrace, get_traces, reset_trace_context, start_trace_context
 from app.model.schema import BpmnDiagram
 from app.services.chat import ChatMessage as ServiceChatMessage
-from app.services.chat import ChatResult, chat_diagram, chat_prompt_path
+from app.services.chat import ChatFocus, ChatResult, chat_diagram, chat_prompt_path
 from app.validation.rules import ValidationIssue
 from app.validation.rules import RULES_VERSION
 
@@ -29,6 +29,8 @@ class ChatRequest(BaseModel):
     session_id: str | None = None  # when provided, diagram changes are snapshotted
     snapshot_changes: bool = True
     config: ExperimentConfig = Field(default_factory=ExperimentConfig)
+    # set when the user asks about one subprocess from the Hierarchy tab
+    focus: ChatFocus | None = None
 
 
 class ChatResponse(ChatResult):
@@ -56,6 +58,7 @@ async def chat(req: ChatRequest) -> ChatResponse | JSONResponse:
             session_id=req.session_id,
             config=req.config,
             snapshot_changes=req.snapshot_changes,
+            focus=req.focus,
         )
     except Exception as exc:
         traces = get_traces()

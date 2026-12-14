@@ -49,3 +49,4 @@ asyncio_mode = "auto"
 testpaths = ["backend/tests", "evaluation/tests"]
 # the generator lives outside backend/ and imports app.*, so both roots are needed
 pythonpath = ["backend", "."]
+markers = ["llm: calls a real, locally installed LLM (e.g. the Claude Code CLI)"]

@@ -148,7 +148,7 @@ bpmn-refine repair data/rule_cases/R000_valid_baseline.bpmn --json
 bpmn-refine batch-validate data/rule_cases --recursive --format json --out /tmp/results.json
 ```
 
-## Documentation
+## DocumentationPma
 
 | Document | Description |
 |---|---|
@@ -173,3 +173,4 @@ This project is licensed under the **GNU Affero General Public License version 3
 - Modifications and extensions (`neuro-bpmn-repair`): Copyright (C) 2026-2027 Bartłomiej Kózka.
 
 See the full [LICENSE](LICENSE) file for complete terms and [LICENSING.md](LICENSING.md) for scope and third-party notices. The derived evaluation dataset retains its separate [source attribution and license](data/eval/v1.0/ATTRIBUTION.md).
+Pm

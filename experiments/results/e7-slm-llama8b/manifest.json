@@ -1,0 +1,45 @@
+{
+  "app_commit": "49e3291",
+  "completed": 13,
+  "concurrency": 1,
+  "config": {
+    "experiment_id": null,
+    "include_formal_evidence": true,
+    "include_reference_description": true,
+    "include_semantic_projection": true,
+    "ir_format": "compact_json",
+    "llm_validation_scope": "holistic",
+    "max_repair_iters": 2,
+    "model_override": "llama3.1:8b",
+    "model_tier": "custom",
+    "notes": null,
+    "provider_override": "ollama",
+    "reasoning_effort": null,
+    "repair_loop_policy": null,
+    "repair_mode": "atomic",
+    "seed": null,
+    "temperature": 0.0,
+    "tiers_enabled": {
+      "t1": true,
+      "t2": true,
+      "t3": true
+    }
+  },
+  "config_hash": "ab0e54319ee2",
+  "executed_this_run": 13,
+  "experiment_id": "e7-repair",
+  "failed": 4,
+  "mock": false,
+  "planned": 13,
+  "selection_hash": "fa92359ce221",
+  "selection_path": "experiments/specs/runs/e7-repair-selection.json",
+  "usage": {
+    "cached_input_tokens": 91667,
+    "calls": 57,
+    "calls_missing_usage": 0,
+    "input_tokens": 228848,
+    "output_tokens": 37915,
+    "reasoning_tokens": 0,
+    "total_tokens": 266763
+  }
+}

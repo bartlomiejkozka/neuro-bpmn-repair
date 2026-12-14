@@ -10,6 +10,7 @@ fixtures and from the locally fetched source corpus.
 | `import_cases/` | Parser and unsupported-input regression fixtures | yes |
 | `rule_cases/` | Broken/fixed examples for Tier 1 rules | yes |
 | `test_cases/` | Integration and demonstration fixtures, including the Chapter 6 walkthrough | yes |
+| `logs/` | Demo event logs (XES.gz + CSV) simulated from sound seed models; see [`logs/INFO.md`](logs/INFO.md) | yes |
 | `pmo-dataset/` | Source corpus fetched from Zenodo | only provenance files |
 
 The evaluation runner reads `eval/`; quantitative results must not be computed

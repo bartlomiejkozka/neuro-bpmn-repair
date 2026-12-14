@@ -1,0 +1,334 @@
+\documentclass{beamer}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit}
+
+\usetheme{AGH}
+
+\title{Targeted BPMN Repair with Local SLMs}
+\subtitle{Research Pitch \\ Computational Intelligence Classes}
+\author{Bartłomiej Kózka}
+\institute{Faculty of Computer Science and Intelligent Systems}
+\date{\today}
+
+\begin{document}
+
+\titleframe[en]
+
+% Slide 1: Motivation & Candidate Ideas (Points 01 & 02)
+\begin{frame}\frametitle{Candidate Ideas}\framesubtitle{}
+    \textbf{Candidate Ideas Considered:}
+    \begin{itemize}
+        \item \textit{\textbf{Idea A:}} \textbf{Closed-loop neurosymbolic repair using local SLMs backed by deterministic rules and formal Petri-net verification.}
+    \end{itemize}
+    \vspace{1cm}
+    \textbf{Why this idea:}
+    \begin{itemize}
+        \item Confidential operational data
+    \end{itemize}
+
+\end{frame}
+
+% Slide 2: Research Question & Hypothesis (Point 02)
+\begin{frame}\frametitle{Research Question \& Hypothesis}\framesubtitle{}
+    \textbf{Research Question:}
+    \begin{quote}
+        To what extent can deterministic rule verification and Petri-net soundness feedback bridge the performance gap between local Small Language Models (SLMs) and commercial frontier LLMs in targeted BPMN repair?
+    \end{quote}
+    \vspace{0.3cm}
+    \textbf{Hypothesis:}
+    \begin{itemize}
+        \item SLMs underperform LLMs
+        \item Formal verification closes the gap between SLMs and LLMs
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Direct Course Questions Addressed}\framesubtitle{}
+
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/image3.png}
+    \includegraphics[width=0.9\textwidth]{images/image.png}
+\end{frame}
+
+
+\begin{frame}\frametitle{Anchor Paper \& Candidate Data}\framesubtitle{}
+    \textbf{Anchor Paper:}
+    \begin{itemize}
+        \item \href{https://www.alessandroberti.it/new_papers/2026_Berti_PMLLMBenchmark3.pdf}{\textit{PM-LLM-Benchmark 3.0: Harder Process Mining Challenges for Capable Language Models}} (2026) by Alessandro Berti , Humam Kourani , and Wil M.P. van der Aalst
+    \end{itemize}
+
+    \vspace{1cm}
+    \textbf{Candidate Datasets:}
+    \begin{itemize}
+        \item Synthetic test corpus
+        \item BPI Challenges - Real-world business process models
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Anchor Paper \& Candidate Data}\framesubtitle{}
+
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/image1.png}
+    \includegraphics[width=0.9\textwidth]{images/image2.png}
+\end{frame}
+
+% Slide 4: Baseline, Comparators & Metrics (Point 04)
+\begin{frame}\frametitle{Baseline, Comparators \& Metrics}\framesubtitle{}
+    \begin{itemize}
+        \item \textbf{Baseline:} Commercial frontier LLM (e.g., Gemini 3.8 Flash).
+        \item \textbf{Primary comparator:} Local SLM (e.g., Qwen-2.5-Coder-7B).
+    \end{itemize}
+
+    \vspace{0.3cm}
+    \textbf{Evaluation Metrics:}
+    \begin{itemize}
+        \item \textbf{Syntactic Validity:} Proportion of outputs producing well-formed, parsable BPMN (XML/JSON IR).
+        \item \textbf{Formal Soundness Rate:} Proportion of repaired models free of Petri-net deadlocks and livelocks.
+        \item \textbf{Repair Precision / Fitness:} Reduction in structural defects and log alignment fitness.
+        \item \textbf{Efficiency:} Inference latency and token footprint across local vs. cloud execution.
+    \end{itemize}
+\end{frame}
+
+
+% Slide 5: Compute, Risks & Fallback Strategy (Point 05)
+\begin{frame}\frametitle{Compute, Risks \& Fallback Strategy}\framesubtitle{}
+    \textbf{Resources:} Apple Silicon (48\,GB Unified Memory, 20-core GPU).
+
+    \vspace{1cm}
+    \textbf{Risk \& Fallback:}
+    \begin{itemize}
+        \item \textbf{Primary Risk:} A standalone 3B--7B SLM lacks reasoning capacity for monolithic graph repair, producing structural hallucinations or corrupting valid paths.
+        \item \textbf{Fallback Strategy:} Decompose monolithic repair into a \textbf{multi-agent SLM pipeline} with specialized, single-task agents: Diagnosis --> Planning --> Patching.
+    \end{itemize}
+\end{frame}
+
+% Slide 6: Project Milestones (Point 06)
+\begin{frame}\frametitle{Milestones}\framesubtitle{}
+    \begin{itemize}
+        \item \textbf{Class 3:} Finalize BPMN repair evaluation protocol.
+        \item \textbf{Class 4:} Benchmark standalone SLMs and LLMs.
+        \item \textbf{Class 5:} Test closed-loop Petri-net verifier feedback.
+        \item \textbf{Class 6:} Conduct ablation on rule tiers.
+        \item \textbf{Class 7:} Submit findings and final report.
+    \end{itemize}
+\end{frame}
+
+% =====================================================================
+% Milestone 3: Literature -> Protocol
+% =====================================================================
+
+\begin{frame}\frametitle{Literature}\framesubtitle{Milestone 3}
+    \begin{itemize}
+        \item \textbf{Berti, Kourani, van der Aalst (2026)} -- \textit{PM-LLM-Benchmark 3.0}
+        \begin{itemize}
+            \item 56 open-ended process-mining tasks, 8 categories (incl.\ formal model repair); 86 LLMs scored by an LLM judge
+            \item[$\rightarrow$] Anchor; we score deterministically instead
+        \end{itemize}
+        \vspace{0.2cm}
+        \item \textbf{Licardo, Tanković, Etinger (2025)} -- \textit{BPMN Assistant}
+        \begin{itemize}
+            \item JSON IR + atomic edit operations; beats direct XML editing
+            \item[$\rightarrow$] Repair mechanism this system builds on
+        \end{itemize}
+        \vspace{0.2cm}
+        \item \textbf{Kourani et al.\ (2024)} -- \textit{Evaluating LLMs on Business Process Modeling}
+        \begin{itemize}
+            \item Text $\rightarrow$ process model; 16 LLMs, 20 processes; scored by conformance checking
+            \item[$\rightarrow$] Deterministic scoring + error-feedback loop
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Hypotheses}\framesubtitle{Milestone 3}
+    \textbf{Research Question:}
+    \begin{quote}
+        Can formal verification feedback bridge the gap between local SLMs and frontier LLMs in targeted BPMN repair?
+    \end{quote}
+    \vspace{0.3cm}
+    \begin{itemize}
+        \item \textbf{H1:} SLMs remove fewer injected defects than LLMs
+        \item \textbf{H2:} Formal evidence helps SLMs more than LLMs \\
+              {\small (gap with evidence $<$ gap without)}
+        \item \textbf{H3:} SLMs fail the structured output format more often
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Data \& Splits}\framesubtitle{Milestone 3}
+    \textbf{Corpus:} PMo Dataset (Brissard et al., 2025)
+    \begin{itemize}
+        \item 55 expert BPMN models + English process descriptions
+        \item 43 clean \textit{seeds} (12 excluded: lossy import, unsound)
+    \end{itemize}
+    \vspace{0.2cm}
+    \textbf{Benchmark v1.0:} defects injected into seeds
+    \begin{itemize}
+        \item 14 operators: Structural (3), Soundness (4), Semantic (7)
+        \item 548 variants: 425 single, 80 disjoint pairs, 43 interacting pairs
+        \item Ground truth fixed at construction (finding, elements, repair)
+    \end{itemize}
+    \vspace{0.2cm}
+    \textbf{Splits:} no training $\rightarrow$ no train/test
+    \begin{itemize}
+        \item Frozen, paired panels: every model sees the same cases
+        \item Repair panel: 13 cases, 20 injected targets
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Metrics}\framesubtitle{Milestone 3}
+    \small
+    \begin{tabular}{@{}p{0.33\textwidth}p{0.6\textwidth}@{}}
+        \toprule
+        \textbf{Metric} & \textbf{What it measures} \\
+        \midrule
+        Target removal & Injected defects gone on repaired diagram \\
+        Clean repair & All defects gone, no new T1/T2 error \\
+        Preservation & Untouched elements stay unchanged \\
+        Format compliance & Output is a valid, applicable edit plan \\
+        Model share of repair & Model edits vs.\ rule quick-fixes \\
+        Efficiency & Latency per repair, tokens in/out \\
+        \bottomrule
+    \end{tabular}
+    \vspace{0.4cm}
+
+    \normalsize
+    \begin{itemize}
+        \item Deterministic scoring against ground truth -- no LLM judge
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Comparison Plan}\framesubtitle{Milestone 3}
+    \begin{center}
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        & \textbf{Evidence ON} & \textbf{Evidence OFF} \\
+        \midrule
+        LLM: Claude Sonnet 5 & \checkmark & \checkmark \\
+        SLM: Qwen2.5-Coder 7B & \checkmark & \checkmark \\
+        SLM: Llama 3.1 8B & \checkmark & \checkmark \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    \vspace{0.3cm}
+    \begin{itemize}
+        \item Only the model changes -- same cases, prompts, IR, loop
+        \item Evidence OFF: no Tier 1/2 output -- diagram + description only
+        \item Paired comparison per case; repeats for variance
+        \item Later: event-log conformance evidence as extra condition
+    \end{itemize}
+\end{frame}
+
+% =====================================================================
+% Milestone 4: Baseline & data check
+% =====================================================================
+
+\begin{frame}\frametitle{Working Baseline}\framesubtitle{Milestone 4}
+    \textbf{Closed-loop pipeline} (existing application):
+    \begin{center}
+        Validate \;$\rightarrow$\; Repair \;$\rightarrow$\; Re-validate
+    \end{center}
+    \begin{itemize}
+        \item \textbf{T1} -- deterministic BPMN rules
+        \item \textbf{T2} -- Petri-net soundness (PM4Py Woflan)
+        \item \textbf{T3} -- semantic check vs.\ description (language model)
+        \item \textbf{Repair} -- atomic edits; regressions rejected
+    \end{itemize}
+    \vspace{0.2cm}
+    \textbf{Model access:}
+    \begin{itemize}
+        \item LLM -- Claude Code CLI \quad SLM -- Ollama (local, Apple Silicon)
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Data Check -- Example Case}\framesubtitle{Milestone 4 -- seed 13: customer complaint process (fragment)}
+    \centering
+    \resizebox{\textwidth}{!}{%
+    \begin{tikzpicture}[
+        >={Stealth[length=2mm]}, font=\footnotesize,
+        task/.style={draw, rounded corners=2pt, minimum width=2.2cm, minimum height=0.9cm, align=center, text width=2.1cm, fill=gray!8},
+        gw/.style={draw, diamond, aspect=1, inner sep=0pt, minimum size=0.75cm, fill=white},
+        bad/.style={draw=red, very thick, fill=red!12},
+        flow/.style={->, thick}
+    ]
+        \node[task] (review) at (0,0) {Review complaint details};
+        \node[gw] (split) at (2.0,0) {$\times$};
+        \node[task] (approve) at (4.2,1.0) {Approve and notify};
+        \node[task] (reimb) at (6.8,1.0) {Process reimbursement};
+        \node[task] (reject) at (4.2,-1.0) {Reject and notify};
+        \node[gw, bad] (merge) at (8.8,0) {\textbf{\Large +}};
+        \node[task] (resolve) at (10.9,0) {Resolve complaint};
+
+        \draw[flow] (review) -- (split);
+        \draw[flow] (split) |- node[pos=0.8, above]{\tiny approved} (approve);
+        \draw[flow] (split) |- node[pos=0.8, below]{\tiny rejected} (reject);
+        \draw[flow] (approve) -- (reimb);
+        \draw[flow] (reimb) -| (merge);
+        \draw[flow] (reject) -| (merge);
+        \draw[flow] (merge) -- (resolve);
+
+        \node[red, align=center, font=\footnotesize\bfseries] (lab) at (8.8,-1.9) {injected: XOR merge $\rightarrow$ AND join\\ \tiny(\texttt{ExclusiveGateway\_3})};
+        \draw[red, thick, ->] (lab) -- (merge);
+    \end{tikzpicture}}
+    \vspace{0.15cm}
+    \begin{itemize}\small
+        \item \textbf{F01:} XOR split closed with an AND join
+        \item \textbf{Expected finding:} deadlock (AND waits for both branches)
+        \item \textbf{Ground-truth repair:} change the gateway back to exclusive
+        \item \textbf{Audit:} files hashed; every inverse repair restores its seed
+    \end{itemize}
+\end{frame}
+
+\begin{frame}\frametitle{Results: Claude Code vs.\ Local SLMs}\framesubtitle{Milestone 4 -- Tier 1+2 output ON vs.\ OFF, 13 cases / 20 targets}
+    \small
+    \begin{center}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        & \textbf{Targets removed} & \textbf{Clean repair} & \textbf{Invalid plan} \\
+        & ON $\rightarrow$ OFF & ON $\rightarrow$ OFF & ON $\rightarrow$ OFF \\
+        \midrule
+        Claude Sonnet 5 & 17/20 $\rightarrow$ 15/20 & 8/13 $\rightarrow$ 7/13 & 0 $\rightarrow$ 0 \\
+        Qwen2.5-Coder 7B & 9/20 $\rightarrow$ \textbf{1/20} & 2/13 $\rightarrow$ \textbf{0/13} & 1 $\rightarrow$ 2 \\
+        Llama 3.1 8B & 7/20 $\rightarrow$ \textbf{0/20} & 2/13 $\rightarrow$ \textbf{0/13} & 4 $\rightarrow$ 9 \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+    \vspace{0.05cm}
+    \footnotesize
+    \begin{itemize}
+        \item \textbf{Targets removed:} injected defect gone on the repaired diagram
+        \item \textbf{Clean repair:} all defects gone \textit{and} no new Tier 1/2 error
+        \item \textbf{OFF:} model sees only the broken diagram + description
+        \item Claude barely affected; SLMs collapse without tool output
+    \end{itemize}
+    {\tiny Invalid plan = edit plan that could not be applied (cases of 13). SLM ON runs received frozen E6 findings; Claude ran end-to-end. Single run, $n=13$.}
+\end{frame}
+
+% Efficiency slide, disabled (kept for later use)
+% \begin{frame}\frametitle{Efficiency: Cloud LLM vs.\ Local SLM}\framesubtitle{Milestone 4 -- 13 cases, calls run sequentially}
+%     \small
+%     \begin{center}
+%     \begin{tabular}{@{}lcc@{}}
+%         \toprule
+%         & \textbf{Latency / call (s)} & \textbf{Calls / case} \\
+%         & ON / OFF & ON / OFF \\
+%         \midrule
+%         Claude Sonnet 5 & 35 / 34 & 5.0 / 5.0 \\
+%         Qwen2.5-Coder 7B & 15 / 14 & 4.2 / 4.0 \\
+%         Llama 3.1 8B & 16 / 12 & 4.4 / 4.5 \\
+%         \bottomrule
+%     \end{tabular}
+%     \end{center}
+%     \vspace{0.05cm}
+%     \footnotesize
+%     \begin{itemize}
+%         \item Local SLM $\approx$ 2.5$\times$ faster per call (Ollama, Apple Silicon GPU)
+%         \item Speed does not compensate for repair quality (previous slide)
+%         \item Local runs cost no API usage and keep process data on the machine
+%     \end{itemize}
+%     {\tiny Mean wall-clock time per LLM call; prompts of similar size (8--10k characters) in all runs. Tokens not compared: tokenizers differ. Claude via Claude Code CLI (timings include start-up).}
+% \end{frame}
+
+
+\end{document}

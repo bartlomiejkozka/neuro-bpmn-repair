@@ -15,6 +15,23 @@ from app.llm.providers.cli import (
 from app.llm.usage import from_cli
 
 
+def _without_discriminator(node: Any) -> Any:
+    """Drop Pydantic's `discriminator` hint, which Claude Code's strict schema check rejects.
+
+    It is an OpenAPI annotation on top of `anyOf`; the union itself is untouched, so the
+    set of valid outputs does not change.
+    """
+    if isinstance(node, dict):
+        return {
+            key: _without_discriminator(value)
+            for key, value in node.items()
+            if key != "discriminator"
+        }
+    if isinstance(node, list):
+        return [_without_discriminator(item) for item in node]
+    return node
+
+
 class ClaudeCliProvider:
     supports_temperature = False
     supports_seed = False
@@ -115,7 +132,12 @@ class ClaudeCliProvider:
             if reasoning_effort and reasoning_effort != "none":
                 args.extend(["--effort", reasoning_effort])
             if schema is not None:
-                args.extend(["--json-schema", json.dumps(schema, ensure_ascii=False)])
+                args.extend(
+                    [
+                        "--json-schema",
+                        json.dumps(_without_discriminator(schema), ensure_ascii=False),
+                    ]
+                )
             stdout, _ = await run_cli(
                 args,
                 prompt,
@@ -126,9 +148,21 @@ class ClaudeCliProvider:
         return parse_claude_json(stdout, structured=schema is not None)
 
 
+# Claude Code prefers these over the saved subscription login, so a key exported for the
+# `anthropic` API provider (e.g. from .env) would silently switch the CLI to that key.
+_API_KEY_VARIABLES = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
+
+
 def _controlled_environment(reasoning_effort: str | None) -> dict[str, str]:
-    """Keep auth and transport settings while removing ambient reasoning overrides."""
+    """Keep transport settings and the saved login while removing ambient overrides.
+
+    API keys are dropped unless CLAUDE_CLI_USE_API_KEY=1, so the CLI uses the
+    subscription it is logged in with.
+    """
     env = os.environ.copy()
+    if env.get("CLAUDE_CLI_USE_API_KEY", "").lower() not in {"1", "true", "yes"}:
+        for name in _API_KEY_VARIABLES:
+            env.pop(name, None)
     for name in (
         "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING",
         "CLAUDE_CODE_DISABLE_THINKING",

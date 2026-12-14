@@ -18,6 +18,7 @@ from app.experiment_runner import _call_record, _phase
 from app.experiments import (
     ExperimentConfig,
     app_commit,
+    TiersEnabled,
     config_hash,
     converter_version,
     hash_bytes,
@@ -27,6 +28,7 @@ from app.llm import client as llm_client
 from app.llm.tracing import models_called, trace_usage
 from app.model.schema import BpmnDiagram
 from app.services.diagrams import parse_bpmn_bytes
+from app.services.validation import validate_diagram
 from app.services.repair import (
     _matching_target_findings,
     dispatch_repair,
@@ -40,6 +42,7 @@ from app.validation.rules import (
     ValidationTier,
 )
 from experiments.analyze_e6 import _load_cases
+from experiments.target_oracle import dataset_root_of, load_seed, targets_remaining
 from experiments.analyze_results import (
     _finding_value,
     _issue_rows,
@@ -248,8 +251,65 @@ def _repair_json(result: Any) -> dict[str, Any]:
     }
 
 
+def _noop_json(diagram: BpmnDiagram) -> dict[str, Any]:
+    """repair record for a case where the pipeline found nothing to repair"""
+    return {
+        "iterations": 0,
+        "converged": True,
+        "errors_resolved": True,
+        "stop_reason": "no_findings",
+        "applied_ops": [],
+        "applied_op_origins": [],
+        "failed_ops": [],
+        "rejected_ops": [],
+        "regression_issues": [],
+        "rolled_back": False,
+        "remaining_issues": [],
+        "diagram": diagram.model_dump(mode="json"),
+    }
+
+
+async def _oracle_rescore(
+    phase: dict[str, Any],
+    config: ExperimentConfig,
+    truth: dict[str, Any],
+    seed: BpmnDiagram | None,
+) -> dict[str, Any]:
+    """Re-judge a repair outcome with the deterministic tiers, whatever ran in the pipeline.
+
+    The tested pipeline may have T1/T2 switched off, so its own `remaining_issues`
+    cannot say whether a structural or soundness defect is gone. Tier 1 and Woflan are
+    therefore re-run on the final diagram as an independent oracle. Semantic findings
+    stay those of the tested model, exactly as in the repair-only runs.
+    """
+    diagram = BpmnDiagram.model_validate(phase["diagram"])
+    oracle = await validate_diagram(
+        diagram,
+        include_t1=True,
+        include_t2=True,
+        include_semantic=False,
+        config=config,
+        reference_description=None,
+    )
+    deterministic = _issues_json(oracle.issues)
+    semantic = [
+        row for row in phase.get("remaining_issues", []) if row.get("source") == "llm"
+    ]
+    merged = deterministic + semantic
+    phase = dict(phase)
+    phase["remaining_issues"] = merged
+    remaining, status = targets_remaining(truth, diagram, deterministic, seed)
+    phase["targets_remaining"] = remaining
+    phase["target_status"] = status
+    phase["errors_resolved"] = not any(row.get("severity") == "error" for row in merged)
+    return phase
+
+
 async def _run_case(
-    case: dict[str, Any], config: ExperimentConfig, mock: bool
+    case: dict[str, Any],
+    config: ExperimentConfig,
+    mock: bool,
+    end_to_end: bool = False,
 ) -> dict[str, Any]:
     started = time.perf_counter()
     input_path = Path(case["input_path"])
@@ -271,54 +331,88 @@ async def _run_case(
         provider = MockProvider()
         llm_client.get_provider = lambda name=None: provider
     try:
-        async with _phase(traces):
-            first = await dispatch_repair(
-                diagram,
-                all_issues if target_scoped else issues,
-                config=config,
-                single_plan=True,
-                reference_description=description,
-                assigned_issues=issues if target_scoped else None,
-            )
-        final = first
-        remaining_budget = max(0, config.max_repair_iters - first.iterations)
-        remaining_targets = (
-            _matching_target_findings(issues, first.remaining_issues)
-            if target_scoped
-            else first.remaining_issues
-        )
-        if remaining_targets and remaining_budget and not first.rolled_back:
-            continuation_config = config.model_copy(
-                update={"max_repair_iters": remaining_budget}
-            )
+        skip_repair = False
+        if end_to_end:
+            # the tested pipeline detects for itself; nothing is taken from E6
             async with _phase(traces):
-                continuation = await dispatch_repair(
-                    first.repaired_diagram,
-                    first.remaining_issues,
-                    config=continuation_config,
-                    reference_description=description,
-                    assigned_issues=remaining_targets if target_scoped else None,
+                detection = await validate_diagram(
+                    diagram,
+                    config=config,
+                    reference_description=(
+                        description if config.include_reference_description else None
+                    ),
                 )
-            # Combine bookkeeping while keeping the actual final state/results.
-            continuation.iterations += first.iterations
-            continuation.applied_ops = first.applied_ops + continuation.applied_ops
-            continuation.applied_op_origins = (
-                first.applied_op_origins + continuation.applied_op_origins
+            issues = detection.issues + detection.semantic_issues
+            all_issues = issues
+            skip_repair = not issues
+        if not skip_repair:
+            async with _phase(traces):
+                first = await dispatch_repair(
+                    diagram,
+                    all_issues if target_scoped else issues,
+                    config=config,
+                    single_plan=True,
+                    reference_description=description,
+                    assigned_issues=issues if target_scoped else None,
+                )
+            final = first
+            remaining_budget = max(0, config.max_repair_iters - first.iterations)
+            remaining_targets = (
+                _matching_target_findings(issues, first.remaining_issues)
+                if target_scoped
+                else first.remaining_issues
             )
-            continuation.failed_ops = first.failed_ops + continuation.failed_ops
-            continuation.failed_op_origins = (
-                first.failed_op_origins + continuation.failed_op_origins
-            )
-            continuation.rejected_ops = first.rejected_ops + continuation.rejected_ops
-            continuation.regression_issues = (
-                first.regression_issues + continuation.regression_issues
-            )
-            continuation.rolled_back = first.rolled_back or continuation.rolled_back
-            final = continuation
+            if remaining_targets and remaining_budget and not first.rolled_back:
+                continuation_config = config.model_copy(
+                    update={"max_repair_iters": remaining_budget}
+                )
+                async with _phase(traces):
+                    continuation = await dispatch_repair(
+                        first.repaired_diagram,
+                        first.remaining_issues,
+                        config=continuation_config,
+                        reference_description=description,
+                        assigned_issues=remaining_targets if target_scoped else None,
+                    )
+                # Combine bookkeeping while keeping the actual final state/results.
+                continuation.iterations += first.iterations
+                continuation.applied_ops = first.applied_ops + continuation.applied_ops
+                continuation.applied_op_origins = (
+                    first.applied_op_origins + continuation.applied_op_origins
+                )
+                continuation.failed_ops = first.failed_ops + continuation.failed_ops
+                continuation.failed_op_origins = (
+                    first.failed_op_origins + continuation.failed_op_origins
+                )
+                continuation.rejected_ops = first.rejected_ops + continuation.rejected_ops
+                continuation.regression_issues = (
+                    first.regression_issues + continuation.regression_issues
+                )
+                continuation.rolled_back = first.rolled_back or continuation.rolled_back
+                final = continuation
     except Exception as exc:  # the checkpoint is the experiment output
         error = f"{type(exc).__name__}: {exc}"
     finally:
         llm_client.get_provider = original_provider
+
+    first_json = _repair_json(first) if first is not None else None
+    final_json = _repair_json(final) if final is not None else None
+    if end_to_end and error is None:
+        try:
+            if first_json is None:
+                first_json = _noop_json(diagram)
+                final_json = first_json
+            same = final is first
+            truth = json.loads(Path(case["truth_path"]).read_text(encoding="utf-8"))
+            seed = load_seed(truth, dataset_root_of(case["truth_path"]))
+            first_json = await _oracle_rescore(first_json, config, truth, seed)
+            final_json = (
+                first_json
+                if same
+                else await _oracle_rescore(final_json, config, truth, seed)
+            )
+        except Exception as exc:  # noqa: BLE001
+            error = f"oracle {type(exc).__name__}: {exc}"
 
     return {
         "schema_version": RESULT_SCHEMA,
@@ -340,8 +434,10 @@ async def _run_case(
         "prompt_version": prompt_version(repair_prompt_path(config)).model_dump(
             mode="json"
         ),
-        "first_plan": _repair_json(first) if first is not None else None,
-        "bounded_result": _repair_json(final) if final is not None else None,
+        "end_to_end": end_to_end,
+        "pipeline_findings": _issues_json(issues) if end_to_end else None,
+        "first_plan": first_json,
+        "bounded_result": final_json,
         "duration_ms": round((time.perf_counter() - started) * 1000),
         "model_used": models_called(traces),
         "calls": [
@@ -360,6 +456,7 @@ async def run_selection(
     concurrency: int = 2,
     mock: bool = False,
     resume: bool = True,
+    end_to_end: bool = False,
 ) -> dict[str, Any]:
     selection = json.loads(selection_path.read_text(encoding="utf-8"))
     cases = selection["cases"]
@@ -373,7 +470,7 @@ async def run_selection(
 
     async def execute(case: dict[str, Any]) -> dict[str, Any]:
         async with semaphore:
-            result = await _run_case(case, config, mock)
+            result = await _run_case(case, config, mock, end_to_end)
             _atomic_write(
                 trials_dir / f"{case['case_id'].replace('/', '__')}.json", result
             )
@@ -404,6 +501,7 @@ async def run_selection(
         "failed": sum(bool(row.get("error")) for row in ordered),
         "concurrency": concurrency,
         "mock": mock,
+        "end_to_end": end_to_end,
         "usage": {
             key: sum(int((row.get("usage") or {}).get(key, 0)) for row in ordered)
             for key in (
@@ -471,6 +569,14 @@ def analyze(results_path: Path, selection_path: Path) -> dict[str, Any]:
 
     def target_remaining(record: dict[str, Any], key: str) -> int:
         phase = record.get(key) or {}
+        if record.get("end_to_end") or record.get("oracle_scored"):
+            # scored on the repaired diagram by `target_oracle`, not on model findings
+            return int(
+                phase.get(
+                    "targets_remaining",
+                    len(selected[record["case_id"]]["expected_findings"]),
+                )
+            )
         fake = {
             "pre_validation": {
                 "issues": phase.get("remaining_issues", []),
@@ -729,24 +835,70 @@ def analyze(results_path: Path, selection_path: Path) -> dict[str, Any]:
     return result
 
 
-def _config(repair_loop_policy: str | None = None) -> ExperimentConfig:
+def _config(
+    repair_loop_policy: str | None = None,
+    *,
+    provider: str = "codex_cli",
+    model: str = "gpt-5.6-terra",
+    reasoning_effort: str | None = "low",
+    include_formal_evidence: bool = True,
+    temperature: float | None = None,
+    tiers: str = "all",
+) -> ExperimentConfig:
+    # defaults reproduce the executed E7 configuration and its config hash
     return ExperimentConfig.model_validate(
         {
             "model_tier": "custom",
-            "model_override": "gpt-5.6-terra",
-            "provider_override": "codex_cli",
+            "model_override": model,
+            "provider_override": provider,
             "ir_format": "compact_json",
-            "tiers_enabled": {"t1": True, "t2": True, "t3": True},
+            "tiers_enabled": (
+                {"t1": True, "t2": True, "t3": True}
+                if tiers == "all"
+                else {"t1": False, "t2": False, "t3": True}
+            ),
             "llm_validation_scope": "holistic",
             "include_reference_description": True,
             "include_semantic_projection": True,
-            "include_formal_evidence": True,
+            "include_formal_evidence": include_formal_evidence,
             "repair_mode": "atomic",
             "repair_loop_policy": repair_loop_policy,
             "max_repair_iters": 2,
-            "reasoning_effort": "low",
+            "reasoning_effort": reasoning_effort,
+            "temperature": temperature,
         }
     )
+
+
+async def rescore(results_path: Path, selection_path: Path, out_dir: Path) -> dict[str, Any]:
+    """Re-judge stored repair-only results with the diagram-level oracle (no model calls).
+
+    Puts E7 outcomes on the same scoring footing as end-to-end runs. What the model was
+    *given* is unchanged: these runs still received the frozen E6 findings.
+    """
+    selection = json.loads(selection_path.read_text(encoding="utf-8"))
+    selected = {case["case_id"]: case for case in selection["cases"]}
+    rows = []
+    for line in results_path.read_text(encoding="utf-8").splitlines():
+        if not line:
+            continue
+        record = json.loads(line)
+        case = selected[record["case_id"]]
+        truth = json.loads(Path(case["truth_path"]).read_text(encoding="utf-8"))
+        seed = load_seed(truth, dataset_root_of(case["truth_path"]))
+        config = ExperimentConfig.model_validate(record["config"])
+        if not record.get("error"):
+            for key in ("first_plan", "bounded_result"):
+                if record.get(key):
+                    record[key] = await _oracle_rescore(record[key], config, truth, seed)
+        record["oracle_scored"] = True
+        rows.append(record)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "results.jsonl").write_text(
+        "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows),
+        encoding="utf-8",
+    )
+    return analyze(out_dir / "results.jsonl", selection_path)
 
 
 def main() -> int:
@@ -766,6 +918,37 @@ def main() -> int:
         "--repair-loop-policy",
         choices=("legacy_all_findings", "target_scoped_safe"),
     )
+    # model under test; defaults are the executed E7 LLM baseline
+    run.add_argument("--provider", default="codex_cli")
+    run.add_argument("--model", default="gpt-5.6-terra")
+    run.add_argument(
+        "--reasoning-effort",
+        default="low",
+        help="'unset' sends no reasoning control (use for ollama)",
+    )
+    run.add_argument("--temperature", type=float)
+    run.add_argument(
+        "--end-to-end",
+        action="store_true",
+        help="the tested model detects for itself instead of reading frozen E6 findings; "
+        "outcomes are re-judged by an independent Tier 1 + Woflan oracle",
+    )
+    run.add_argument(
+        "--tiers",
+        choices=("all", "t3-only"),
+        default="all",
+        help="t3-only: the model gets the broken diagram and the description, "
+        "with no Tier 1 or Tier 2 output",
+    )
+    run.add_argument(
+        "--no-formal-evidence",
+        action="store_true",
+        help="withhold counterexamples; the checker verdict still travels",
+    )
+    rescore_cmd = sub.add_parser("rescore")
+    rescore_cmd.add_argument("results", type=Path)
+    rescore_cmd.add_argument("selection", type=Path)
+    rescore_cmd.add_argument("--out", type=Path, required=True)
     report = sub.add_parser("analyze")
     report.add_argument("results", type=Path)
     report.add_argument("selection", type=Path)
@@ -777,12 +960,27 @@ def main() -> int:
             run_selection(
                 args.selection,
                 args.out,
-                _config(args.repair_loop_policy),
+                _config(
+                    args.repair_loop_policy,
+                    provider=args.provider,
+                    model=args.model,
+                    reasoning_effort=(
+                        None
+                        if args.reasoning_effort == "unset"
+                        else args.reasoning_effort
+                    ),
+                    include_formal_evidence=not args.no_formal_evidence,
+                    temperature=args.temperature,
+                    tiers=args.tiers,
+                ),
                 concurrency=args.concurrency,
                 mock=args.mock,
                 resume=not args.no_resume,
+                end_to_end=args.end_to_end,
             )
         )
+    elif args.command == "rescore":
+        result = asyncio.run(rescore(args.results, args.selection, args.out))
     else:
         result = analyze(args.results, args.selection)
     print(json.dumps(result, indent=2, sort_keys=True))

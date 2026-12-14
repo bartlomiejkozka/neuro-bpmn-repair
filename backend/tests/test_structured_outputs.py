@@ -326,3 +326,14 @@ async def test_atomic_repair_uses_structured_outputs(monkeypatch):
     assert len(ops) == 1
     assert isinstance(ops[0], RenameNodeOp)
     assert ops[0].new_name == "Renamed"
+
+
+def test_claude_cli_schema_drops_the_discriminator_hint_only():
+    from app.llm.providers.claude_cli import _without_discriminator
+
+    schema = strict_json_schema(AtomicEditOpsResult)
+    assert "discriminator" in str(schema)
+    cleaned = _without_discriminator(schema)
+    assert "discriminator" not in str(cleaned)
+    # the union of allowed operations is untouched
+    assert str(cleaned).count("anyOf") == str(schema).count("anyOf")

@@ -35,7 +35,10 @@ function deferred() {
 async function upload(name) {
   const file = new File([name], `${name}.bpmn`);
   file.text = async () => name;
-  fireEvent.change(document.querySelector('input[type="file"]'), { target: { files: [file] } });
+  if (!document.querySelector('input[accept=".bpmn"]')) {
+    fireEvent.click(screen.getByRole("button", { name: /^Import/ }));
+  }
+  fireEvent.change(document.querySelector('input[accept=".bpmn"]'), { target: { files: [file] } });
   await waitFor(() => expect(screen.getByTestId("xml")).toHaveTextContent(`${name} XML`));
 }
 const finding = { rule_id: "R001", severity: "error", message: "Old diagram finding" };

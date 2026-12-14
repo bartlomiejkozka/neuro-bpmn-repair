@@ -12,6 +12,7 @@ async def test_chat_response_includes_run_block(monkeypatch, api_client):
         session_id=None,
         config=None,
         snapshot_changes=True,
+        focus=None,
     ):
         captured["config"] = config
         captured["snapshot_changes"] = snapshot_changes
@@ -60,6 +61,7 @@ async def test_chat_can_return_unsnapshotted_proposal(monkeypatch, api_client):
         session_id=None,
         config=None,
         snapshot_changes=True,
+        focus=None,
     ):
         captured["snapshot_changes"] = snapshot_changes
         return ChatResult(reply="Proposal only.")

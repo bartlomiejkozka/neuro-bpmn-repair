@@ -53,6 +53,8 @@ class RepairRequest(BaseModel):
             "false only for an explicitly requested closed-loop auto-repair."
         ),
     )
+    # Hierarchy tab: repair only the issues located in this subprocess
+    focus_element_ids: list[str] | None = None
 
 
 class RepairResponse(BaseModel):
@@ -109,6 +111,28 @@ async def repair(req: RepairRequest) -> RepairResponse | JSONResponse:
     run = _build_repair_run(req.config, iterations=iterations, converged=converged)
 
     trace_token = start_trace_context()
+    if req.focus_element_ids is not None:
+        scope = set(req.focus_element_ids)
+        req = req.model_copy(
+            update={
+                "issues": [
+                    issue
+                    for issue in req.issues
+                    # rule issues name one element in element_id, others list element_refs
+                    if scope & {*(issue.element_refs or []), *filter(None, [issue.element_id])}
+                ]
+            }
+        )
+        if not req.issues:
+            reset_trace_context(trace_token)
+            return JSONResponse(
+                status_code=400,
+                content={
+                    "detail": "No validation issue is located in the selected subprocess.",
+                    "run": run.model_dump(mode="json"),
+                    "llm_traces": [],
+                },
+            )
     if not req.issues:
         reset_trace_context(trace_token)
         return JSONResponse(

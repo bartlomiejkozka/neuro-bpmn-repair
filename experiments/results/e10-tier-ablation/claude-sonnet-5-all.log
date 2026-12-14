@@ -1,0 +1,46 @@
+{
+  "app_commit": "49e3291",
+  "completed": 13,
+  "concurrency": 1,
+  "config": {
+    "experiment_id": null,
+    "include_formal_evidence": true,
+    "include_reference_description": true,
+    "include_semantic_projection": true,
+    "ir_format": "compact_json",
+    "llm_validation_scope": "holistic",
+    "max_repair_iters": 2,
+    "model_override": "claude-sonnet-5",
+    "model_tier": "custom",
+    "notes": null,
+    "provider_override": "claude_cli",
+    "reasoning_effort": "low",
+    "repair_loop_policy": null,
+    "repair_mode": "atomic",
+    "seed": null,
+    "temperature": null,
+    "tiers_enabled": {
+      "t1": true,
+      "t2": true,
+      "t3": true
+    }
+  },
+  "config_hash": "f6e8aec560a3",
+  "end_to_end": true,
+  "executed_this_run": 13,
+  "experiment_id": "e7-repair",
+  "failed": 0,
+  "mock": false,
+  "planned": 13,
+  "selection_hash": "fa92359ce221",
+  "selection_path": "experiments/specs/runs/e7-repair-selection.json",
+  "usage": {
+    "cached_input_tokens": 1465223,
+    "calls": 65,
+    "calls_missing_usage": 0,
+    "input_tokens": 250,
+    "output_tokens": 235905,
+    "reasoning_tokens": 0,
+    "total_tokens": 236155
+  }
+}

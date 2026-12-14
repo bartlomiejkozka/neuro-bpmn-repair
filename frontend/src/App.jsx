@@ -6,6 +6,8 @@ import ValidationPanel from "./components/ValidationPanel.jsx";
 import ChatPanel from "./components/ChatPanel.jsx";
 import HistoryPanel from "./components/HistoryPanel.jsx";
 import LogsPanel from "./components/LogsPanel.jsx";
+import HierarchyView from "./components/HierarchyView.jsx";
+import ImportMenu from "./components/ImportMenu.jsx";
 import {
   uploadDiagram,
   validateDiagram,
@@ -15,6 +17,7 @@ import {
   repairXml,
   applyEditOps,
   commitRevision,
+  importEventLog,
 } from "./api/client.js";
 import { summarizeDiagramDiff } from "./utils/irDiff.js";
 import { opElementIds } from "./utils/editOps.js";
@@ -33,12 +36,16 @@ const UI_SESSION_KEYS = {
   llmSettings: "bpmn-refine.llm-settings",
   assistantTab: "bpmn-refine.assistant-tab",
   editorTab: "bpmn-refine.editor-tab",
+  hierarchyLevel: "bpmn-refine.hierarchy-level",
 };
 
 const EDITOR_TABS = {
   DIAGRAM: "diagram",
+  HIERARCHY: "hierarchy",
   CODE: "code",
 };
+
+// IMfD noise filter choices for event-log import (0 = plain IMd)
 
 const APPROVAL_MODES = {
   MANUAL: "manual",
@@ -656,6 +663,13 @@ export default function App() {
   const [parseError, setParseError] = useState(null);
   const [logEntries, setLogEntries] = useState([]);
   const [llmSettingsOpen, setLlmSettingsOpen] = useState(false);
+  const [hierarchyLevel, setHierarchyLevel] = useState(() =>
+    Number(readSessionString(UI_SESSION_KEYS.hierarchyLevel, "3", ["1", "2", "3", "4", "5"])),
+  );
+  // the subprocess the chat is currently scoped to (from the Hierarchy tab)
+  const [chatFocus, setChatFocus] = useState(null);
+  const [logNoise, setLogNoise] = useState(0);
+  const [importingLog, setImportingLog] = useState(false);
   const [llmSettings, setLlmSettings] = useState(() =>
     normaliseLlmSettings(
       readSessionJson(UI_SESSION_KEYS.llmSettings, DEFAULT_LLM_SETTINGS),
@@ -697,6 +711,10 @@ export default function App() {
   useEffect(() => {
     writeSessionJson(UI_SESSION_KEYS.llmSettings, llmSettings);
   }, [llmSettings]);
+
+  useEffect(() => {
+    writeSessionString(UI_SESSION_KEYS.hierarchyLevel, String(hierarchyLevel));
+  }, [hierarchyLevel]);
 
   const editorRef = useRef(null);
 
@@ -823,6 +841,7 @@ export default function App() {
       setPendingProposal(null);
       setParseError(null);
       setValidationResult(null);
+      setChatFocus(null);
       setEditorTab(EDITOR_TABS.DIAGRAM);
       setXml(laid);
       recordApiActivity({
@@ -853,6 +872,76 @@ export default function App() {
       });
       if (!rawText) alert(`Upload failed: ${err.message}`);
     }
+  }
+
+  // event log → IMd/IMfD → discovered BPMN model in the editor + its hierarchy
+  async function handleLogImport(e) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    e.target.value = "";
+    const startedAt = performance.now();
+    setImportingLog(true);
+    try {
+      const res = await importEventLog(file, logNoise);
+      dismissPreview();
+      invalidateValidation();
+      setDiagram(res.diagram);
+      setValidationSourceDiagram(res.diagram);
+      setCanvasDirty(false);
+      setSessionId(res.session_id);
+      setCurrentRevId("0000");
+      setPendingProposal(null);
+      setParseError(null);
+      setValidationResult(null);
+      setChatFocus(null);
+      setXml(res.xml);
+      setEditorTab(EDITOR_TABS.HIERARCHY);
+      const report = res.report ?? {};
+      const metrics = report.metrics ?? {};
+      recordApiActivity({
+        title: "Import event log",
+        summary:
+          `${file.name}: ${report.cases} cases, ${report.activities} activities` +
+          (metrics.fitness != null
+            ? ` · fitness ${metrics.fitness} · precision ${metrics.precision}`
+            : ""),
+        startedAt,
+        details: { file: file.name, ...report },
+      });
+    } catch (err) {
+      recordApiActivity({
+        title: "Import event log",
+        startedAt,
+        error: err,
+        details: { file: file.name, noise_threshold: logNoise },
+      });
+      alert(`Event log import failed: ${err.message}`);
+    } finally {
+      setImportingLog(false);
+    }
+  }
+
+  function highlightBlock(block) {
+    setEditorTab(EDITOR_TABS.DIAGRAM);
+    // two frames: the tab-switch effect refits the canvas in the next frame,
+    // so zoom to the block only after that
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        editorRef.current?.focusElements(block.element_ids ?? []);
+      }),
+    );
+  }
+
+  function focusChatOnBlock(block) {
+    setChatFocus({
+      block_id: block.id,
+      label: block.title ?? block.fallback_title,
+      element_ids: block.element_ids,
+      description: block.description || null,
+      structure: block.structure,
+    });
+    setChatOpen(true);
+    setAssistantTab(ASSISTANT_TABS.CHAT);
   }
 
   async function handleValidate(mode = VALIDATION_MODES.STRUCTURAL) {
@@ -1161,22 +1250,29 @@ export default function App() {
     }
   }
 
-  async function handleRepair() {
+  async function handleRepair(focusBlock = null, focusIssues = null) {
     if (!xml) return alert("Upload a diagram first.");
     if (allIssues.length === 0)
       return alert("Run validation first and select a diagram with issues.");
+    const focusIds = focusBlock?.element_ids ?? null;
+    // a subprocess repair sends only the issues the Hierarchy tab located in it
+    const repairIssues = focusIssues ?? allIssues;
+    if (focusIds && !repairIssues.length) {
+      return alert("No validation issue is located in this subprocess.");
+    }
     setRepairing(true);
     const startedAt = performance.now();
     try {
       const res = await repairDiagram(
         xml,
-        allIssues,
+        repairIssues,
         mergeExperimentConfig(
           interactionConfig(llmSettings.repair),
           lastValidationTiers ? { tiers_enabled: lastValidationTiers } : {},
         ),
         // single plan unless the user waived review, which enables the closed loop
         approvalMode !== APPROVAL_MODES.AUTO,
+        focusIds,
       );
       const proposedDiagram = res.updated_diagram;
       if (approvalMode === APPROVAL_MODES.AUTO) {
@@ -1207,7 +1303,7 @@ export default function App() {
         });
       }
       recordApiActivity({
-        title: "Repair proposal",
+        title: focusBlock ? "Repair subprocess" : "Repair proposal",
         summary: res.converged
           ? `converged in ${res.iterations} iteration${res.iterations === 1 ? "" : "s"}`
           : `${res.remaining_issues.length} issue${res.remaining_issues.length === 1 ? "" : "s"} remaining`,
@@ -1228,7 +1324,7 @@ export default function App() {
         startedAt,
         error: err,
         details: {
-          issue_count: allIssues.length,
+          issue_count: repairIssues.length,
           approval_mode: approvalMode,
         },
       });
@@ -1368,15 +1464,14 @@ export default function App() {
         <div className="editor-pane">
           <div className="diagram-action-bar">
             <div className="diagram-action-group diagram-action-group--file">
-              <label className="diagram-action diagram-action--primary">
-                <UploadIcon /> Import BPMN
-                <input
-                  type="file"
-                  accept=".bpmn"
-                  onChange={handleUpload}
-                  style={{ display: "none" }}
-                />
-              </label>
+              <ImportMenu
+                icon={<UploadIcon />}
+                onBpmnFile={handleUpload}
+                onLogFile={handleLogImport}
+                noise={logNoise}
+                onNoiseChange={setLogNoise}
+                importingLog={importingLog}
+              />
               <button
                 onClick={handleExport}
                 disabled={!xml}
@@ -1425,7 +1520,7 @@ export default function App() {
                 <SparkIcon /> Semantic LLM
               </button>
               <button
-                onClick={isUnparsed ? handleXmlRepair : handleRepair}
+                onClick={isUnparsed ? handleXmlRepair : () => handleRepair()}
                 disabled={
                   !xml || repairing || (!isUnparsed && allIssues.length === 0)
                 }
@@ -1450,6 +1545,17 @@ export default function App() {
               onClick={() => setEditorTab(EDITOR_TABS.DIAGRAM)}
             >
               Diagram
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={editorTab === EDITOR_TABS.HIERARCHY}
+              className={`editor-tab${editorTab === EDITOR_TABS.HIERARCHY ? " editor-tab--active" : ""}`}
+              onClick={() => setEditorTab(EDITOR_TABS.HIERARCHY)}
+              disabled={isUnparsed}
+              title="Process tree decomposition into subprocesses"
+            >
+              Hierarchy
             </button>
             <button
               type="button"
@@ -1498,6 +1604,24 @@ export default function App() {
                   </div>
                 </div>
               )}
+            </div>
+            <div
+              className={`editor-tab-pane${editorTab !== EDITOR_TABS.HIERARCHY ? " editor-tab-pane--hidden" : ""}`}
+            >
+              <HierarchyView
+                diagram={isUnparsed ? null : diagram}
+                active={editorTab === EDITOR_TABS.HIERARCHY}
+                namingConfig={interactionConfig(llmSettings.chat)}
+                level={hierarchyLevel}
+                onLevelChange={setHierarchyLevel}
+                onHighlight={highlightBlock}
+                onAskChat={focusChatOnBlock}
+                onRepairBlock={(block, blockIssues) => handleRepair(block, blockIssues)}
+                issues={allIssues}
+                validated={validationResult != null}
+                repairing={repairing}
+                onActivity={recordApiActivity}
+              />
             </div>
             <div
               className={`editor-tab-pane${editorTab !== EDITOR_TABS.CODE ? " editor-tab-pane--hidden" : ""}`}
@@ -1579,6 +1703,8 @@ export default function App() {
                 onRejectProposal={rejectProposal}
                 onFocusProposalOp={focusProposalOperation}
                 config={interactionConfig(llmSettings.chat)}
+                focus={chatFocus}
+                onClearFocus={() => setChatFocus(null)}
                 onActivity={recordApiActivity}
                 disabled={isUnparsed}
                 disabledReason="Fix the file (Fix XML) so it parses before chatting about the diagram."

@@ -1,0 +1,2097 @@
+case_id,activity,timestamp
+COM-00001,File complaint,2026-01-05 09:56:00+00:00
+COM-00001,Log complaint,2026-01-05 10:04:00+00:00
+COM-00001,Assign complaint to relevant department,2026-01-05 13:15:00+00:00
+COM-00001,Review complaint details,2026-01-05 14:27:00+00:00
+COM-00001,Approve and notify customer,2026-01-05 15:31:00+00:00
+COM-00001,Process reimbursement,2026-01-05 16:30:00+00:00
+COM-00001,Resolve complaint,2026-01-05 17:07:00+00:00
+COM-00002,File complaint,2026-01-05 12:39:00+00:00
+COM-00002,Log complaint,2026-01-05 15:50:00+00:00
+COM-00002,Assign complaint to relevant department,2026-01-05 19:40:00+00:00
+COM-00002,Review complaint details,2026-01-05 22:01:00+00:00
+COM-00002,Approve and notify customer,2026-01-05 22:25:00+00:00
+COM-00002,Process reimbursement,2026-01-06 00:58:00+00:00
+COM-00002,Resolve complaint,2026-01-06 02:48:00+00:00
+COM-00002,Provide feedback,2026-01-06 02:58:00+00:00
+COM-00003,File complaint,2026-01-05 10:17:00+00:00
+COM-00003,Log complaint,2026-01-05 11:14:00+00:00
+COM-00003,Assign complaint to relevant department,2026-01-05 12:15:00+00:00
+COM-00003,Review complaint details,2026-01-05 14:26:00+00:00
+COM-00003,Reject and notify customer,2026-01-05 17:02:00+00:00
+COM-00003,Resolve complaint,2026-01-05 17:10:00+00:00
+COM-00003,Provide feedback,2026-01-05 19:35:00+00:00
+COM-00004,File complaint,2026-01-05 13:27:00+00:00
+COM-00004,Log complaint,2026-01-05 16:15:00+00:00
+COM-00004,Assign complaint to relevant department,2026-01-05 19:16:00+00:00
+COM-00004,Review complaint details,2026-01-05 21:37:00+00:00
+COM-00004,Reject and notify customer,2026-01-05 23:26:00+00:00
+COM-00004,Resolve complaint,2026-01-06 00:24:00+00:00
+COM-00004,Provide feedback,2026-01-06 02:20:00+00:00
+COM-00005,File complaint,2026-01-05 12:55:00+00:00
+COM-00005,Log complaint,2026-01-05 16:24:00+00:00
+COM-00005,Assign complaint to relevant department,2026-01-05 20:08:00+00:00
+COM-00005,Review complaint details,2026-01-05 20:11:00+00:00
+COM-00005,Reject and notify customer,2026-01-05 23:27:00+00:00
+COM-00005,Resolve complaint,2026-01-06 02:55:00+00:00
+COM-00005,Provide feedback,2026-01-06 03:37:00+00:00
+COM-00006,File complaint,2026-01-05 14:10:00+00:00
+COM-00006,Log complaint,2026-01-05 15:23:00+00:00
+COM-00006,Assign complaint to relevant department,2026-01-05 16:04:00+00:00
+COM-00006,Review complaint details,2026-01-05 17:01:00+00:00
+COM-00006,Reject and notify customer,2026-01-05 20:18:00+00:00
+COM-00006,Resolve complaint,2026-01-05 21:46:00+00:00
+COM-00007,File complaint,2026-01-05 13:24:00+00:00
+COM-00007,Log complaint,2026-01-05 15:03:00+00:00
+COM-00007,Assign complaint to relevant department,2026-01-05 15:29:00+00:00
+COM-00007,Review complaint details,2026-01-05 17:02:00+00:00
+COM-00007,Approve and notify customer,2026-01-05 20:40:00+00:00
+COM-00007,Process reimbursement,2026-01-05 22:10:00+00:00
+COM-00007,Resolve complaint,2026-01-06 00:46:00+00:00
+COM-00008,File complaint,2026-01-05 17:05:00+00:00
+COM-00008,Log complaint,2026-01-05 17:18:00+00:00
+COM-00008,Assign complaint to relevant department,2026-01-05 20:26:00+00:00
+COM-00008,Review complaint details,2026-01-05 22:25:00+00:00
+COM-00008,Reject and notify customer,2026-01-06 00:44:00+00:00
+COM-00008,Resolve complaint,2026-01-06 01:17:00+00:00
+COM-00008,Provide feedback,2026-01-06 05:15:00+00:00
+COM-00009,File complaint,2026-01-05 14:52:00+00:00
+COM-00009,Log complaint,2026-01-05 17:15:00+00:00
+COM-00009,Assign complaint to relevant department,2026-01-05 18:32:00+00:00
+COM-00009,Review complaint details,2026-01-05 22:06:00+00:00
+COM-00009,Reject and notify customer,2026-01-06 00:48:00+00:00
+COM-00009,Resolve complaint,2026-01-06 03:28:00+00:00
+COM-00009,Provide feedback,2026-01-06 07:16:00+00:00
+COM-00010,File complaint,2026-01-05 17:50:00+00:00
+COM-00010,Log complaint,2026-01-05 18:41:00+00:00
+COM-00010,Assign complaint to relevant department,2026-01-05 21:43:00+00:00
+COM-00010,Review complaint details,2026-01-05 22:02:00+00:00
+COM-00010,Reject and notify customer,2026-01-05 22:15:00+00:00
+COM-00010,Resolve complaint,2026-01-06 01:06:00+00:00
+COM-00011,File complaint,2026-01-05 19:14:00+00:00
+COM-00011,Log complaint,2026-01-05 20:30:00+00:00
+COM-00011,Assign complaint to relevant department,2026-01-05 20:52:00+00:00
+COM-00011,Review complaint details,2026-01-06 00:32:00+00:00
+COM-00011,Reject and notify customer,2026-01-06 01:33:00+00:00
+COM-00011,Resolve complaint,2026-01-06 05:16:00+00:00
+COM-00012,File complaint,2026-01-05 17:51:00+00:00
+COM-00012,Log complaint,2026-01-05 19:04:00+00:00
+COM-00012,Assign complaint to relevant department,2026-01-05 21:02:00+00:00
+COM-00012,Review complaint details,2026-01-05 23:46:00+00:00
+COM-00012,Approve and notify customer,2026-01-06 03:21:00+00:00
+COM-00012,Process reimbursement,2026-01-06 04:56:00+00:00
+COM-00012,Resolve complaint,2026-01-06 05:39:00+00:00
+COM-00013,File complaint,2026-01-05 18:36:00+00:00
+COM-00013,Log complaint,2026-01-05 19:31:00+00:00
+COM-00013,Assign complaint to relevant department,2026-01-05 22:24:00+00:00
+COM-00013,Review complaint details,2026-01-05 23:34:00+00:00
+COM-00013,Approve and notify customer,2026-01-06 02:35:00+00:00
+COM-00013,Process reimbursement,2026-01-06 05:31:00+00:00
+COM-00013,Resolve complaint,2026-01-06 08:18:00+00:00
+COM-00014,File complaint,2026-01-05 19:55:00+00:00
+COM-00014,Log complaint,2026-01-05 22:39:00+00:00
+COM-00014,Assign complaint to relevant department,2026-01-05 23:24:00+00:00
+COM-00014,Review complaint details,2026-01-06 01:42:00+00:00
+COM-00014,Reject and notify customer,2026-01-06 04:50:00+00:00
+COM-00014,Resolve complaint,2026-01-06 05:54:00+00:00
+COM-00015,File complaint,2026-01-05 19:43:00+00:00
+COM-00015,Log complaint,2026-01-05 21:22:00+00:00
+COM-00015,Assign complaint to relevant department,2026-01-05 22:33:00+00:00
+COM-00015,Review complaint details,2026-01-06 02:31:00+00:00
+COM-00015,Approve and notify customer,2026-01-06 05:16:00+00:00
+COM-00015,Process reimbursement,2026-01-06 08:14:00+00:00
+COM-00015,Resolve complaint,2026-01-06 10:38:00+00:00
+COM-00016,File complaint,2026-01-05 21:13:00+00:00
+COM-00016,Log complaint,2026-01-05 22:38:00+00:00
+COM-00016,Assign complaint to relevant department,2026-01-06 02:15:00+00:00
+COM-00016,Review complaint details,2026-01-06 05:33:00+00:00
+COM-00016,Approve and notify customer,2026-01-06 08:53:00+00:00
+COM-00016,Process reimbursement,2026-01-06 09:09:00+00:00
+COM-00016,Resolve complaint,2026-01-06 10:09:00+00:00
+COM-00016,Provide feedback,2026-01-06 13:41:00+00:00
+COM-00017,File complaint,2026-01-05 21:53:00+00:00
+COM-00017,Log complaint,2026-01-05 23:15:00+00:00
+COM-00017,Assign complaint to relevant department,2026-01-06 00:59:00+00:00
+COM-00017,Review complaint details,2026-01-06 02:09:00+00:00
+COM-00017,Reject and notify customer,2026-01-06 02:27:00+00:00
+COM-00017,Resolve complaint,2026-01-06 03:23:00+00:00
+COM-00018,File complaint,2026-01-05 23:28:00+00:00
+COM-00018,Log complaint,2026-01-06 02:33:00+00:00
+COM-00018,Assign complaint to relevant department,2026-01-06 03:55:00+00:00
+COM-00018,Review complaint details,2026-01-06 04:51:00+00:00
+COM-00018,Reject and notify customer,2026-01-06 07:40:00+00:00
+COM-00018,Resolve complaint,2026-01-06 09:49:00+00:00
+COM-00019,File complaint,2026-01-06 00:25:00+00:00
+COM-00019,Log complaint,2026-01-06 04:21:00+00:00
+COM-00019,Assign complaint to relevant department,2026-01-06 07:07:00+00:00
+COM-00019,Review complaint details,2026-01-06 09:06:00+00:00
+COM-00019,Approve and notify customer,2026-01-06 09:44:00+00:00
+COM-00019,Process reimbursement,2026-01-06 10:53:00+00:00
+COM-00019,Resolve complaint,2026-01-06 11:30:00+00:00
+COM-00020,File complaint,2026-01-06 00:25:00+00:00
+COM-00020,Log complaint,2026-01-06 02:50:00+00:00
+COM-00020,Assign complaint to relevant department,2026-01-06 05:09:00+00:00
+COM-00020,Review complaint details,2026-01-06 06:18:00+00:00
+COM-00020,Approve and notify customer,2026-01-06 09:31:00+00:00
+COM-00020,Process reimbursement,2026-01-06 12:02:00+00:00
+COM-00020,Resolve complaint,2026-01-06 13:53:00+00:00
+COM-00021,File complaint,2026-01-06 00:16:00+00:00
+COM-00021,Log complaint,2026-01-06 01:50:00+00:00
+COM-00021,Assign complaint to relevant department,2026-01-06 02:48:00+00:00
+COM-00021,Review complaint details,2026-01-06 03:25:00+00:00
+COM-00021,Approve and notify customer,2026-01-06 05:37:00+00:00
+COM-00021,Process reimbursement,2026-01-06 07:45:00+00:00
+COM-00021,Resolve complaint,2026-01-06 08:10:00+00:00
+COM-00021,Provide feedback,2026-01-06 11:25:00+00:00
+COM-00022,File complaint,2026-01-06 02:25:00+00:00
+COM-00022,Log complaint,2026-01-06 02:55:00+00:00
+COM-00022,Assign complaint to relevant department,2026-01-06 03:36:00+00:00
+COM-00022,Review complaint details,2026-01-06 06:18:00+00:00
+COM-00022,Approve and notify customer,2026-01-06 07:00:00+00:00
+COM-00022,Process reimbursement,2026-01-06 10:24:00+00:00
+COM-00022,Resolve complaint,2026-01-06 13:20:00+00:00
+COM-00022,Provide feedback,2026-01-06 15:10:00+00:00
+COM-00023,File complaint,2026-01-06 00:22:00+00:00
+COM-00023,Log complaint,2026-01-06 02:02:00+00:00
+COM-00023,Assign complaint to relevant department,2026-01-06 03:41:00+00:00
+COM-00023,Review complaint details,2026-01-06 06:15:00+00:00
+COM-00023,Approve and notify customer,2026-01-06 08:16:00+00:00
+COM-00023,Process reimbursement,2026-01-06 10:33:00+00:00
+COM-00023,Resolve complaint,2026-01-06 11:39:00+00:00
+COM-00023,Provide feedback,2026-01-06 14:02:00+00:00
+COM-00024,File complaint,2026-01-06 03:06:00+00:00
+COM-00024,Log complaint,2026-01-06 06:12:00+00:00
+COM-00024,Assign complaint to relevant department,2026-01-06 06:43:00+00:00
+COM-00024,Review complaint details,2026-01-06 09:39:00+00:00
+COM-00024,Approve and notify customer,2026-01-06 13:27:00+00:00
+COM-00024,Process reimbursement,2026-01-06 15:46:00+00:00
+COM-00024,Resolve complaint,2026-01-06 19:00:00+00:00
+COM-00025,File complaint,2026-01-06 04:07:00+00:00
+COM-00025,Log complaint,2026-01-06 06:53:00+00:00
+COM-00025,Assign complaint to relevant department,2026-01-06 08:22:00+00:00
+COM-00025,Review complaint details,2026-01-06 08:52:00+00:00
+COM-00025,Reject and notify customer,2026-01-06 10:09:00+00:00
+COM-00025,Resolve complaint,2026-01-06 12:02:00+00:00
+COM-00026,File complaint,2026-01-06 03:12:00+00:00
+COM-00026,Log complaint,2026-01-06 03:14:00+00:00
+COM-00026,Assign complaint to relevant department,2026-01-06 06:20:00+00:00
+COM-00026,Review complaint details,2026-01-06 10:06:00+00:00
+COM-00026,Reject and notify customer,2026-01-06 13:12:00+00:00
+COM-00026,Resolve complaint,2026-01-06 14:21:00+00:00
+COM-00026,Provide feedback,2026-01-06 16:31:00+00:00
+COM-00027,File complaint,2026-01-06 03:52:00+00:00
+COM-00027,Log complaint,2026-01-06 07:47:00+00:00
+COM-00027,Assign complaint to relevant department,2026-01-06 08:16:00+00:00
+COM-00027,Review complaint details,2026-01-06 12:00:00+00:00
+COM-00027,Approve and notify customer,2026-01-06 14:42:00+00:00
+COM-00027,Process reimbursement,2026-01-06 16:00:00+00:00
+COM-00027,Resolve complaint,2026-01-06 19:37:00+00:00
+COM-00028,File complaint,2026-01-06 05:18:00+00:00
+COM-00028,Log complaint,2026-01-06 07:55:00+00:00
+COM-00028,Assign complaint to relevant department,2026-01-06 08:47:00+00:00
+COM-00028,Review complaint details,2026-01-06 09:28:00+00:00
+COM-00028,Approve and notify customer,2026-01-06 11:05:00+00:00
+COM-00028,Process reimbursement,2026-01-06 14:22:00+00:00
+COM-00028,Resolve complaint,2026-01-06 15:05:00+00:00
+COM-00028,Provide feedback,2026-01-06 17:25:00+00:00
+COM-00029,File complaint,2026-01-06 08:16:00+00:00
+COM-00029,Log complaint,2026-01-06 08:18:00+00:00
+COM-00029,Assign complaint to relevant department,2026-01-06 10:53:00+00:00
+COM-00029,Review complaint details,2026-01-06 12:17:00+00:00
+COM-00029,Reject and notify customer,2026-01-06 14:24:00+00:00
+COM-00029,Resolve complaint,2026-01-06 14:30:00+00:00
+COM-00030,File complaint,2026-01-06 08:37:00+00:00
+COM-00030,Log complaint,2026-01-06 10:11:00+00:00
+COM-00030,Assign complaint to relevant department,2026-01-06 13:57:00+00:00
+COM-00030,Review complaint details,2026-01-06 17:31:00+00:00
+COM-00030,Reject and notify customer,2026-01-06 20:59:00+00:00
+COM-00030,Resolve complaint,2026-01-06 22:19:00+00:00
+COM-00030,Provide feedback,2026-01-06 23:22:00+00:00
+COM-00031,File complaint,2026-01-06 05:53:00+00:00
+COM-00031,Log complaint,2026-01-06 09:39:00+00:00
+COM-00031,Assign complaint to relevant department,2026-01-06 12:06:00+00:00
+COM-00031,Review complaint details,2026-01-06 12:28:00+00:00
+COM-00031,Approve and notify customer,2026-01-06 12:51:00+00:00
+COM-00031,Process reimbursement,2026-01-06 16:00:00+00:00
+COM-00031,Resolve complaint,2026-01-06 18:06:00+00:00
+COM-00031,Provide feedback,2026-01-06 21:36:00+00:00
+COM-00032,File complaint,2026-01-06 08:19:00+00:00
+COM-00032,Log complaint,2026-01-06 10:37:00+00:00
+COM-00032,Assign complaint to relevant department,2026-01-06 13:55:00+00:00
+COM-00032,Review complaint details,2026-01-06 14:29:00+00:00
+COM-00032,Reject and notify customer,2026-01-06 15:03:00+00:00
+COM-00032,Resolve complaint,2026-01-06 17:53:00+00:00
+COM-00033,File complaint,2026-01-06 08:30:00+00:00
+COM-00033,Log complaint,2026-01-06 09:14:00+00:00
+COM-00033,Assign complaint to relevant department,2026-01-06 10:23:00+00:00
+COM-00033,Review complaint details,2026-01-06 12:40:00+00:00
+COM-00033,Approve and notify customer,2026-01-06 16:25:00+00:00
+COM-00033,Process reimbursement,2026-01-06 19:02:00+00:00
+COM-00033,Resolve complaint,2026-01-06 20:52:00+00:00
+COM-00033,Provide feedback,2026-01-06 21:48:00+00:00
+COM-00034,File complaint,2026-01-06 10:37:00+00:00
+COM-00034,Log complaint,2026-01-06 13:45:00+00:00
+COM-00034,Assign complaint to relevant department,2026-01-06 16:43:00+00:00
+COM-00034,Review complaint details,2026-01-06 17:36:00+00:00
+COM-00034,Reject and notify customer,2026-01-06 20:40:00+00:00
+COM-00034,Resolve complaint,2026-01-06 22:01:00+00:00
+COM-00035,File complaint,2026-01-06 11:11:00+00:00
+COM-00035,Log complaint,2026-01-06 13:59:00+00:00
+COM-00035,Assign complaint to relevant department,2026-01-06 15:36:00+00:00
+COM-00035,Review complaint details,2026-01-06 17:30:00+00:00
+COM-00035,Approve and notify customer,2026-01-06 21:22:00+00:00
+COM-00035,Process reimbursement,2026-01-06 23:36:00+00:00
+COM-00035,Resolve complaint,2026-01-07 01:33:00+00:00
+COM-00035,Provide feedback,2026-01-07 02:05:00+00:00
+COM-00036,File complaint,2026-01-06 09:53:00+00:00
+COM-00036,Log complaint,2026-01-06 10:11:00+00:00
+COM-00036,Assign complaint to relevant department,2026-01-06 11:39:00+00:00
+COM-00036,Review complaint details,2026-01-06 11:46:00+00:00
+COM-00036,Approve and notify customer,2026-01-06 14:18:00+00:00
+COM-00036,Process reimbursement,2026-01-06 16:41:00+00:00
+COM-00036,Resolve complaint,2026-01-06 17:41:00+00:00
+COM-00036,Provide feedback,2026-01-06 20:13:00+00:00
+COM-00037,File complaint,2026-01-06 09:30:00+00:00
+COM-00037,Log complaint,2026-01-06 09:50:00+00:00
+COM-00037,Assign complaint to relevant department,2026-01-06 12:53:00+00:00
+COM-00037,Review complaint details,2026-01-06 15:36:00+00:00
+COM-00037,Reject and notify customer,2026-01-06 15:53:00+00:00
+COM-00037,Resolve complaint,2026-01-06 16:53:00+00:00
+COM-00038,File complaint,2026-01-06 13:33:00+00:00
+COM-00038,Log complaint,2026-01-06 13:43:00+00:00
+COM-00038,Assign complaint to relevant department,2026-01-06 17:25:00+00:00
+COM-00038,Review complaint details,2026-01-06 18:51:00+00:00
+COM-00038,Approve and notify customer,2026-01-06 19:11:00+00:00
+COM-00038,Process reimbursement,2026-01-06 21:24:00+00:00
+COM-00038,Resolve complaint,2026-01-06 22:26:00+00:00
+COM-00039,File complaint,2026-01-06 13:13:00+00:00
+COM-00039,Log complaint,2026-01-06 15:19:00+00:00
+COM-00039,Assign complaint to relevant department,2026-01-06 16:15:00+00:00
+COM-00039,Review complaint details,2026-01-06 18:35:00+00:00
+COM-00039,Approve and notify customer,2026-01-06 19:10:00+00:00
+COM-00039,Process reimbursement,2026-01-06 22:17:00+00:00
+COM-00039,Resolve complaint,2026-01-07 02:04:00+00:00
+COM-00040,File complaint,2026-01-06 14:07:00+00:00
+COM-00040,Log complaint,2026-01-06 16:10:00+00:00
+COM-00040,Assign complaint to relevant department,2026-01-06 17:14:00+00:00
+COM-00040,Review complaint details,2026-01-06 20:36:00+00:00
+COM-00040,Reject and notify customer,2026-01-06 22:39:00+00:00
+COM-00040,Resolve complaint,2026-01-07 02:07:00+00:00
+COM-00041,File complaint,2026-01-06 13:25:00+00:00
+COM-00041,Log complaint,2026-01-06 13:51:00+00:00
+COM-00041,Assign complaint to relevant department,2026-01-06 14:17:00+00:00
+COM-00041,Review complaint details,2026-01-06 17:07:00+00:00
+COM-00041,Approve and notify customer,2026-01-06 18:59:00+00:00
+COM-00041,Process reimbursement,2026-01-06 20:31:00+00:00
+COM-00041,Resolve complaint,2026-01-06 22:21:00+00:00
+COM-00041,Provide feedback,2026-01-07 00:08:00+00:00
+COM-00042,File complaint,2026-01-06 17:22:00+00:00
+COM-00042,Log complaint,2026-01-06 20:30:00+00:00
+COM-00042,Assign complaint to relevant department,2026-01-06 20:45:00+00:00
+COM-00042,Review complaint details,2026-01-06 23:39:00+00:00
+COM-00042,Reject and notify customer,2026-01-07 02:28:00+00:00
+COM-00042,Resolve complaint,2026-01-07 05:15:00+00:00
+COM-00043,File complaint,2026-01-06 14:13:00+00:00
+COM-00043,Log complaint,2026-01-06 15:58:00+00:00
+COM-00043,Assign complaint to relevant department,2026-01-06 19:06:00+00:00
+COM-00043,Review complaint details,2026-01-06 20:34:00+00:00
+COM-00043,Reject and notify customer,2026-01-07 00:00:00+00:00
+COM-00043,Resolve complaint,2026-01-07 03:42:00+00:00
+COM-00043,Provide feedback,2026-01-07 04:11:00+00:00
+COM-00044,File complaint,2026-01-06 15:23:00+00:00
+COM-00044,Log complaint,2026-01-06 16:13:00+00:00
+COM-00044,Assign complaint to relevant department,2026-01-06 18:32:00+00:00
+COM-00044,Review complaint details,2026-01-06 20:28:00+00:00
+COM-00044,Reject and notify customer,2026-01-06 21:05:00+00:00
+COM-00044,Resolve complaint,2026-01-06 22:55:00+00:00
+COM-00044,Provide feedback,2026-01-06 23:43:00+00:00
+COM-00045,File complaint,2026-01-06 17:12:00+00:00
+COM-00045,Log complaint,2026-01-06 18:17:00+00:00
+COM-00045,Assign complaint to relevant department,2026-01-06 22:02:00+00:00
+COM-00045,Review complaint details,2026-01-07 02:00:00+00:00
+COM-00045,Reject and notify customer,2026-01-07 02:21:00+00:00
+COM-00045,Resolve complaint,2026-01-07 04:16:00+00:00
+COM-00045,Provide feedback,2026-01-07 07:44:00+00:00
+COM-00046,File complaint,2026-01-06 16:54:00+00:00
+COM-00046,Log complaint,2026-01-06 17:08:00+00:00
+COM-00046,Assign complaint to relevant department,2026-01-06 19:56:00+00:00
+COM-00046,Review complaint details,2026-01-06 22:16:00+00:00
+COM-00046,Reject and notify customer,2026-01-07 01:52:00+00:00
+COM-00046,Resolve complaint,2026-01-07 01:57:00+00:00
+COM-00047,File complaint,2026-01-06 20:42:00+00:00
+COM-00047,Log complaint,2026-01-06 23:56:00+00:00
+COM-00047,Assign complaint to relevant department,2026-01-07 03:35:00+00:00
+COM-00047,Review complaint details,2026-01-07 04:37:00+00:00
+COM-00047,Reject and notify customer,2026-01-07 05:21:00+00:00
+COM-00047,Resolve complaint,2026-01-07 07:07:00+00:00
+COM-00047,Provide feedback,2026-01-07 09:13:00+00:00
+COM-00048,File complaint,2026-01-06 18:45:00+00:00
+COM-00048,Log complaint,2026-01-06 22:28:00+00:00
+COM-00048,Assign complaint to relevant department,2026-01-07 00:12:00+00:00
+COM-00048,Review complaint details,2026-01-07 04:05:00+00:00
+COM-00048,Reject and notify customer,2026-01-07 04:22:00+00:00
+COM-00048,Resolve complaint,2026-01-07 05:06:00+00:00
+COM-00049,File complaint,2026-01-06 18:44:00+00:00
+COM-00049,Log complaint,2026-01-06 20:25:00+00:00
+COM-00049,Assign complaint to relevant department,2026-01-06 21:34:00+00:00
+COM-00049,Review complaint details,2026-01-07 01:33:00+00:00
+COM-00049,Approve and notify customer,2026-01-07 04:55:00+00:00
+COM-00049,Process reimbursement,2026-01-07 08:17:00+00:00
+COM-00049,Resolve complaint,2026-01-07 10:15:00+00:00
+COM-00050,File complaint,2026-01-06 21:13:00+00:00
+COM-00050,Log complaint,2026-01-07 00:13:00+00:00
+COM-00050,Assign complaint to relevant department,2026-01-07 03:22:00+00:00
+COM-00050,Review complaint details,2026-01-07 06:44:00+00:00
+COM-00050,Reject and notify customer,2026-01-07 09:08:00+00:00
+COM-00050,Resolve complaint,2026-01-07 11:59:00+00:00
+COM-00051,File complaint,2026-01-06 21:11:00+00:00
+COM-00051,Log complaint,2026-01-06 22:01:00+00:00
+COM-00051,Assign complaint to relevant department,2026-01-06 23:18:00+00:00
+COM-00051,Review complaint details,2026-01-07 00:15:00+00:00
+COM-00051,Reject and notify customer,2026-01-07 00:31:00+00:00
+COM-00051,Resolve complaint,2026-01-07 03:01:00+00:00
+COM-00052,File complaint,2026-01-06 22:01:00+00:00
+COM-00052,Log complaint,2026-01-07 01:14:00+00:00
+COM-00052,Assign complaint to relevant department,2026-01-07 02:36:00+00:00
+COM-00052,Review complaint details,2026-01-07 02:52:00+00:00
+COM-00052,Reject and notify customer,2026-01-07 03:06:00+00:00
+COM-00052,Resolve complaint,2026-01-07 05:37:00+00:00
+COM-00052,Provide feedback,2026-01-07 07:41:00+00:00
+COM-00053,File complaint,2026-01-07 02:50:00+00:00
+COM-00053,Log complaint,2026-01-07 06:30:00+00:00
+COM-00053,Assign complaint to relevant department,2026-01-07 08:47:00+00:00
+COM-00053,Review complaint details,2026-01-07 09:29:00+00:00
+COM-00053,Reject and notify customer,2026-01-07 09:45:00+00:00
+COM-00053,Resolve complaint,2026-01-07 11:57:00+00:00
+COM-00054,File complaint,2026-01-07 02:47:00+00:00
+COM-00054,Log complaint,2026-01-07 03:36:00+00:00
+COM-00054,Assign complaint to relevant department,2026-01-07 03:55:00+00:00
+COM-00054,Review complaint details,2026-01-07 06:29:00+00:00
+COM-00054,Reject and notify customer,2026-01-07 06:48:00+00:00
+COM-00054,Resolve complaint,2026-01-07 09:42:00+00:00
+COM-00054,Provide feedback,2026-01-07 13:24:00+00:00
+COM-00055,File complaint,2026-01-07 01:28:00+00:00
+COM-00055,Log complaint,2026-01-07 02:00:00+00:00
+COM-00055,Assign complaint to relevant department,2026-01-07 05:49:00+00:00
+COM-00055,Review complaint details,2026-01-07 08:16:00+00:00
+COM-00055,Approve and notify customer,2026-01-07 09:21:00+00:00
+COM-00055,Process reimbursement,2026-01-07 11:51:00+00:00
+COM-00055,Resolve complaint,2026-01-07 14:25:00+00:00
+COM-00055,Provide feedback,2026-01-07 14:37:00+00:00
+COM-00056,File complaint,2026-01-07 01:29:00+00:00
+COM-00056,Log complaint,2026-01-07 03:18:00+00:00
+COM-00056,Assign complaint to relevant department,2026-01-07 06:08:00+00:00
+COM-00056,Review complaint details,2026-01-07 08:39:00+00:00
+COM-00056,Approve and notify customer,2026-01-07 11:05:00+00:00
+COM-00056,Process reimbursement,2026-01-07 13:20:00+00:00
+COM-00056,Resolve complaint,2026-01-07 14:42:00+00:00
+COM-00057,File complaint,2026-01-07 02:39:00+00:00
+COM-00057,Log complaint,2026-01-07 05:32:00+00:00
+COM-00057,Assign complaint to relevant department,2026-01-07 08:37:00+00:00
+COM-00057,Review complaint details,2026-01-07 09:59:00+00:00
+COM-00057,Reject and notify customer,2026-01-07 11:02:00+00:00
+COM-00057,Resolve complaint,2026-01-07 12:11:00+00:00
+COM-00058,File complaint,2026-01-07 03:15:00+00:00
+COM-00058,Log complaint,2026-01-07 06:08:00+00:00
+COM-00058,Assign complaint to relevant department,2026-01-07 08:55:00+00:00
+COM-00058,Review complaint details,2026-01-07 10:13:00+00:00
+COM-00058,Approve and notify customer,2026-01-07 12:12:00+00:00
+COM-00058,Process reimbursement,2026-01-07 13:34:00+00:00
+COM-00058,Resolve complaint,2026-01-07 17:33:00+00:00
+COM-00058,Provide feedback,2026-01-07 20:47:00+00:00
+COM-00059,File complaint,2026-01-07 02:58:00+00:00
+COM-00059,Log complaint,2026-01-07 04:57:00+00:00
+COM-00059,Assign complaint to relevant department,2026-01-07 07:38:00+00:00
+COM-00059,Review complaint details,2026-01-07 10:04:00+00:00
+COM-00059,Approve and notify customer,2026-01-07 10:31:00+00:00
+COM-00059,Process reimbursement,2026-01-07 10:51:00+00:00
+COM-00059,Resolve complaint,2026-01-07 13:10:00+00:00
+COM-00060,File complaint,2026-01-07 05:37:00+00:00
+COM-00060,Log complaint,2026-01-07 06:46:00+00:00
+COM-00060,Assign complaint to relevant department,2026-01-07 07:21:00+00:00
+COM-00060,Review complaint details,2026-01-07 11:21:00+00:00
+COM-00060,Reject and notify customer,2026-01-07 12:52:00+00:00
+COM-00060,Resolve complaint,2026-01-07 16:39:00+00:00
+COM-00060,Provide feedback,2026-01-07 16:58:00+00:00
+COM-00061,File complaint,2026-01-07 05:38:00+00:00
+COM-00061,Log complaint,2026-01-07 06:52:00+00:00
+COM-00061,Assign complaint to relevant department,2026-01-07 07:34:00+00:00
+COM-00061,Review complaint details,2026-01-07 09:28:00+00:00
+COM-00061,Reject and notify customer,2026-01-07 13:03:00+00:00
+COM-00061,Resolve complaint,2026-01-07 15:24:00+00:00
+COM-00061,Provide feedback,2026-01-07 18:26:00+00:00
+COM-00062,File complaint,2026-01-07 07:23:00+00:00
+COM-00062,Log complaint,2026-01-07 10:51:00+00:00
+COM-00062,Assign complaint to relevant department,2026-01-07 13:40:00+00:00
+COM-00062,Review complaint details,2026-01-07 15:57:00+00:00
+COM-00062,Approve and notify customer,2026-01-07 16:01:00+00:00
+COM-00062,Process reimbursement,2026-01-07 18:53:00+00:00
+COM-00062,Resolve complaint,2026-01-07 22:24:00+00:00
+COM-00063,File complaint,2026-01-07 07:18:00+00:00
+COM-00063,Log complaint,2026-01-07 11:18:00+00:00
+COM-00063,Assign complaint to relevant department,2026-01-07 14:09:00+00:00
+COM-00063,Review complaint details,2026-01-07 14:37:00+00:00
+COM-00063,Approve and notify customer,2026-01-07 18:23:00+00:00
+COM-00063,Process reimbursement,2026-01-07 18:59:00+00:00
+COM-00063,Resolve complaint,2026-01-07 20:08:00+00:00
+COM-00063,Provide feedback,2026-01-07 20:39:00+00:00
+COM-00064,File complaint,2026-01-07 09:30:00+00:00
+COM-00064,Log complaint,2026-01-07 11:53:00+00:00
+COM-00064,Assign complaint to relevant department,2026-01-07 12:34:00+00:00
+COM-00064,Review complaint details,2026-01-07 13:45:00+00:00
+COM-00064,Approve and notify customer,2026-01-07 14:59:00+00:00
+COM-00064,Process reimbursement,2026-01-07 17:35:00+00:00
+COM-00064,Resolve complaint,2026-01-07 18:30:00+00:00
+COM-00064,Provide feedback,2026-01-07 21:35:00+00:00
+COM-00065,File complaint,2026-01-07 08:00:00+00:00
+COM-00065,Log complaint,2026-01-07 10:57:00+00:00
+COM-00065,Assign complaint to relevant department,2026-01-07 13:41:00+00:00
+COM-00065,Review complaint details,2026-01-07 17:21:00+00:00
+COM-00065,Reject and notify customer,2026-01-07 18:30:00+00:00
+COM-00065,Resolve complaint,2026-01-07 20:41:00+00:00
+COM-00066,File complaint,2026-01-07 09:19:00+00:00
+COM-00066,Log complaint,2026-01-07 13:12:00+00:00
+COM-00066,Assign complaint to relevant department,2026-01-07 17:06:00+00:00
+COM-00066,Review complaint details,2026-01-07 20:44:00+00:00
+COM-00066,Approve and notify customer,2026-01-07 20:59:00+00:00
+COM-00066,Process reimbursement,2026-01-07 21:24:00+00:00
+COM-00066,Resolve complaint,2026-01-08 00:08:00+00:00
+COM-00067,File complaint,2026-01-07 12:46:00+00:00
+COM-00067,Log complaint,2026-01-07 13:58:00+00:00
+COM-00067,Assign complaint to relevant department,2026-01-07 14:11:00+00:00
+COM-00067,Review complaint details,2026-01-07 14:13:00+00:00
+COM-00067,Approve and notify customer,2026-01-07 15:40:00+00:00
+COM-00067,Process reimbursement,2026-01-07 18:59:00+00:00
+COM-00067,Resolve complaint,2026-01-07 19:34:00+00:00
+COM-00067,Provide feedback,2026-01-07 22:19:00+00:00
+COM-00068,File complaint,2026-01-07 10:33:00+00:00
+COM-00068,Log complaint,2026-01-07 13:44:00+00:00
+COM-00068,Assign complaint to relevant department,2026-01-07 15:39:00+00:00
+COM-00068,Review complaint details,2026-01-07 18:02:00+00:00
+COM-00068,Reject and notify customer,2026-01-07 21:04:00+00:00
+COM-00068,Resolve complaint,2026-01-07 22:55:00+00:00
+COM-00069,File complaint,2026-01-07 11:10:00+00:00
+COM-00069,Log complaint,2026-01-07 11:40:00+00:00
+COM-00069,Assign complaint to relevant department,2026-01-07 12:01:00+00:00
+COM-00069,Review complaint details,2026-01-07 15:49:00+00:00
+COM-00069,Reject and notify customer,2026-01-07 18:47:00+00:00
+COM-00069,Resolve complaint,2026-01-07 22:40:00+00:00
+COM-00069,Provide feedback,2026-01-07 23:20:00+00:00
+COM-00070,File complaint,2026-01-07 12:31:00+00:00
+COM-00070,Log complaint,2026-01-07 16:06:00+00:00
+COM-00070,Assign complaint to relevant department,2026-01-07 17:42:00+00:00
+COM-00070,Review complaint details,2026-01-07 20:13:00+00:00
+COM-00070,Reject and notify customer,2026-01-07 22:36:00+00:00
+COM-00070,Resolve complaint,2026-01-07 23:15:00+00:00
+COM-00071,File complaint,2026-01-07 13:54:00+00:00
+COM-00071,Log complaint,2026-01-07 14:06:00+00:00
+COM-00071,Assign complaint to relevant department,2026-01-07 15:26:00+00:00
+COM-00071,Review complaint details,2026-01-07 17:01:00+00:00
+COM-00071,Reject and notify customer,2026-01-07 20:53:00+00:00
+COM-00071,Resolve complaint,2026-01-08 00:53:00+00:00
+COM-00071,Provide feedback,2026-01-08 04:18:00+00:00
+COM-00072,File complaint,2026-01-07 17:22:00+00:00
+COM-00072,Log complaint,2026-01-07 18:55:00+00:00
+COM-00072,Assign complaint to relevant department,2026-01-07 19:50:00+00:00
+COM-00072,Review complaint details,2026-01-07 22:46:00+00:00
+COM-00072,Approve and notify customer,2026-01-07 23:51:00+00:00
+COM-00072,Process reimbursement,2026-01-08 02:43:00+00:00
+COM-00072,Resolve complaint,2026-01-08 03:11:00+00:00
+COM-00072,Provide feedback,2026-01-08 04:43:00+00:00
+COM-00073,File complaint,2026-01-07 18:34:00+00:00
+COM-00073,Log complaint,2026-01-07 22:19:00+00:00
+COM-00073,Assign complaint to relevant department,2026-01-08 00:05:00+00:00
+COM-00073,Review complaint details,2026-01-08 02:45:00+00:00
+COM-00073,Reject and notify customer,2026-01-08 05:58:00+00:00
+COM-00073,Resolve complaint,2026-01-08 06:39:00+00:00
+COM-00073,Provide feedback,2026-01-08 10:37:00+00:00
+COM-00074,File complaint,2026-01-07 19:04:00+00:00
+COM-00074,Log complaint,2026-01-07 19:47:00+00:00
+COM-00074,Assign complaint to relevant department,2026-01-07 23:13:00+00:00
+COM-00074,Review complaint details,2026-01-08 02:42:00+00:00
+COM-00074,Approve and notify customer,2026-01-08 03:29:00+00:00
+COM-00074,Process reimbursement,2026-01-08 07:16:00+00:00
+COM-00074,Resolve complaint,2026-01-08 09:03:00+00:00
+COM-00074,Provide feedback,2026-01-08 09:11:00+00:00
+COM-00075,File complaint,2026-01-07 18:58:00+00:00
+COM-00075,Log complaint,2026-01-07 22:56:00+00:00
+COM-00075,Assign complaint to relevant department,2026-01-08 00:23:00+00:00
+COM-00075,Review complaint details,2026-01-08 03:45:00+00:00
+COM-00075,Approve and notify customer,2026-01-08 07:45:00+00:00
+COM-00075,Process reimbursement,2026-01-08 09:32:00+00:00
+COM-00075,Resolve complaint,2026-01-08 12:59:00+00:00
+COM-00075,Provide feedback,2026-01-08 15:52:00+00:00
+COM-00076,File complaint,2026-01-07 17:34:00+00:00
+COM-00076,Log complaint,2026-01-07 18:16:00+00:00
+COM-00076,Assign complaint to relevant department,2026-01-07 21:39:00+00:00
+COM-00076,Review complaint details,2026-01-08 00:40:00+00:00
+COM-00076,Reject and notify customer,2026-01-08 01:09:00+00:00
+COM-00076,Resolve complaint,2026-01-08 02:48:00+00:00
+COM-00076,Provide feedback,2026-01-08 06:33:00+00:00
+COM-00077,File complaint,2026-01-07 20:14:00+00:00
+COM-00077,Log complaint,2026-01-07 22:16:00+00:00
+COM-00077,Assign complaint to relevant department,2026-01-07 23:14:00+00:00
+COM-00077,Review complaint details,2026-01-08 00:07:00+00:00
+COM-00077,Reject and notify customer,2026-01-08 03:38:00+00:00
+COM-00077,Resolve complaint,2026-01-08 07:35:00+00:00
+COM-00078,File complaint,2026-01-07 19:07:00+00:00
+COM-00078,Log complaint,2026-01-07 20:27:00+00:00
+COM-00078,Assign complaint to relevant department,2026-01-07 23:59:00+00:00
+COM-00078,Review complaint details,2026-01-08 03:24:00+00:00
+COM-00078,Reject and notify customer,2026-01-08 07:09:00+00:00
+COM-00078,Resolve complaint,2026-01-08 08:09:00+00:00
+COM-00079,File complaint,2026-01-07 18:17:00+00:00
+COM-00079,Log complaint,2026-01-07 21:07:00+00:00
+COM-00079,Assign complaint to relevant department,2026-01-07 21:58:00+00:00
+COM-00079,Review complaint details,2026-01-07 23:42:00+00:00
+COM-00079,Approve and notify customer,2026-01-08 01:08:00+00:00
+COM-00079,Process reimbursement,2026-01-08 02:21:00+00:00
+COM-00079,Resolve complaint,2026-01-08 06:04:00+00:00
+COM-00080,File complaint,2026-01-07 21:41:00+00:00
+COM-00080,Log complaint,2026-01-07 22:54:00+00:00
+COM-00080,Assign complaint to relevant department,2026-01-08 00:25:00+00:00
+COM-00080,Review complaint details,2026-01-08 03:11:00+00:00
+COM-00080,Reject and notify customer,2026-01-08 05:23:00+00:00
+COM-00080,Resolve complaint,2026-01-08 07:07:00+00:00
+COM-00081,File complaint,2026-01-07 21:01:00+00:00
+COM-00081,Log complaint,2026-01-07 21:10:00+00:00
+COM-00081,Assign complaint to relevant department,2026-01-07 21:41:00+00:00
+COM-00081,Review complaint details,2026-01-08 01:27:00+00:00
+COM-00081,Approve and notify customer,2026-01-08 02:35:00+00:00
+COM-00081,Process reimbursement,2026-01-08 03:22:00+00:00
+COM-00081,Resolve complaint,2026-01-08 05:52:00+00:00
+COM-00082,File complaint,2026-01-07 20:24:00+00:00
+COM-00082,Log complaint,2026-01-07 20:53:00+00:00
+COM-00082,Assign complaint to relevant department,2026-01-07 23:27:00+00:00
+COM-00082,Review complaint details,2026-01-08 01:20:00+00:00
+COM-00082,Approve and notify customer,2026-01-08 02:50:00+00:00
+COM-00082,Process reimbursement,2026-01-08 05:58:00+00:00
+COM-00082,Resolve complaint,2026-01-08 09:21:00+00:00
+COM-00082,Provide feedback,2026-01-08 10:43:00+00:00
+COM-00083,File complaint,2026-01-07 23:50:00+00:00
+COM-00083,Log complaint,2026-01-08 02:02:00+00:00
+COM-00083,Assign complaint to relevant department,2026-01-08 02:33:00+00:00
+COM-00083,Review complaint details,2026-01-08 04:13:00+00:00
+COM-00083,Reject and notify customer,2026-01-08 08:05:00+00:00
+COM-00083,Resolve complaint,2026-01-08 10:34:00+00:00
+COM-00084,File complaint,2026-01-07 22:49:00+00:00
+COM-00084,Log complaint,2026-01-07 23:02:00+00:00
+COM-00084,Assign complaint to relevant department,2026-01-08 02:05:00+00:00
+COM-00084,Review complaint details,2026-01-08 03:58:00+00:00
+COM-00084,Approve and notify customer,2026-01-08 04:00:00+00:00
+COM-00084,Process reimbursement,2026-01-08 06:15:00+00:00
+COM-00084,Resolve complaint,2026-01-08 10:13:00+00:00
+COM-00084,Provide feedback,2026-01-08 13:41:00+00:00
+COM-00085,File complaint,2026-01-08 01:52:00+00:00
+COM-00085,Log complaint,2026-01-08 04:58:00+00:00
+COM-00085,Assign complaint to relevant department,2026-01-08 08:09:00+00:00
+COM-00085,Review complaint details,2026-01-08 11:19:00+00:00
+COM-00085,Reject and notify customer,2026-01-08 14:12:00+00:00
+COM-00085,Resolve complaint,2026-01-08 15:04:00+00:00
+COM-00086,File complaint,2026-01-08 01:38:00+00:00
+COM-00086,Log complaint,2026-01-08 01:57:00+00:00
+COM-00086,Assign complaint to relevant department,2026-01-08 04:49:00+00:00
+COM-00086,Review complaint details,2026-01-08 08:46:00+00:00
+COM-00086,Approve and notify customer,2026-01-08 10:12:00+00:00
+COM-00086,Process reimbursement,2026-01-08 12:53:00+00:00
+COM-00086,Resolve complaint,2026-01-08 14:15:00+00:00
+COM-00086,Provide feedback,2026-01-08 17:06:00+00:00
+COM-00087,File complaint,2026-01-08 03:12:00+00:00
+COM-00087,Log complaint,2026-01-08 07:04:00+00:00
+COM-00087,Assign complaint to relevant department,2026-01-08 08:22:00+00:00
+COM-00087,Review complaint details,2026-01-08 10:33:00+00:00
+COM-00087,Approve and notify customer,2026-01-08 11:54:00+00:00
+COM-00087,Process reimbursement,2026-01-08 14:46:00+00:00
+COM-00087,Resolve complaint,2026-01-08 16:32:00+00:00
+COM-00088,File complaint,2026-01-08 02:37:00+00:00
+COM-00088,Log complaint,2026-01-08 05:37:00+00:00
+COM-00088,Assign complaint to relevant department,2026-01-08 06:54:00+00:00
+COM-00088,Review complaint details,2026-01-08 09:17:00+00:00
+COM-00088,Approve and notify customer,2026-01-08 09:51:00+00:00
+COM-00088,Process reimbursement,2026-01-08 10:42:00+00:00
+COM-00088,Resolve complaint,2026-01-08 12:31:00+00:00
+COM-00088,Provide feedback,2026-01-08 15:23:00+00:00
+COM-00089,File complaint,2026-01-08 04:40:00+00:00
+COM-00089,Log complaint,2026-01-08 07:53:00+00:00
+COM-00089,Assign complaint to relevant department,2026-01-08 11:46:00+00:00
+COM-00089,Review complaint details,2026-01-08 12:32:00+00:00
+COM-00089,Approve and notify customer,2026-01-08 15:11:00+00:00
+COM-00089,Process reimbursement,2026-01-08 17:38:00+00:00
+COM-00089,Resolve complaint,2026-01-08 18:57:00+00:00
+COM-00089,Provide feedback,2026-01-08 20:42:00+00:00
+COM-00090,File complaint,2026-01-08 06:35:00+00:00
+COM-00090,Log complaint,2026-01-08 06:37:00+00:00
+COM-00090,Assign complaint to relevant department,2026-01-08 07:56:00+00:00
+COM-00090,Review complaint details,2026-01-08 09:11:00+00:00
+COM-00090,Approve and notify customer,2026-01-08 10:06:00+00:00
+COM-00090,Process reimbursement,2026-01-08 11:58:00+00:00
+COM-00090,Resolve complaint,2026-01-08 15:21:00+00:00
+COM-00090,Provide feedback,2026-01-08 17:51:00+00:00
+COM-00091,File complaint,2026-01-08 07:11:00+00:00
+COM-00091,Log complaint,2026-01-08 08:35:00+00:00
+COM-00091,Assign complaint to relevant department,2026-01-08 10:36:00+00:00
+COM-00091,Review complaint details,2026-01-08 12:31:00+00:00
+COM-00091,Reject and notify customer,2026-01-08 14:26:00+00:00
+COM-00091,Resolve complaint,2026-01-08 17:20:00+00:00
+COM-00091,Provide feedback,2026-01-08 18:16:00+00:00
+COM-00092,File complaint,2026-01-08 07:35:00+00:00
+COM-00092,Log complaint,2026-01-08 11:00:00+00:00
+COM-00092,Assign complaint to relevant department,2026-01-08 14:52:00+00:00
+COM-00092,Review complaint details,2026-01-08 18:17:00+00:00
+COM-00092,Approve and notify customer,2026-01-08 21:27:00+00:00
+COM-00092,Process reimbursement,2026-01-08 22:12:00+00:00
+COM-00092,Resolve complaint,2026-01-09 01:02:00+00:00
+COM-00093,File complaint,2026-01-08 07:01:00+00:00
+COM-00093,Log complaint,2026-01-08 09:14:00+00:00
+COM-00093,Assign complaint to relevant department,2026-01-08 12:05:00+00:00
+COM-00093,Review complaint details,2026-01-08 14:49:00+00:00
+COM-00093,Reject and notify customer,2026-01-08 17:29:00+00:00
+COM-00093,Resolve complaint,2026-01-08 18:56:00+00:00
+COM-00093,Provide feedback,2026-01-08 19:21:00+00:00
+COM-00094,File complaint,2026-01-08 09:16:00+00:00
+COM-00094,Log complaint,2026-01-08 10:37:00+00:00
+COM-00094,Assign complaint to relevant department,2026-01-08 11:36:00+00:00
+COM-00094,Review complaint details,2026-01-08 15:04:00+00:00
+COM-00094,Reject and notify customer,2026-01-08 15:56:00+00:00
+COM-00094,Resolve complaint,2026-01-08 16:35:00+00:00
+COM-00095,File complaint,2026-01-08 06:43:00+00:00
+COM-00095,Log complaint,2026-01-08 07:47:00+00:00
+COM-00095,Assign complaint to relevant department,2026-01-08 09:50:00+00:00
+COM-00095,Review complaint details,2026-01-08 12:28:00+00:00
+COM-00095,Approve and notify customer,2026-01-08 16:07:00+00:00
+COM-00095,Process reimbursement,2026-01-08 19:25:00+00:00
+COM-00095,Resolve complaint,2026-01-08 19:45:00+00:00
+COM-00095,Provide feedback,2026-01-08 21:43:00+00:00
+COM-00096,File complaint,2026-01-08 11:16:00+00:00
+COM-00096,Log complaint,2026-01-08 13:59:00+00:00
+COM-00096,Assign complaint to relevant department,2026-01-08 16:28:00+00:00
+COM-00096,Review complaint details,2026-01-08 17:19:00+00:00
+COM-00096,Reject and notify customer,2026-01-08 20:24:00+00:00
+COM-00096,Resolve complaint,2026-01-08 23:24:00+00:00
+COM-00096,Provide feedback,2026-01-09 01:04:00+00:00
+COM-00097,File complaint,2026-01-08 10:20:00+00:00
+COM-00097,Log complaint,2026-01-08 11:24:00+00:00
+COM-00097,Assign complaint to relevant department,2026-01-08 12:03:00+00:00
+COM-00097,Review complaint details,2026-01-08 14:52:00+00:00
+COM-00097,Approve and notify customer,2026-01-08 17:50:00+00:00
+COM-00097,Process reimbursement,2026-01-08 17:53:00+00:00
+COM-00097,Resolve complaint,2026-01-08 21:43:00+00:00
+COM-00097,Provide feedback,2026-01-09 00:57:00+00:00
+COM-00098,File complaint,2026-01-08 12:15:00+00:00
+COM-00098,Log complaint,2026-01-08 14:05:00+00:00
+COM-00098,Assign complaint to relevant department,2026-01-08 15:03:00+00:00
+COM-00098,Review complaint details,2026-01-08 15:50:00+00:00
+COM-00098,Reject and notify customer,2026-01-08 19:17:00+00:00
+COM-00098,Resolve complaint,2026-01-08 22:17:00+00:00
+COM-00098,Provide feedback,2026-01-09 00:31:00+00:00
+COM-00099,File complaint,2026-01-08 10:12:00+00:00
+COM-00099,Log complaint,2026-01-08 12:36:00+00:00
+COM-00099,Assign complaint to relevant department,2026-01-08 13:41:00+00:00
+COM-00099,Review complaint details,2026-01-08 17:37:00+00:00
+COM-00099,Approve and notify customer,2026-01-08 21:16:00+00:00
+COM-00099,Process reimbursement,2026-01-08 21:49:00+00:00
+COM-00099,Resolve complaint,2026-01-08 23:47:00+00:00
+COM-00099,Provide feedback,2026-01-09 00:23:00+00:00
+COM-00100,File complaint,2026-01-08 13:54:00+00:00
+COM-00100,Log complaint,2026-01-08 16:11:00+00:00
+COM-00100,Assign complaint to relevant department,2026-01-08 18:36:00+00:00
+COM-00100,Review complaint details,2026-01-08 21:10:00+00:00
+COM-00100,Reject and notify customer,2026-01-08 22:33:00+00:00
+COM-00100,Resolve complaint,2026-01-09 01:48:00+00:00
+COM-00101,File complaint,2026-01-08 14:41:00+00:00
+COM-00101,Log complaint,2026-01-08 18:11:00+00:00
+COM-00101,Assign complaint to relevant department,2026-01-08 21:17:00+00:00
+COM-00101,Review complaint details,2026-01-09 01:07:00+00:00
+COM-00101,Reject and notify customer,2026-01-09 03:18:00+00:00
+COM-00101,Resolve complaint,2026-01-09 05:09:00+00:00
+COM-00102,File complaint,2026-01-08 15:14:00+00:00
+COM-00102,Log complaint,2026-01-08 19:05:00+00:00
+COM-00102,Assign complaint to relevant department,2026-01-08 19:47:00+00:00
+COM-00102,Review complaint details,2026-01-08 22:59:00+00:00
+COM-00102,Reject and notify customer,2026-01-09 02:41:00+00:00
+COM-00102,Resolve complaint,2026-01-09 04:44:00+00:00
+COM-00102,Provide feedback,2026-01-09 06:41:00+00:00
+COM-00103,File complaint,2026-01-08 17:10:00+00:00
+COM-00103,Log complaint,2026-01-08 18:15:00+00:00
+COM-00103,Assign complaint to relevant department,2026-01-08 21:52:00+00:00
+COM-00103,Review complaint details,2026-01-09 00:37:00+00:00
+COM-00103,Reject and notify customer,2026-01-09 01:49:00+00:00
+COM-00103,Resolve complaint,2026-01-09 05:07:00+00:00
+COM-00104,File complaint,2026-01-08 17:13:00+00:00
+COM-00104,Log complaint,2026-01-08 19:55:00+00:00
+COM-00104,Assign complaint to relevant department,2026-01-08 20:58:00+00:00
+COM-00104,Review complaint details,2026-01-08 22:10:00+00:00
+COM-00104,Approve and notify customer,2026-01-09 00:04:00+00:00
+COM-00104,Process reimbursement,2026-01-09 00:25:00+00:00
+COM-00104,Resolve complaint,2026-01-09 03:29:00+00:00
+COM-00104,Provide feedback,2026-01-09 04:44:00+00:00
+COM-00105,File complaint,2026-01-08 16:53:00+00:00
+COM-00105,Log complaint,2026-01-08 18:20:00+00:00
+COM-00105,Assign complaint to relevant department,2026-01-08 19:43:00+00:00
+COM-00105,Review complaint details,2026-01-08 23:33:00+00:00
+COM-00105,Approve and notify customer,2026-01-09 01:53:00+00:00
+COM-00105,Process reimbursement,2026-01-09 02:15:00+00:00
+COM-00105,Resolve complaint,2026-01-09 02:52:00+00:00
+COM-00105,Provide feedback,2026-01-09 03:32:00+00:00
+COM-00106,File complaint,2026-01-08 17:56:00+00:00
+COM-00106,Log complaint,2026-01-08 20:55:00+00:00
+COM-00106,Assign complaint to relevant department,2026-01-08 21:36:00+00:00
+COM-00106,Review complaint details,2026-01-09 00:38:00+00:00
+COM-00106,Approve and notify customer,2026-01-09 01:34:00+00:00
+COM-00106,Process reimbursement,2026-01-09 01:52:00+00:00
+COM-00106,Resolve complaint,2026-01-09 03:40:00+00:00
+COM-00107,File complaint,2026-01-08 18:39:00+00:00
+COM-00107,Log complaint,2026-01-08 20:59:00+00:00
+COM-00107,Assign complaint to relevant department,2026-01-08 23:00:00+00:00
+COM-00107,Review complaint details,2026-01-09 00:48:00+00:00
+COM-00107,Approve and notify customer,2026-01-09 01:05:00+00:00
+COM-00107,Process reimbursement,2026-01-09 01:59:00+00:00
+COM-00107,Resolve complaint,2026-01-09 05:34:00+00:00
+COM-00108,File complaint,2026-01-08 19:52:00+00:00
+COM-00108,Log complaint,2026-01-08 23:45:00+00:00
+COM-00108,Assign complaint to relevant department,2026-01-09 03:04:00+00:00
+COM-00108,Review complaint details,2026-01-09 05:35:00+00:00
+COM-00108,Approve and notify customer,2026-01-09 08:35:00+00:00
+COM-00108,Process reimbursement,2026-01-09 08:42:00+00:00
+COM-00108,Resolve complaint,2026-01-09 12:23:00+00:00
+COM-00109,File complaint,2026-01-08 21:08:00+00:00
+COM-00109,Log complaint,2026-01-08 23:12:00+00:00
+COM-00109,Assign complaint to relevant department,2026-01-08 23:15:00+00:00
+COM-00109,Review complaint details,2026-01-09 00:47:00+00:00
+COM-00109,Reject and notify customer,2026-01-09 02:05:00+00:00
+COM-00109,Resolve complaint,2026-01-09 05:19:00+00:00
+COM-00110,File complaint,2026-01-09 00:03:00+00:00
+COM-00110,Log complaint,2026-01-09 03:53:00+00:00
+COM-00110,Assign complaint to relevant department,2026-01-09 07:28:00+00:00
+COM-00110,Review complaint details,2026-01-09 09:17:00+00:00
+COM-00110,Approve and notify customer,2026-01-09 11:36:00+00:00
+COM-00110,Process reimbursement,2026-01-09 14:49:00+00:00
+COM-00110,Resolve complaint,2026-01-09 17:59:00+00:00
+COM-00111,File complaint,2026-01-09 01:03:00+00:00
+COM-00111,Log complaint,2026-01-09 03:39:00+00:00
+COM-00111,Assign complaint to relevant department,2026-01-09 07:30:00+00:00
+COM-00111,Review complaint details,2026-01-09 08:28:00+00:00
+COM-00111,Reject and notify customer,2026-01-09 10:34:00+00:00
+COM-00111,Resolve complaint,2026-01-09 11:32:00+00:00
+COM-00112,File complaint,2026-01-09 00:09:00+00:00
+COM-00112,Log complaint,2026-01-09 02:15:00+00:00
+COM-00112,Assign complaint to relevant department,2026-01-09 02:24:00+00:00
+COM-00112,Review complaint details,2026-01-09 04:05:00+00:00
+COM-00112,Approve and notify customer,2026-01-09 05:33:00+00:00
+COM-00112,Process reimbursement,2026-01-09 08:26:00+00:00
+COM-00112,Resolve complaint,2026-01-09 11:21:00+00:00
+COM-00112,Provide feedback,2026-01-09 14:47:00+00:00
+COM-00113,File complaint,2026-01-09 02:19:00+00:00
+COM-00113,Log complaint,2026-01-09 03:03:00+00:00
+COM-00113,Assign complaint to relevant department,2026-01-09 06:40:00+00:00
+COM-00113,Review complaint details,2026-01-09 08:41:00+00:00
+COM-00113,Approve and notify customer,2026-01-09 12:38:00+00:00
+COM-00113,Process reimbursement,2026-01-09 13:12:00+00:00
+COM-00113,Resolve complaint,2026-01-09 15:53:00+00:00
+COM-00113,Provide feedback,2026-01-09 18:11:00+00:00
+COM-00114,File complaint,2026-01-09 03:14:00+00:00
+COM-00114,Log complaint,2026-01-09 04:56:00+00:00
+COM-00114,Assign complaint to relevant department,2026-01-09 07:29:00+00:00
+COM-00114,Review complaint details,2026-01-09 09:55:00+00:00
+COM-00114,Approve and notify customer,2026-01-09 12:46:00+00:00
+COM-00114,Process reimbursement,2026-01-09 12:54:00+00:00
+COM-00114,Resolve complaint,2026-01-09 13:17:00+00:00
+COM-00115,File complaint,2026-01-09 02:38:00+00:00
+COM-00115,Log complaint,2026-01-09 03:14:00+00:00
+COM-00115,Assign complaint to relevant department,2026-01-09 06:57:00+00:00
+COM-00115,Review complaint details,2026-01-09 08:57:00+00:00
+COM-00115,Approve and notify customer,2026-01-09 09:45:00+00:00
+COM-00115,Process reimbursement,2026-01-09 09:59:00+00:00
+COM-00115,Resolve complaint,2026-01-09 11:07:00+00:00
+COM-00115,Provide feedback,2026-01-09 12:46:00+00:00
+COM-00116,File complaint,2026-01-09 02:29:00+00:00
+COM-00116,Log complaint,2026-01-09 04:27:00+00:00
+COM-00116,Assign complaint to relevant department,2026-01-09 05:52:00+00:00
+COM-00116,Review complaint details,2026-01-09 07:20:00+00:00
+COM-00116,Reject and notify customer,2026-01-09 10:36:00+00:00
+COM-00116,Resolve complaint,2026-01-09 14:23:00+00:00
+COM-00117,File complaint,2026-01-09 03:39:00+00:00
+COM-00117,Log complaint,2026-01-09 06:53:00+00:00
+COM-00117,Assign complaint to relevant department,2026-01-09 10:27:00+00:00
+COM-00117,Review complaint details,2026-01-09 12:16:00+00:00
+COM-00117,Reject and notify customer,2026-01-09 13:22:00+00:00
+COM-00117,Resolve complaint,2026-01-09 16:57:00+00:00
+COM-00117,Provide feedback,2026-01-09 17:19:00+00:00
+COM-00118,File complaint,2026-01-09 03:37:00+00:00
+COM-00118,Log complaint,2026-01-09 06:50:00+00:00
+COM-00118,Assign complaint to relevant department,2026-01-09 09:10:00+00:00
+COM-00118,Review complaint details,2026-01-09 09:25:00+00:00
+COM-00118,Approve and notify customer,2026-01-09 10:56:00+00:00
+COM-00118,Process reimbursement,2026-01-09 11:55:00+00:00
+COM-00118,Resolve complaint,2026-01-09 14:43:00+00:00
+COM-00119,File complaint,2026-01-09 07:05:00+00:00
+COM-00119,Log complaint,2026-01-09 09:53:00+00:00
+COM-00119,Assign complaint to relevant department,2026-01-09 10:05:00+00:00
+COM-00119,Review complaint details,2026-01-09 13:20:00+00:00
+COM-00119,Approve and notify customer,2026-01-09 13:29:00+00:00
+COM-00119,Process reimbursement,2026-01-09 14:34:00+00:00
+COM-00119,Resolve complaint,2026-01-09 15:27:00+00:00
+COM-00120,File complaint,2026-01-09 06:32:00+00:00
+COM-00120,Log complaint,2026-01-09 07:13:00+00:00
+COM-00120,Assign complaint to relevant department,2026-01-09 08:16:00+00:00
+COM-00120,Review complaint details,2026-01-09 08:50:00+00:00
+COM-00120,Approve and notify customer,2026-01-09 10:53:00+00:00
+COM-00120,Process reimbursement,2026-01-09 13:46:00+00:00
+COM-00120,Resolve complaint,2026-01-09 14:17:00+00:00
+COM-00121,File complaint,2026-01-09 06:05:00+00:00
+COM-00121,Log complaint,2026-01-09 08:06:00+00:00
+COM-00121,Assign complaint to relevant department,2026-01-09 11:07:00+00:00
+COM-00121,Review complaint details,2026-01-09 12:14:00+00:00
+COM-00121,Approve and notify customer,2026-01-09 15:32:00+00:00
+COM-00121,Process reimbursement,2026-01-09 17:08:00+00:00
+COM-00121,Resolve complaint,2026-01-09 17:52:00+00:00
+COM-00122,File complaint,2026-01-09 09:07:00+00:00
+COM-00122,Log complaint,2026-01-09 12:20:00+00:00
+COM-00122,Assign complaint to relevant department,2026-01-09 15:25:00+00:00
+COM-00122,Review complaint details,2026-01-09 15:56:00+00:00
+COM-00122,Approve and notify customer,2026-01-09 19:17:00+00:00
+COM-00122,Process reimbursement,2026-01-09 22:48:00+00:00
+COM-00122,Resolve complaint,2026-01-09 23:31:00+00:00
+COM-00122,Provide feedback,2026-01-10 00:52:00+00:00
+COM-00123,File complaint,2026-01-09 09:18:00+00:00
+COM-00123,Log complaint,2026-01-09 09:26:00+00:00
+COM-00123,Assign complaint to relevant department,2026-01-09 13:25:00+00:00
+COM-00123,Review complaint details,2026-01-09 14:46:00+00:00
+COM-00123,Reject and notify customer,2026-01-09 17:15:00+00:00
+COM-00123,Resolve complaint,2026-01-09 20:10:00+00:00
+COM-00124,File complaint,2026-01-09 09:24:00+00:00
+COM-00124,Log complaint,2026-01-09 12:29:00+00:00
+COM-00124,Assign complaint to relevant department,2026-01-09 13:21:00+00:00
+COM-00124,Review complaint details,2026-01-09 13:42:00+00:00
+COM-00124,Reject and notify customer,2026-01-09 16:15:00+00:00
+COM-00124,Resolve complaint,2026-01-09 19:13:00+00:00
+COM-00125,File complaint,2026-01-09 10:10:00+00:00
+COM-00125,Log complaint,2026-01-09 10:38:00+00:00
+COM-00125,Assign complaint to relevant department,2026-01-09 13:38:00+00:00
+COM-00125,Review complaint details,2026-01-09 16:57:00+00:00
+COM-00125,Reject and notify customer,2026-01-09 18:16:00+00:00
+COM-00125,Resolve complaint,2026-01-09 21:55:00+00:00
+COM-00125,Provide feedback,2026-01-10 00:52:00+00:00
+COM-00126,File complaint,2026-01-09 13:55:00+00:00
+COM-00126,Log complaint,2026-01-09 14:27:00+00:00
+COM-00126,Assign complaint to relevant department,2026-01-09 17:52:00+00:00
+COM-00126,Review complaint details,2026-01-09 20:18:00+00:00
+COM-00126,Reject and notify customer,2026-01-09 23:40:00+00:00
+COM-00126,Resolve complaint,2026-01-09 23:52:00+00:00
+COM-00127,File complaint,2026-01-09 13:34:00+00:00
+COM-00127,Log complaint,2026-01-09 15:25:00+00:00
+COM-00127,Assign complaint to relevant department,2026-01-09 18:16:00+00:00
+COM-00127,Review complaint details,2026-01-09 19:52:00+00:00
+COM-00127,Approve and notify customer,2026-01-09 20:11:00+00:00
+COM-00127,Process reimbursement,2026-01-09 22:22:00+00:00
+COM-00127,Resolve complaint,2026-01-10 01:09:00+00:00
+COM-00127,Provide feedback,2026-01-10 02:38:00+00:00
+COM-00128,File complaint,2026-01-09 15:01:00+00:00
+COM-00128,Log complaint,2026-01-09 16:50:00+00:00
+COM-00128,Assign complaint to relevant department,2026-01-09 20:22:00+00:00
+COM-00128,Review complaint details,2026-01-09 22:29:00+00:00
+COM-00128,Approve and notify customer,2026-01-09 22:58:00+00:00
+COM-00128,Process reimbursement,2026-01-10 00:50:00+00:00
+COM-00128,Resolve complaint,2026-01-10 02:24:00+00:00
+COM-00128,Provide feedback,2026-01-10 05:08:00+00:00
+COM-00129,File complaint,2026-01-09 15:28:00+00:00
+COM-00129,Log complaint,2026-01-09 16:09:00+00:00
+COM-00129,Assign complaint to relevant department,2026-01-09 18:02:00+00:00
+COM-00129,Review complaint details,2026-01-09 18:49:00+00:00
+COM-00129,Approve and notify customer,2026-01-09 21:58:00+00:00
+COM-00129,Process reimbursement,2026-01-10 00:13:00+00:00
+COM-00129,Resolve complaint,2026-01-10 03:01:00+00:00
+COM-00129,Provide feedback,2026-01-10 04:12:00+00:00
+COM-00130,File complaint,2026-01-09 17:16:00+00:00
+COM-00130,Log complaint,2026-01-09 21:13:00+00:00
+COM-00130,Assign complaint to relevant department,2026-01-09 23:32:00+00:00
+COM-00130,Review complaint details,2026-01-10 02:52:00+00:00
+COM-00130,Approve and notify customer,2026-01-10 04:57:00+00:00
+COM-00130,Process reimbursement,2026-01-10 06:58:00+00:00
+COM-00130,Resolve complaint,2026-01-10 08:51:00+00:00
+COM-00131,File complaint,2026-01-09 16:18:00+00:00
+COM-00131,Log complaint,2026-01-09 17:42:00+00:00
+COM-00131,Assign complaint to relevant department,2026-01-09 21:22:00+00:00
+COM-00131,Review complaint details,2026-01-09 22:26:00+00:00
+COM-00131,Approve and notify customer,2026-01-10 02:00:00+00:00
+COM-00131,Process reimbursement,2026-01-10 02:24:00+00:00
+COM-00131,Resolve complaint,2026-01-10 03:37:00+00:00
+COM-00131,Provide feedback,2026-01-10 07:24:00+00:00
+COM-00132,File complaint,2026-01-09 17:14:00+00:00
+COM-00132,Log complaint,2026-01-09 20:28:00+00:00
+COM-00132,Assign complaint to relevant department,2026-01-09 22:28:00+00:00
+COM-00132,Review complaint details,2026-01-10 00:55:00+00:00
+COM-00132,Reject and notify customer,2026-01-10 03:33:00+00:00
+COM-00132,Resolve complaint,2026-01-10 06:26:00+00:00
+COM-00133,File complaint,2026-01-09 18:31:00+00:00
+COM-00133,Log complaint,2026-01-09 18:40:00+00:00
+COM-00133,Assign complaint to relevant department,2026-01-09 20:48:00+00:00
+COM-00133,Review complaint details,2026-01-10 00:27:00+00:00
+COM-00133,Approve and notify customer,2026-01-10 01:52:00+00:00
+COM-00133,Process reimbursement,2026-01-10 02:40:00+00:00
+COM-00133,Resolve complaint,2026-01-10 04:46:00+00:00
+COM-00133,Provide feedback,2026-01-10 05:42:00+00:00
+COM-00134,File complaint,2026-01-09 21:19:00+00:00
+COM-00134,Log complaint,2026-01-09 22:27:00+00:00
+COM-00134,Assign complaint to relevant department,2026-01-09 23:56:00+00:00
+COM-00134,Review complaint details,2026-01-10 01:09:00+00:00
+COM-00134,Reject and notify customer,2026-01-10 04:56:00+00:00
+COM-00134,Resolve complaint,2026-01-10 07:30:00+00:00
+COM-00135,File complaint,2026-01-09 20:57:00+00:00
+COM-00135,Log complaint,2026-01-09 21:01:00+00:00
+COM-00135,Assign complaint to relevant department,2026-01-09 23:15:00+00:00
+COM-00135,Review complaint details,2026-01-10 00:05:00+00:00
+COM-00135,Reject and notify customer,2026-01-10 00:28:00+00:00
+COM-00135,Resolve complaint,2026-01-10 01:31:00+00:00
+COM-00135,Provide feedback,2026-01-10 04:37:00+00:00
+COM-00136,File complaint,2026-01-09 21:37:00+00:00
+COM-00136,Log complaint,2026-01-10 00:01:00+00:00
+COM-00136,Assign complaint to relevant department,2026-01-10 03:17:00+00:00
+COM-00136,Review complaint details,2026-01-10 04:20:00+00:00
+COM-00136,Reject and notify customer,2026-01-10 07:18:00+00:00
+COM-00136,Resolve complaint,2026-01-10 09:21:00+00:00
+COM-00137,File complaint,2026-01-10 00:01:00+00:00
+COM-00137,Log complaint,2026-01-10 02:08:00+00:00
+COM-00137,Assign complaint to relevant department,2026-01-10 04:04:00+00:00
+COM-00137,Review complaint details,2026-01-10 07:28:00+00:00
+COM-00137,Reject and notify customer,2026-01-10 07:34:00+00:00
+COM-00137,Resolve complaint,2026-01-10 07:59:00+00:00
+COM-00138,File complaint,2026-01-09 22:37:00+00:00
+COM-00138,Log complaint,2026-01-10 00:22:00+00:00
+COM-00138,Assign complaint to relevant department,2026-01-10 03:21:00+00:00
+COM-00138,Review complaint details,2026-01-10 04:25:00+00:00
+COM-00138,Reject and notify customer,2026-01-10 05:45:00+00:00
+COM-00138,Resolve complaint,2026-01-10 08:36:00+00:00
+COM-00139,File complaint,2026-01-10 00:34:00+00:00
+COM-00139,Log complaint,2026-01-10 02:37:00+00:00
+COM-00139,Assign complaint to relevant department,2026-01-10 05:00:00+00:00
+COM-00139,Review complaint details,2026-01-10 07:17:00+00:00
+COM-00139,Reject and notify customer,2026-01-10 08:47:00+00:00
+COM-00139,Resolve complaint,2026-01-10 10:37:00+00:00
+COM-00139,Provide feedback,2026-01-10 13:49:00+00:00
+COM-00140,File complaint,2026-01-10 01:39:00+00:00
+COM-00140,Log complaint,2026-01-10 03:11:00+00:00
+COM-00140,Assign complaint to relevant department,2026-01-10 06:12:00+00:00
+COM-00140,Review complaint details,2026-01-10 08:10:00+00:00
+COM-00140,Reject and notify customer,2026-01-10 09:21:00+00:00
+COM-00140,Resolve complaint,2026-01-10 10:41:00+00:00
+COM-00140,Provide feedback,2026-01-10 11:47:00+00:00
+COM-00141,File complaint,2026-01-10 01:19:00+00:00
+COM-00141,Log complaint,2026-01-10 04:25:00+00:00
+COM-00141,Assign complaint to relevant department,2026-01-10 05:16:00+00:00
+COM-00141,Review complaint details,2026-01-10 06:38:00+00:00
+COM-00141,Reject and notify customer,2026-01-10 07:10:00+00:00
+COM-00141,Resolve complaint,2026-01-10 10:22:00+00:00
+COM-00141,Provide feedback,2026-01-10 12:41:00+00:00
+COM-00142,File complaint,2026-01-10 02:06:00+00:00
+COM-00142,Log complaint,2026-01-10 03:03:00+00:00
+COM-00142,Assign complaint to relevant department,2026-01-10 06:14:00+00:00
+COM-00142,Review complaint details,2026-01-10 08:19:00+00:00
+COM-00142,Approve and notify customer,2026-01-10 09:31:00+00:00
+COM-00142,Process reimbursement,2026-01-10 12:38:00+00:00
+COM-00142,Resolve complaint,2026-01-10 15:10:00+00:00
+COM-00142,Provide feedback,2026-01-10 18:26:00+00:00
+COM-00143,File complaint,2026-01-10 05:01:00+00:00
+COM-00143,Log complaint,2026-01-10 06:15:00+00:00
+COM-00143,Assign complaint to relevant department,2026-01-10 06:42:00+00:00
+COM-00143,Review complaint details,2026-01-10 10:17:00+00:00
+COM-00143,Reject and notify customer,2026-01-10 11:08:00+00:00
+COM-00143,Resolve complaint,2026-01-10 12:25:00+00:00
+COM-00144,File complaint,2026-01-10 04:35:00+00:00
+COM-00144,Log complaint,2026-01-10 05:22:00+00:00
+COM-00144,Assign complaint to relevant department,2026-01-10 06:41:00+00:00
+COM-00144,Review complaint details,2026-01-10 06:46:00+00:00
+COM-00144,Approve and notify customer,2026-01-10 09:49:00+00:00
+COM-00144,Process reimbursement,2026-01-10 12:07:00+00:00
+COM-00144,Resolve complaint,2026-01-10 12:41:00+00:00
+COM-00144,Provide feedback,2026-01-10 13:53:00+00:00
+COM-00145,File complaint,2026-01-10 03:26:00+00:00
+COM-00145,Log complaint,2026-01-10 05:49:00+00:00
+COM-00145,Assign complaint to relevant department,2026-01-10 07:05:00+00:00
+COM-00145,Review complaint details,2026-01-10 10:05:00+00:00
+COM-00145,Reject and notify customer,2026-01-10 10:39:00+00:00
+COM-00145,Resolve complaint,2026-01-10 13:24:00+00:00
+COM-00145,Provide feedback,2026-01-10 17:08:00+00:00
+COM-00146,File complaint,2026-01-10 04:46:00+00:00
+COM-00146,Log complaint,2026-01-10 08:31:00+00:00
+COM-00146,Assign complaint to relevant department,2026-01-10 08:36:00+00:00
+COM-00146,Review complaint details,2026-01-10 11:04:00+00:00
+COM-00146,Reject and notify customer,2026-01-10 12:18:00+00:00
+COM-00146,Resolve complaint,2026-01-10 14:20:00+00:00
+COM-00146,Provide feedback,2026-01-10 16:24:00+00:00
+COM-00147,File complaint,2026-01-10 06:48:00+00:00
+COM-00147,Log complaint,2026-01-10 07:37:00+00:00
+COM-00147,Assign complaint to relevant department,2026-01-10 07:52:00+00:00
+COM-00147,Review complaint details,2026-01-10 08:58:00+00:00
+COM-00147,Reject and notify customer,2026-01-10 12:40:00+00:00
+COM-00147,Resolve complaint,2026-01-10 14:44:00+00:00
+COM-00148,File complaint,2026-01-10 09:10:00+00:00
+COM-00148,Log complaint,2026-01-10 09:28:00+00:00
+COM-00148,Assign complaint to relevant department,2026-01-10 11:12:00+00:00
+COM-00148,Review complaint details,2026-01-10 13:19:00+00:00
+COM-00148,Reject and notify customer,2026-01-10 13:39:00+00:00
+COM-00148,Resolve complaint,2026-01-10 16:08:00+00:00
+COM-00149,File complaint,2026-01-10 10:00:00+00:00
+COM-00149,Log complaint,2026-01-10 10:15:00+00:00
+COM-00149,Assign complaint to relevant department,2026-01-10 10:55:00+00:00
+COM-00149,Review complaint details,2026-01-10 11:35:00+00:00
+COM-00149,Approve and notify customer,2026-01-10 15:04:00+00:00
+COM-00149,Process reimbursement,2026-01-10 17:30:00+00:00
+COM-00149,Resolve complaint,2026-01-10 18:49:00+00:00
+COM-00149,Provide feedback,2026-01-10 19:12:00+00:00
+COM-00150,File complaint,2026-01-10 08:11:00+00:00
+COM-00150,Log complaint,2026-01-10 10:35:00+00:00
+COM-00150,Assign complaint to relevant department,2026-01-10 13:52:00+00:00
+COM-00150,Review complaint details,2026-01-10 15:40:00+00:00
+COM-00150,Reject and notify customer,2026-01-10 18:17:00+00:00
+COM-00150,Resolve complaint,2026-01-10 20:51:00+00:00
+COM-00150,Provide feedback,2026-01-11 00:15:00+00:00
+COM-00151,File complaint,2026-01-10 10:02:00+00:00
+COM-00151,Log complaint,2026-01-10 13:22:00+00:00
+COM-00151,Assign complaint to relevant department,2026-01-10 15:37:00+00:00
+COM-00151,Review complaint details,2026-01-10 17:16:00+00:00
+COM-00151,Approve and notify customer,2026-01-10 19:13:00+00:00
+COM-00151,Process reimbursement,2026-01-10 23:07:00+00:00
+COM-00151,Resolve complaint,2026-01-11 01:02:00+00:00
+COM-00151,Provide feedback,2026-01-11 02:20:00+00:00
+COM-00152,File complaint,2026-01-10 12:14:00+00:00
+COM-00152,Log complaint,2026-01-10 13:34:00+00:00
+COM-00152,Assign complaint to relevant department,2026-01-10 16:01:00+00:00
+COM-00152,Review complaint details,2026-01-10 18:41:00+00:00
+COM-00152,Reject and notify customer,2026-01-10 18:58:00+00:00
+COM-00152,Resolve complaint,2026-01-10 21:36:00+00:00
+COM-00153,File complaint,2026-01-10 13:57:00+00:00
+COM-00153,Log complaint,2026-01-10 14:52:00+00:00
+COM-00153,Assign complaint to relevant department,2026-01-10 17:34:00+00:00
+COM-00153,Review complaint details,2026-01-10 18:30:00+00:00
+COM-00153,Reject and notify customer,2026-01-10 19:39:00+00:00
+COM-00153,Resolve complaint,2026-01-10 22:30:00+00:00
+COM-00153,Provide feedback,2026-01-10 22:52:00+00:00
+COM-00154,File complaint,2026-01-10 12:08:00+00:00
+COM-00154,Log complaint,2026-01-10 12:54:00+00:00
+COM-00154,Assign complaint to relevant department,2026-01-10 15:17:00+00:00
+COM-00154,Review complaint details,2026-01-10 15:38:00+00:00
+COM-00154,Reject and notify customer,2026-01-10 16:20:00+00:00
+COM-00154,Resolve complaint,2026-01-10 16:22:00+00:00
+COM-00155,File complaint,2026-01-10 13:59:00+00:00
+COM-00155,Log complaint,2026-01-10 16:57:00+00:00
+COM-00155,Assign complaint to relevant department,2026-01-10 19:31:00+00:00
+COM-00155,Review complaint details,2026-01-10 21:33:00+00:00
+COM-00155,Approve and notify customer,2026-01-10 22:49:00+00:00
+COM-00155,Process reimbursement,2026-01-10 22:59:00+00:00
+COM-00155,Resolve complaint,2026-01-11 00:00:00+00:00
+COM-00155,Provide feedback,2026-01-11 01:15:00+00:00
+COM-00156,File complaint,2026-01-10 15:44:00+00:00
+COM-00156,Log complaint,2026-01-10 19:26:00+00:00
+COM-00156,Assign complaint to relevant department,2026-01-10 21:24:00+00:00
+COM-00156,Review complaint details,2026-01-10 21:44:00+00:00
+COM-00156,Approve and notify customer,2026-01-11 00:41:00+00:00
+COM-00156,Process reimbursement,2026-01-11 01:42:00+00:00
+COM-00156,Resolve complaint,2026-01-11 05:40:00+00:00
+COM-00157,File complaint,2026-01-10 16:44:00+00:00
+COM-00157,Log complaint,2026-01-10 20:08:00+00:00
+COM-00157,Assign complaint to relevant department,2026-01-10 22:50:00+00:00
+COM-00157,Review complaint details,2026-01-11 01:22:00+00:00
+COM-00157,Reject and notify customer,2026-01-11 04:13:00+00:00
+COM-00157,Resolve complaint,2026-01-11 07:40:00+00:00
+COM-00157,Provide feedback,2026-01-11 08:32:00+00:00
+COM-00158,File complaint,2026-01-10 14:51:00+00:00
+COM-00158,Log complaint,2026-01-10 17:12:00+00:00
+COM-00158,Assign complaint to relevant department,2026-01-10 18:11:00+00:00
+COM-00158,Review complaint details,2026-01-10 20:58:00+00:00
+COM-00158,Reject and notify customer,2026-01-10 21:38:00+00:00
+COM-00158,Resolve complaint,2026-01-11 01:32:00+00:00
+COM-00158,Provide feedback,2026-01-11 02:42:00+00:00
+COM-00159,File complaint,2026-01-10 15:03:00+00:00
+COM-00159,Log complaint,2026-01-10 15:20:00+00:00
+COM-00159,Assign complaint to relevant department,2026-01-10 16:04:00+00:00
+COM-00159,Review complaint details,2026-01-10 19:28:00+00:00
+COM-00159,Approve and notify customer,2026-01-10 20:48:00+00:00
+COM-00159,Process reimbursement,2026-01-10 23:22:00+00:00
+COM-00159,Resolve complaint,2026-01-11 02:35:00+00:00
+COM-00159,Provide feedback,2026-01-11 06:08:00+00:00
+COM-00160,File complaint,2026-01-10 19:57:00+00:00
+COM-00160,Log complaint,2026-01-10 21:12:00+00:00
+COM-00160,Assign complaint to relevant department,2026-01-10 23:06:00+00:00
+COM-00160,Review complaint details,2026-01-10 23:39:00+00:00
+COM-00160,Approve and notify customer,2026-01-11 01:40:00+00:00
+COM-00160,Process reimbursement,2026-01-11 04:38:00+00:00
+COM-00160,Resolve complaint,2026-01-11 05:57:00+00:00
+COM-00161,File complaint,2026-01-10 18:07:00+00:00
+COM-00161,Log complaint,2026-01-10 20:17:00+00:00
+COM-00161,Assign complaint to relevant department,2026-01-10 22:37:00+00:00
+COM-00161,Review complaint details,2026-01-11 00:45:00+00:00
+COM-00161,Approve and notify customer,2026-01-11 02:39:00+00:00
+COM-00161,Process reimbursement,2026-01-11 03:01:00+00:00
+COM-00161,Resolve complaint,2026-01-11 05:36:00+00:00
+COM-00161,Provide feedback,2026-01-11 05:48:00+00:00
+COM-00162,File complaint,2026-01-10 21:06:00+00:00
+COM-00162,Log complaint,2026-01-10 22:30:00+00:00
+COM-00162,Assign complaint to relevant department,2026-01-11 01:06:00+00:00
+COM-00162,Review complaint details,2026-01-11 02:12:00+00:00
+COM-00162,Approve and notify customer,2026-01-11 02:20:00+00:00
+COM-00162,Process reimbursement,2026-01-11 02:45:00+00:00
+COM-00162,Resolve complaint,2026-01-11 03:45:00+00:00
+COM-00163,File complaint,2026-01-10 21:46:00+00:00
+COM-00163,Log complaint,2026-01-10 21:53:00+00:00
+COM-00163,Assign complaint to relevant department,2026-01-11 01:10:00+00:00
+COM-00163,Review complaint details,2026-01-11 04:04:00+00:00
+COM-00163,Reject and notify customer,2026-01-11 07:36:00+00:00
+COM-00163,Resolve complaint,2026-01-11 08:46:00+00:00
+COM-00163,Provide feedback,2026-01-11 11:15:00+00:00
+COM-00164,File complaint,2026-01-10 22:41:00+00:00
+COM-00164,Log complaint,2026-01-11 01:56:00+00:00
+COM-00164,Assign complaint to relevant department,2026-01-11 02:42:00+00:00
+COM-00164,Review complaint details,2026-01-11 04:44:00+00:00
+COM-00164,Approve and notify customer,2026-01-11 06:58:00+00:00
+COM-00164,Process reimbursement,2026-01-11 09:46:00+00:00
+COM-00164,Resolve complaint,2026-01-11 11:41:00+00:00
+COM-00165,File complaint,2026-01-10 20:52:00+00:00
+COM-00165,Log complaint,2026-01-10 23:23:00+00:00
+COM-00165,Assign complaint to relevant department,2026-01-11 01:16:00+00:00
+COM-00165,Review complaint details,2026-01-11 04:00:00+00:00
+COM-00165,Approve and notify customer,2026-01-11 07:30:00+00:00
+COM-00165,Process reimbursement,2026-01-11 09:37:00+00:00
+COM-00165,Resolve complaint,2026-01-11 10:02:00+00:00
+COM-00166,File complaint,2026-01-10 22:40:00+00:00
+COM-00166,Log complaint,2026-01-11 00:26:00+00:00
+COM-00166,Assign complaint to relevant department,2026-01-11 01:53:00+00:00
+COM-00166,Review complaint details,2026-01-11 03:17:00+00:00
+COM-00166,Reject and notify customer,2026-01-11 06:10:00+00:00
+COM-00166,Resolve complaint,2026-01-11 06:38:00+00:00
+COM-00167,File complaint,2026-01-10 23:00:00+00:00
+COM-00167,Log complaint,2026-01-11 00:47:00+00:00
+COM-00167,Assign complaint to relevant department,2026-01-11 03:46:00+00:00
+COM-00167,Review complaint details,2026-01-11 05:54:00+00:00
+COM-00167,Reject and notify customer,2026-01-11 07:09:00+00:00
+COM-00167,Resolve complaint,2026-01-11 10:00:00+00:00
+COM-00168,File complaint,2026-01-11 02:00:00+00:00
+COM-00168,Log complaint,2026-01-11 05:16:00+00:00
+COM-00168,Assign complaint to relevant department,2026-01-11 07:38:00+00:00
+COM-00168,Review complaint details,2026-01-11 07:49:00+00:00
+COM-00168,Reject and notify customer,2026-01-11 09:47:00+00:00
+COM-00168,Resolve complaint,2026-01-11 10:11:00+00:00
+COM-00168,Provide feedback,2026-01-11 11:33:00+00:00
+COM-00169,File complaint,2026-01-11 00:31:00+00:00
+COM-00169,Log complaint,2026-01-11 01:02:00+00:00
+COM-00169,Assign complaint to relevant department,2026-01-11 04:21:00+00:00
+COM-00169,Review complaint details,2026-01-11 06:06:00+00:00
+COM-00169,Approve and notify customer,2026-01-11 09:49:00+00:00
+COM-00169,Process reimbursement,2026-01-11 12:02:00+00:00
+COM-00169,Resolve complaint,2026-01-11 15:35:00+00:00
+COM-00169,Provide feedback,2026-01-11 15:37:00+00:00
+COM-00170,File complaint,2026-01-11 04:20:00+00:00
+COM-00170,Log complaint,2026-01-11 06:40:00+00:00
+COM-00170,Assign complaint to relevant department,2026-01-11 08:40:00+00:00
+COM-00170,Review complaint details,2026-01-11 10:27:00+00:00
+COM-00170,Approve and notify customer,2026-01-11 10:42:00+00:00
+COM-00170,Process reimbursement,2026-01-11 11:32:00+00:00
+COM-00170,Resolve complaint,2026-01-11 13:46:00+00:00
+COM-00170,Provide feedback,2026-01-11 15:20:00+00:00
+COM-00171,File complaint,2026-01-11 05:15:00+00:00
+COM-00171,Log complaint,2026-01-11 07:24:00+00:00
+COM-00171,Assign complaint to relevant department,2026-01-11 10:06:00+00:00
+COM-00171,Review complaint details,2026-01-11 12:01:00+00:00
+COM-00171,Reject and notify customer,2026-01-11 15:17:00+00:00
+COM-00171,Resolve complaint,2026-01-11 15:32:00+00:00
+COM-00171,Provide feedback,2026-01-11 16:26:00+00:00
+COM-00172,File complaint,2026-01-11 05:01:00+00:00
+COM-00172,Log complaint,2026-01-11 05:36:00+00:00
+COM-00172,Assign complaint to relevant department,2026-01-11 09:35:00+00:00
+COM-00172,Review complaint details,2026-01-11 10:50:00+00:00
+COM-00172,Approve and notify customer,2026-01-11 12:44:00+00:00
+COM-00172,Process reimbursement,2026-01-11 16:31:00+00:00
+COM-00172,Resolve complaint,2026-01-11 19:31:00+00:00
+COM-00173,File complaint,2026-01-11 04:19:00+00:00
+COM-00173,Log complaint,2026-01-11 04:28:00+00:00
+COM-00173,Assign complaint to relevant department,2026-01-11 07:11:00+00:00
+COM-00173,Review complaint details,2026-01-11 09:48:00+00:00
+COM-00173,Reject and notify customer,2026-01-11 13:14:00+00:00
+COM-00173,Resolve complaint,2026-01-11 14:17:00+00:00
+COM-00173,Provide feedback,2026-01-11 17:20:00+00:00
+COM-00174,File complaint,2026-01-11 05:32:00+00:00
+COM-00174,Log complaint,2026-01-11 07:55:00+00:00
+COM-00174,Assign complaint to relevant department,2026-01-11 08:00:00+00:00
+COM-00174,Review complaint details,2026-01-11 10:23:00+00:00
+COM-00174,Approve and notify customer,2026-01-11 12:09:00+00:00
+COM-00174,Process reimbursement,2026-01-11 12:34:00+00:00
+COM-00174,Resolve complaint,2026-01-11 13:33:00+00:00
+COM-00174,Provide feedback,2026-01-11 17:10:00+00:00
+COM-00175,File complaint,2026-01-11 06:30:00+00:00
+COM-00175,Log complaint,2026-01-11 07:02:00+00:00
+COM-00175,Assign complaint to relevant department,2026-01-11 09:49:00+00:00
+COM-00175,Review complaint details,2026-01-11 13:24:00+00:00
+COM-00175,Reject and notify customer,2026-01-11 14:05:00+00:00
+COM-00175,Resolve complaint,2026-01-11 16:14:00+00:00
+COM-00175,Provide feedback,2026-01-11 20:14:00+00:00
+COM-00176,File complaint,2026-01-11 07:24:00+00:00
+COM-00176,Log complaint,2026-01-11 10:26:00+00:00
+COM-00176,Assign complaint to relevant department,2026-01-11 11:37:00+00:00
+COM-00176,Review complaint details,2026-01-11 13:25:00+00:00
+COM-00176,Reject and notify customer,2026-01-11 17:00:00+00:00
+COM-00176,Resolve complaint,2026-01-11 19:05:00+00:00
+COM-00176,Provide feedback,2026-01-11 21:07:00+00:00
+COM-00177,File complaint,2026-01-11 07:46:00+00:00
+COM-00177,Log complaint,2026-01-11 10:09:00+00:00
+COM-00177,Assign complaint to relevant department,2026-01-11 10:48:00+00:00
+COM-00177,Review complaint details,2026-01-11 12:28:00+00:00
+COM-00177,Approve and notify customer,2026-01-11 13:18:00+00:00
+COM-00177,Process reimbursement,2026-01-11 17:15:00+00:00
+COM-00177,Resolve complaint,2026-01-11 19:50:00+00:00
+COM-00178,File complaint,2026-01-11 10:11:00+00:00
+COM-00178,Log complaint,2026-01-11 13:58:00+00:00
+COM-00178,Assign complaint to relevant department,2026-01-11 14:34:00+00:00
+COM-00178,Review complaint details,2026-01-11 18:17:00+00:00
+COM-00178,Reject and notify customer,2026-01-11 18:36:00+00:00
+COM-00178,Resolve complaint,2026-01-11 19:48:00+00:00
+COM-00179,File complaint,2026-01-11 09:25:00+00:00
+COM-00179,Log complaint,2026-01-11 12:48:00+00:00
+COM-00179,Assign complaint to relevant department,2026-01-11 14:59:00+00:00
+COM-00179,Review complaint details,2026-01-11 16:09:00+00:00
+COM-00179,Approve and notify customer,2026-01-11 19:41:00+00:00
+COM-00179,Process reimbursement,2026-01-11 19:43:00+00:00
+COM-00179,Resolve complaint,2026-01-11 20:57:00+00:00
+COM-00179,Provide feedback,2026-01-12 00:04:00+00:00
+COM-00180,File complaint,2026-01-11 12:15:00+00:00
+COM-00180,Log complaint,2026-01-11 14:47:00+00:00
+COM-00180,Assign complaint to relevant department,2026-01-11 17:17:00+00:00
+COM-00180,Review complaint details,2026-01-11 20:07:00+00:00
+COM-00180,Reject and notify customer,2026-01-11 22:14:00+00:00
+COM-00180,Resolve complaint,2026-01-12 01:57:00+00:00
+COM-00181,File complaint,2026-01-11 10:59:00+00:00
+COM-00181,Log complaint,2026-01-11 13:18:00+00:00
+COM-00181,Assign complaint to relevant department,2026-01-11 15:23:00+00:00
+COM-00181,Review complaint details,2026-01-11 16:53:00+00:00
+COM-00181,Reject and notify customer,2026-01-11 18:20:00+00:00
+COM-00181,Resolve complaint,2026-01-11 20:43:00+00:00
+COM-00182,File complaint,2026-01-11 11:55:00+00:00
+COM-00182,Log complaint,2026-01-11 13:53:00+00:00
+COM-00182,Assign complaint to relevant department,2026-01-11 17:53:00+00:00
+COM-00182,Review complaint details,2026-01-11 19:17:00+00:00
+COM-00182,Approve and notify customer,2026-01-11 23:01:00+00:00
+COM-00182,Process reimbursement,2026-01-11 23:51:00+00:00
+COM-00182,Resolve complaint,2026-01-12 02:51:00+00:00
+COM-00183,File complaint,2026-01-11 13:20:00+00:00
+COM-00183,Log complaint,2026-01-11 15:00:00+00:00
+COM-00183,Assign complaint to relevant department,2026-01-11 16:01:00+00:00
+COM-00183,Review complaint details,2026-01-11 19:42:00+00:00
+COM-00183,Approve and notify customer,2026-01-11 23:02:00+00:00
+COM-00183,Process reimbursement,2026-01-12 00:49:00+00:00
+COM-00183,Resolve complaint,2026-01-12 01:02:00+00:00
+COM-00184,File complaint,2026-01-11 14:49:00+00:00
+COM-00184,Log complaint,2026-01-11 16:52:00+00:00
+COM-00184,Assign complaint to relevant department,2026-01-11 19:54:00+00:00
+COM-00184,Review complaint details,2026-01-11 23:49:00+00:00
+COM-00184,Reject and notify customer,2026-01-12 03:18:00+00:00
+COM-00184,Resolve complaint,2026-01-12 04:57:00+00:00
+COM-00185,File complaint,2026-01-11 15:22:00+00:00
+COM-00185,Log complaint,2026-01-11 18:46:00+00:00
+COM-00185,Assign complaint to relevant department,2026-01-11 22:18:00+00:00
+COM-00185,Review complaint details,2026-01-12 01:06:00+00:00
+COM-00185,Reject and notify customer,2026-01-12 01:46:00+00:00
+COM-00185,Resolve complaint,2026-01-12 03:54:00+00:00
+COM-00186,File complaint,2026-01-11 13:14:00+00:00
+COM-00186,Log complaint,2026-01-11 15:24:00+00:00
+COM-00186,Assign complaint to relevant department,2026-01-11 17:57:00+00:00
+COM-00186,Review complaint details,2026-01-11 19:23:00+00:00
+COM-00186,Approve and notify customer,2026-01-11 23:07:00+00:00
+COM-00186,Process reimbursement,2026-01-11 23:34:00+00:00
+COM-00186,Resolve complaint,2026-01-12 03:19:00+00:00
+COM-00186,Provide feedback,2026-01-12 06:57:00+00:00
+COM-00187,File complaint,2026-01-11 14:08:00+00:00
+COM-00187,Log complaint,2026-01-11 16:24:00+00:00
+COM-00187,Assign complaint to relevant department,2026-01-11 20:19:00+00:00
+COM-00187,Review complaint details,2026-01-11 22:17:00+00:00
+COM-00187,Approve and notify customer,2026-01-11 22:22:00+00:00
+COM-00187,Process reimbursement,2026-01-12 01:28:00+00:00
+COM-00187,Resolve complaint,2026-01-12 02:06:00+00:00
+COM-00187,Provide feedback,2026-01-12 03:52:00+00:00
+COM-00188,File complaint,2026-01-11 15:50:00+00:00
+COM-00188,Log complaint,2026-01-11 16:11:00+00:00
+COM-00188,Assign complaint to relevant department,2026-01-11 18:13:00+00:00
+COM-00188,Review complaint details,2026-01-11 21:35:00+00:00
+COM-00188,Approve and notify customer,2026-01-11 22:44:00+00:00
+COM-00188,Process reimbursement,2026-01-12 00:12:00+00:00
+COM-00188,Resolve complaint,2026-01-12 02:53:00+00:00
+COM-00189,File complaint,2026-01-11 18:52:00+00:00
+COM-00189,Log complaint,2026-01-11 19:14:00+00:00
+COM-00189,Assign complaint to relevant department,2026-01-11 22:54:00+00:00
+COM-00189,Review complaint details,2026-01-12 00:20:00+00:00
+COM-00189,Approve and notify customer,2026-01-12 04:00:00+00:00
+COM-00189,Process reimbursement,2026-01-12 06:54:00+00:00
+COM-00189,Resolve complaint,2026-01-12 10:35:00+00:00
+COM-00190,File complaint,2026-01-11 18:56:00+00:00
+COM-00190,Log complaint,2026-01-11 20:19:00+00:00
+COM-00190,Assign complaint to relevant department,2026-01-11 23:01:00+00:00
+COM-00190,Review complaint details,2026-01-12 02:06:00+00:00
+COM-00190,Reject and notify customer,2026-01-12 05:55:00+00:00
+COM-00190,Resolve complaint,2026-01-12 09:11:00+00:00
+COM-00190,Provide feedback,2026-01-12 11:17:00+00:00
+COM-00191,File complaint,2026-01-11 18:42:00+00:00
+COM-00191,Log complaint,2026-01-11 21:22:00+00:00
+COM-00191,Assign complaint to relevant department,2026-01-11 21:41:00+00:00
+COM-00191,Review complaint details,2026-01-11 22:43:00+00:00
+COM-00191,Reject and notify customer,2026-01-12 01:26:00+00:00
+COM-00191,Resolve complaint,2026-01-12 04:23:00+00:00
+COM-00191,Provide feedback,2026-01-12 08:20:00+00:00
+COM-00192,File complaint,2026-01-11 20:12:00+00:00
+COM-00192,Log complaint,2026-01-11 23:25:00+00:00
+COM-00192,Assign complaint to relevant department,2026-01-11 23:50:00+00:00
+COM-00192,Review complaint details,2026-01-12 01:43:00+00:00
+COM-00192,Reject and notify customer,2026-01-12 02:10:00+00:00
+COM-00192,Resolve complaint,2026-01-12 05:26:00+00:00
+COM-00192,Provide feedback,2026-01-12 08:10:00+00:00
+COM-00193,File complaint,2026-01-11 21:24:00+00:00
+COM-00193,Log complaint,2026-01-11 22:08:00+00:00
+COM-00193,Assign complaint to relevant department,2026-01-12 01:07:00+00:00
+COM-00193,Review complaint details,2026-01-12 02:25:00+00:00
+COM-00193,Reject and notify customer,2026-01-12 06:18:00+00:00
+COM-00193,Resolve complaint,2026-01-12 06:27:00+00:00
+COM-00193,Provide feedback,2026-01-12 06:40:00+00:00
+COM-00194,File complaint,2026-01-11 23:40:00+00:00
+COM-00194,Log complaint,2026-01-11 23:56:00+00:00
+COM-00194,Assign complaint to relevant department,2026-01-12 01:13:00+00:00
+COM-00194,Review complaint details,2026-01-12 02:46:00+00:00
+COM-00194,Reject and notify customer,2026-01-12 04:23:00+00:00
+COM-00194,Resolve complaint,2026-01-12 06:15:00+00:00
+COM-00194,Provide feedback,2026-01-12 06:54:00+00:00
+COM-00195,File complaint,2026-01-11 23:08:00+00:00
+COM-00195,Log complaint,2026-01-12 00:55:00+00:00
+COM-00195,Assign complaint to relevant department,2026-01-12 03:21:00+00:00
+COM-00195,Review complaint details,2026-01-12 06:17:00+00:00
+COM-00195,Approve and notify customer,2026-01-12 09:41:00+00:00
+COM-00195,Process reimbursement,2026-01-12 10:29:00+00:00
+COM-00195,Resolve complaint,2026-01-12 11:14:00+00:00
+COM-00195,Provide feedback,2026-01-12 12:00:00+00:00
+COM-00196,File complaint,2026-01-11 23:44:00+00:00
+COM-00196,Log complaint,2026-01-12 03:28:00+00:00
+COM-00196,Assign complaint to relevant department,2026-01-12 05:07:00+00:00
+COM-00196,Review complaint details,2026-01-12 07:47:00+00:00
+COM-00196,Reject and notify customer,2026-01-12 10:43:00+00:00
+COM-00196,Resolve complaint,2026-01-12 11:46:00+00:00
+COM-00197,File complaint,2026-01-12 02:09:00+00:00
+COM-00197,Log complaint,2026-01-12 04:40:00+00:00
+COM-00197,Assign complaint to relevant department,2026-01-12 05:18:00+00:00
+COM-00197,Review complaint details,2026-01-12 06:19:00+00:00
+COM-00197,Reject and notify customer,2026-01-12 08:19:00+00:00
+COM-00197,Resolve complaint,2026-01-12 11:04:00+00:00
+COM-00198,File complaint,2026-01-12 00:50:00+00:00
+COM-00198,Log complaint,2026-01-12 01:57:00+00:00
+COM-00198,Assign complaint to relevant department,2026-01-12 04:49:00+00:00
+COM-00198,Review complaint details,2026-01-12 04:53:00+00:00
+COM-00198,Reject and notify customer,2026-01-12 08:45:00+00:00
+COM-00198,Resolve complaint,2026-01-12 12:12:00+00:00
+COM-00199,File complaint,2026-01-12 03:47:00+00:00
+COM-00199,Log complaint,2026-01-12 05:02:00+00:00
+COM-00199,Assign complaint to relevant department,2026-01-12 07:57:00+00:00
+COM-00199,Review complaint details,2026-01-12 10:18:00+00:00
+COM-00199,Approve and notify customer,2026-01-12 11:00:00+00:00
+COM-00199,Process reimbursement,2026-01-12 11:20:00+00:00
+COM-00199,Resolve complaint,2026-01-12 13:15:00+00:00
+COM-00199,Provide feedback,2026-01-12 14:45:00+00:00
+COM-00200,File complaint,2026-01-12 02:33:00+00:00
+COM-00200,Log complaint,2026-01-12 05:18:00+00:00
+COM-00200,Assign complaint to relevant department,2026-01-12 07:08:00+00:00
+COM-00200,Review complaint details,2026-01-12 10:06:00+00:00
+COM-00200,Reject and notify customer,2026-01-12 11:12:00+00:00
+COM-00200,Resolve complaint,2026-01-12 13:10:00+00:00
+COM-00201,File complaint,2026-01-12 02:50:00+00:00
+COM-00201,Log complaint,2026-01-12 04:30:00+00:00
+COM-00201,Assign complaint to relevant department,2026-01-12 08:10:00+00:00
+COM-00201,Review complaint details,2026-01-12 10:15:00+00:00
+COM-00201,Approve and notify customer,2026-01-12 10:44:00+00:00
+COM-00201,Process reimbursement,2026-01-12 11:46:00+00:00
+COM-00201,Resolve complaint,2026-01-12 13:25:00+00:00
+COM-00201,Provide feedback,2026-01-12 15:53:00+00:00
+COM-00202,File complaint,2026-01-12 05:17:00+00:00
+COM-00202,Log complaint,2026-01-12 06:34:00+00:00
+COM-00202,Assign complaint to relevant department,2026-01-12 09:35:00+00:00
+COM-00202,Review complaint details,2026-01-12 10:52:00+00:00
+COM-00202,Reject and notify customer,2026-01-12 10:59:00+00:00
+COM-00202,Resolve complaint,2026-01-12 14:33:00+00:00
+COM-00202,Provide feedback,2026-01-12 17:23:00+00:00
+COM-00203,File complaint,2026-01-12 04:55:00+00:00
+COM-00203,Log complaint,2026-01-12 04:59:00+00:00
+COM-00203,Assign complaint to relevant department,2026-01-12 07:25:00+00:00
+COM-00203,Review complaint details,2026-01-12 11:08:00+00:00
+COM-00203,Reject and notify customer,2026-01-12 14:05:00+00:00
+COM-00203,Resolve complaint,2026-01-12 17:26:00+00:00
+COM-00203,Provide feedback,2026-01-12 20:38:00+00:00
+COM-00204,File complaint,2026-01-12 07:49:00+00:00
+COM-00204,Log complaint,2026-01-12 10:26:00+00:00
+COM-00204,Assign complaint to relevant department,2026-01-12 13:38:00+00:00
+COM-00204,Review complaint details,2026-01-12 15:47:00+00:00
+COM-00204,Approve and notify customer,2026-01-12 19:22:00+00:00
+COM-00204,Process reimbursement,2026-01-12 23:15:00+00:00
+COM-00204,Resolve complaint,2026-01-13 03:08:00+00:00
+COM-00204,Provide feedback,2026-01-13 04:23:00+00:00
+COM-00205,File complaint,2026-01-12 07:05:00+00:00
+COM-00205,Log complaint,2026-01-12 10:32:00+00:00
+COM-00205,Assign complaint to relevant department,2026-01-12 12:04:00+00:00
+COM-00205,Review complaint details,2026-01-12 13:02:00+00:00
+COM-00205,Approve and notify customer,2026-01-12 15:46:00+00:00
+COM-00205,Process reimbursement,2026-01-12 16:36:00+00:00
+COM-00205,Resolve complaint,2026-01-12 19:16:00+00:00
+COM-00205,Provide feedback,2026-01-12 20:22:00+00:00
+COM-00206,File complaint,2026-01-12 08:53:00+00:00
+COM-00206,Log complaint,2026-01-12 12:29:00+00:00
+COM-00206,Assign complaint to relevant department,2026-01-12 13:06:00+00:00
+COM-00206,Review complaint details,2026-01-12 15:48:00+00:00
+COM-00206,Approve and notify customer,2026-01-12 16:14:00+00:00
+COM-00206,Process reimbursement,2026-01-12 20:07:00+00:00
+COM-00206,Resolve complaint,2026-01-12 22:49:00+00:00
+COM-00206,Provide feedback,2026-01-13 01:36:00+00:00
+COM-00207,File complaint,2026-01-12 07:28:00+00:00
+COM-00207,Log complaint,2026-01-12 10:51:00+00:00
+COM-00207,Assign complaint to relevant department,2026-01-12 12:45:00+00:00
+COM-00207,Review complaint details,2026-01-12 12:55:00+00:00
+COM-00207,Reject and notify customer,2026-01-12 15:25:00+00:00
+COM-00207,Resolve complaint,2026-01-12 17:00:00+00:00
+COM-00207,Provide feedback,2026-01-12 20:09:00+00:00
+COM-00208,File complaint,2026-01-12 06:53:00+00:00
+COM-00208,Log complaint,2026-01-12 10:47:00+00:00
+COM-00208,Assign complaint to relevant department,2026-01-12 12:04:00+00:00
+COM-00208,Review complaint details,2026-01-12 13:29:00+00:00
+COM-00208,Approve and notify customer,2026-01-12 16:42:00+00:00
+COM-00208,Process reimbursement,2026-01-12 18:30:00+00:00
+COM-00208,Resolve complaint,2026-01-12 19:16:00+00:00
+COM-00209,File complaint,2026-01-12 07:33:00+00:00
+COM-00209,Log complaint,2026-01-12 10:56:00+00:00
+COM-00209,Assign complaint to relevant department,2026-01-12 13:16:00+00:00
+COM-00209,Review complaint details,2026-01-12 17:02:00+00:00
+COM-00209,Reject and notify customer,2026-01-12 18:37:00+00:00
+COM-00209,Resolve complaint,2026-01-12 20:54:00+00:00
+COM-00209,Provide feedback,2026-01-12 23:04:00+00:00
+COM-00210,File complaint,2026-01-12 11:11:00+00:00
+COM-00210,Log complaint,2026-01-12 11:55:00+00:00
+COM-00210,Assign complaint to relevant department,2026-01-12 13:02:00+00:00
+COM-00210,Review complaint details,2026-01-12 16:57:00+00:00
+COM-00210,Reject and notify customer,2026-01-12 20:30:00+00:00
+COM-00210,Resolve complaint,2026-01-12 22:35:00+00:00
+COM-00210,Provide feedback,2026-01-13 02:03:00+00:00
+COM-00211,File complaint,2026-01-12 11:32:00+00:00
+COM-00211,Log complaint,2026-01-12 15:16:00+00:00
+COM-00211,Assign complaint to relevant department,2026-01-12 16:44:00+00:00
+COM-00211,Review complaint details,2026-01-12 20:11:00+00:00
+COM-00211,Reject and notify customer,2026-01-12 20:42:00+00:00
+COM-00211,Resolve complaint,2026-01-12 22:43:00+00:00
+COM-00212,File complaint,2026-01-12 09:11:00+00:00
+COM-00212,Log complaint,2026-01-12 12:26:00+00:00
+COM-00212,Assign complaint to relevant department,2026-01-12 13:25:00+00:00
+COM-00212,Review complaint details,2026-01-12 17:07:00+00:00
+COM-00212,Approve and notify customer,2026-01-12 20:02:00+00:00
+COM-00212,Process reimbursement,2026-01-12 23:09:00+00:00
+COM-00212,Resolve complaint,2026-01-13 02:03:00+00:00
+COM-00212,Provide feedback,2026-01-13 03:46:00+00:00
+COM-00213,File complaint,2026-01-12 11:24:00+00:00
+COM-00213,Log complaint,2026-01-12 11:49:00+00:00
+COM-00213,Assign complaint to relevant department,2026-01-12 15:13:00+00:00
+COM-00213,Review complaint details,2026-01-12 16:56:00+00:00
+COM-00213,Approve and notify customer,2026-01-12 17:01:00+00:00
+COM-00213,Process reimbursement,2026-01-12 18:10:00+00:00
+COM-00213,Resolve complaint,2026-01-12 20:29:00+00:00
+COM-00213,Provide feedback,2026-01-12 21:02:00+00:00
+COM-00214,File complaint,2026-01-12 12:28:00+00:00
+COM-00214,Log complaint,2026-01-12 15:22:00+00:00
+COM-00214,Assign complaint to relevant department,2026-01-12 18:35:00+00:00
+COM-00214,Review complaint details,2026-01-12 21:29:00+00:00
+COM-00214,Approve and notify customer,2026-01-12 22:38:00+00:00
+COM-00214,Process reimbursement,2026-01-13 01:09:00+00:00
+COM-00214,Resolve complaint,2026-01-13 02:48:00+00:00
+COM-00215,File complaint,2026-01-12 13:55:00+00:00
+COM-00215,Log complaint,2026-01-12 14:24:00+00:00
+COM-00215,Assign complaint to relevant department,2026-01-12 17:18:00+00:00
+COM-00215,Review complaint details,2026-01-12 18:19:00+00:00
+COM-00215,Approve and notify customer,2026-01-12 20:21:00+00:00
+COM-00215,Process reimbursement,2026-01-12 20:29:00+00:00
+COM-00215,Resolve complaint,2026-01-12 23:09:00+00:00
+COM-00216,File complaint,2026-01-12 14:59:00+00:00
+COM-00216,Log complaint,2026-01-12 18:55:00+00:00
+COM-00216,Assign complaint to relevant department,2026-01-12 21:33:00+00:00
+COM-00216,Review complaint details,2026-01-12 22:31:00+00:00
+COM-00216,Reject and notify customer,2026-01-13 01:18:00+00:00
+COM-00216,Resolve complaint,2026-01-13 01:36:00+00:00
+COM-00216,Provide feedback,2026-01-13 04:20:00+00:00
+COM-00217,File complaint,2026-01-12 18:32:00+00:00
+COM-00217,Log complaint,2026-01-12 21:33:00+00:00
+COM-00217,Assign complaint to relevant department,2026-01-12 22:52:00+00:00
+COM-00217,Review complaint details,2026-01-13 01:40:00+00:00
+COM-00217,Reject and notify customer,2026-01-13 03:26:00+00:00
+COM-00217,Resolve complaint,2026-01-13 03:57:00+00:00
+COM-00218,File complaint,2026-01-12 15:13:00+00:00
+COM-00218,Log complaint,2026-01-12 15:24:00+00:00
+COM-00218,Assign complaint to relevant department,2026-01-12 16:43:00+00:00
+COM-00218,Review complaint details,2026-01-12 18:51:00+00:00
+COM-00218,Reject and notify customer,2026-01-12 19:22:00+00:00
+COM-00218,Resolve complaint,2026-01-12 19:48:00+00:00
+COM-00218,Provide feedback,2026-01-12 20:50:00+00:00
+COM-00219,File complaint,2026-01-12 16:49:00+00:00
+COM-00219,Log complaint,2026-01-12 18:30:00+00:00
+COM-00219,Assign complaint to relevant department,2026-01-12 20:28:00+00:00
+COM-00219,Review complaint details,2026-01-12 22:04:00+00:00
+COM-00219,Reject and notify customer,2026-01-13 00:57:00+00:00
+COM-00219,Resolve complaint,2026-01-13 04:09:00+00:00
+COM-00220,File complaint,2026-01-12 19:16:00+00:00
+COM-00220,Log complaint,2026-01-12 21:48:00+00:00
+COM-00220,Assign complaint to relevant department,2026-01-13 01:00:00+00:00
+COM-00220,Review complaint details,2026-01-13 04:08:00+00:00
+COM-00220,Reject and notify customer,2026-01-13 04:49:00+00:00
+COM-00220,Resolve complaint,2026-01-13 08:37:00+00:00
+COM-00220,Provide feedback,2026-01-13 10:25:00+00:00
+COM-00221,File complaint,2026-01-12 19:22:00+00:00
+COM-00221,Log complaint,2026-01-12 22:57:00+00:00
+COM-00221,Assign complaint to relevant department,2026-01-13 01:04:00+00:00
+COM-00221,Review complaint details,2026-01-13 03:43:00+00:00
+COM-00221,Approve and notify customer,2026-01-13 05:29:00+00:00
+COM-00221,Process reimbursement,2026-01-13 06:42:00+00:00
+COM-00221,Resolve complaint,2026-01-13 06:52:00+00:00
+COM-00222,File complaint,2026-01-12 20:44:00+00:00
+COM-00222,Log complaint,2026-01-12 22:39:00+00:00
+COM-00222,Assign complaint to relevant department,2026-01-13 00:34:00+00:00
+COM-00222,Review complaint details,2026-01-13 01:36:00+00:00
+COM-00222,Approve and notify customer,2026-01-13 05:16:00+00:00
+COM-00222,Process reimbursement,2026-01-13 06:50:00+00:00
+COM-00222,Resolve complaint,2026-01-13 07:17:00+00:00
+COM-00222,Provide feedback,2026-01-13 10:14:00+00:00
+COM-00223,File complaint,2026-01-12 23:00:00+00:00
+COM-00223,Log complaint,2026-01-13 02:52:00+00:00
+COM-00223,Assign complaint to relevant department,2026-01-13 05:39:00+00:00
+COM-00223,Review complaint details,2026-01-13 07:12:00+00:00
+COM-00223,Approve and notify customer,2026-01-13 07:29:00+00:00
+COM-00223,Process reimbursement,2026-01-13 09:12:00+00:00
+COM-00223,Resolve complaint,2026-01-13 10:24:00+00:00
+COM-00223,Provide feedback,2026-01-13 11:14:00+00:00
+COM-00224,File complaint,2026-01-13 00:38:00+00:00
+COM-00224,Log complaint,2026-01-13 04:10:00+00:00
+COM-00224,Assign complaint to relevant department,2026-01-13 06:08:00+00:00
+COM-00224,Review complaint details,2026-01-13 06:33:00+00:00
+COM-00224,Approve and notify customer,2026-01-13 09:24:00+00:00
+COM-00224,Process reimbursement,2026-01-13 10:20:00+00:00
+COM-00224,Resolve complaint,2026-01-13 13:06:00+00:00
+COM-00224,Provide feedback,2026-01-13 15:51:00+00:00
+COM-00225,File complaint,2026-01-12 22:27:00+00:00
+COM-00225,Log complaint,2026-01-12 22:41:00+00:00
+COM-00225,Assign complaint to relevant department,2026-01-13 02:04:00+00:00
+COM-00225,Review complaint details,2026-01-13 03:31:00+00:00
+COM-00225,Approve and notify customer,2026-01-13 04:35:00+00:00
+COM-00225,Process reimbursement,2026-01-13 05:09:00+00:00
+COM-00225,Resolve complaint,2026-01-13 08:32:00+00:00
+COM-00225,Provide feedback,2026-01-13 10:58:00+00:00
+COM-00226,File complaint,2026-01-12 23:10:00+00:00
+COM-00226,Log complaint,2026-01-13 02:44:00+00:00
+COM-00226,Assign complaint to relevant department,2026-01-13 06:01:00+00:00
+COM-00226,Review complaint details,2026-01-13 08:24:00+00:00
+COM-00226,Reject and notify customer,2026-01-13 09:19:00+00:00
+COM-00226,Resolve complaint,2026-01-13 11:51:00+00:00
+COM-00227,File complaint,2026-01-13 02:53:00+00:00
+COM-00227,Log complaint,2026-01-13 06:37:00+00:00
+COM-00227,Assign complaint to relevant department,2026-01-13 07:38:00+00:00
+COM-00227,Review complaint details,2026-01-13 09:04:00+00:00
+COM-00227,Approve and notify customer,2026-01-13 12:24:00+00:00
+COM-00227,Process reimbursement,2026-01-13 13:03:00+00:00
+COM-00227,Resolve complaint,2026-01-13 16:26:00+00:00
+COM-00227,Provide feedback,2026-01-13 20:18:00+00:00
+COM-00228,File complaint,2026-01-13 00:46:00+00:00
+COM-00228,Log complaint,2026-01-13 01:58:00+00:00
+COM-00228,Assign complaint to relevant department,2026-01-13 05:39:00+00:00
+COM-00228,Review complaint details,2026-01-13 06:18:00+00:00
+COM-00228,Reject and notify customer,2026-01-13 06:53:00+00:00
+COM-00228,Resolve complaint,2026-01-13 09:13:00+00:00
+COM-00228,Provide feedback,2026-01-13 10:19:00+00:00
+COM-00229,File complaint,2026-01-13 01:41:00+00:00
+COM-00229,Log complaint,2026-01-13 04:32:00+00:00
+COM-00229,Assign complaint to relevant department,2026-01-13 08:15:00+00:00
+COM-00229,Review complaint details,2026-01-13 08:23:00+00:00
+COM-00229,Reject and notify customer,2026-01-13 08:58:00+00:00
+COM-00229,Resolve complaint,2026-01-13 09:03:00+00:00
+COM-00230,File complaint,2026-01-13 05:25:00+00:00
+COM-00230,Log complaint,2026-01-13 08:48:00+00:00
+COM-00230,Assign complaint to relevant department,2026-01-13 09:50:00+00:00
+COM-00230,Review complaint details,2026-01-13 12:22:00+00:00
+COM-00230,Reject and notify customer,2026-01-13 13:46:00+00:00
+COM-00230,Resolve complaint,2026-01-13 13:52:00+00:00
+COM-00230,Provide feedback,2026-01-13 14:38:00+00:00
+COM-00231,File complaint,2026-01-13 02:54:00+00:00
+COM-00231,Log complaint,2026-01-13 03:28:00+00:00
+COM-00231,Assign complaint to relevant department,2026-01-13 06:39:00+00:00
+COM-00231,Review complaint details,2026-01-13 08:28:00+00:00
+COM-00231,Approve and notify customer,2026-01-13 10:44:00+00:00
+COM-00231,Process reimbursement,2026-01-13 11:15:00+00:00
+COM-00231,Resolve complaint,2026-01-13 14:27:00+00:00
+COM-00232,File complaint,2026-01-13 04:55:00+00:00
+COM-00232,Log complaint,2026-01-13 06:51:00+00:00
+COM-00232,Assign complaint to relevant department,2026-01-13 10:12:00+00:00
+COM-00232,Review complaint details,2026-01-13 11:46:00+00:00
+COM-00232,Approve and notify customer,2026-01-13 13:59:00+00:00
+COM-00232,Process reimbursement,2026-01-13 16:32:00+00:00
+COM-00232,Resolve complaint,2026-01-13 17:01:00+00:00
+COM-00232,Provide feedback,2026-01-13 18:58:00+00:00
+COM-00233,File complaint,2026-01-13 04:59:00+00:00
+COM-00233,Log complaint,2026-01-13 07:38:00+00:00
+COM-00233,Assign complaint to relevant department,2026-01-13 07:51:00+00:00
+COM-00233,Review complaint details,2026-01-13 10:59:00+00:00
+COM-00233,Approve and notify customer,2026-01-13 14:21:00+00:00
+COM-00233,Process reimbursement,2026-01-13 18:15:00+00:00
+COM-00233,Resolve complaint,2026-01-13 21:58:00+00:00
+COM-00234,File complaint,2026-01-13 07:45:00+00:00
+COM-00234,Log complaint,2026-01-13 09:04:00+00:00
+COM-00234,Assign complaint to relevant department,2026-01-13 11:03:00+00:00
+COM-00234,Review complaint details,2026-01-13 13:49:00+00:00
+COM-00234,Reject and notify customer,2026-01-13 13:58:00+00:00
+COM-00234,Resolve complaint,2026-01-13 14:15:00+00:00
+COM-00235,File complaint,2026-01-13 10:14:00+00:00
+COM-00235,Log complaint,2026-01-13 11:58:00+00:00
+COM-00235,Assign complaint to relevant department,2026-01-13 13:49:00+00:00
+COM-00235,Review complaint details,2026-01-13 16:46:00+00:00
+COM-00235,Reject and notify customer,2026-01-13 17:15:00+00:00
+COM-00235,Resolve complaint,2026-01-13 19:22:00+00:00
+COM-00236,File complaint,2026-01-13 07:57:00+00:00
+COM-00236,Log complaint,2026-01-13 11:49:00+00:00
+COM-00236,Assign complaint to relevant department,2026-01-13 12:11:00+00:00
+COM-00236,Review complaint details,2026-01-13 13:35:00+00:00
+COM-00236,Approve and notify customer,2026-01-13 16:12:00+00:00
+COM-00236,Process reimbursement,2026-01-13 16:51:00+00:00
+COM-00236,Resolve complaint,2026-01-13 17:09:00+00:00
+COM-00237,File complaint,2026-01-13 09:10:00+00:00
+COM-00237,Log complaint,2026-01-13 11:51:00+00:00
+COM-00237,Assign complaint to relevant department,2026-01-13 14:35:00+00:00
+COM-00237,Review complaint details,2026-01-13 17:06:00+00:00
+COM-00237,Reject and notify customer,2026-01-13 19:28:00+00:00
+COM-00237,Resolve complaint,2026-01-13 22:32:00+00:00
+COM-00237,Provide feedback,2026-01-13 23:57:00+00:00
+COM-00238,File complaint,2026-01-13 11:25:00+00:00
+COM-00238,Log complaint,2026-01-13 13:42:00+00:00
+COM-00238,Assign complaint to relevant department,2026-01-13 14:59:00+00:00
+COM-00238,Review complaint details,2026-01-13 16:57:00+00:00
+COM-00238,Approve and notify customer,2026-01-13 19:08:00+00:00
+COM-00238,Process reimbursement,2026-01-13 21:44:00+00:00
+COM-00238,Resolve complaint,2026-01-13 23:36:00+00:00
+COM-00238,Provide feedback,2026-01-14 00:03:00+00:00
+COM-00239,File complaint,2026-01-13 12:50:00+00:00
+COM-00239,Log complaint,2026-01-13 15:39:00+00:00
+COM-00239,Assign complaint to relevant department,2026-01-13 18:27:00+00:00
+COM-00239,Review complaint details,2026-01-13 22:13:00+00:00
+COM-00239,Reject and notify customer,2026-01-14 01:31:00+00:00
+COM-00239,Resolve complaint,2026-01-14 03:54:00+00:00
+COM-00240,File complaint,2026-01-13 11:34:00+00:00
+COM-00240,Log complaint,2026-01-13 13:31:00+00:00
+COM-00240,Assign complaint to relevant department,2026-01-13 17:20:00+00:00
+COM-00240,Review complaint details,2026-01-13 18:20:00+00:00
+COM-00240,Reject and notify customer,2026-01-13 20:07:00+00:00
+COM-00240,Resolve complaint,2026-01-13 21:35:00+00:00
+COM-00241,File complaint,2026-01-13 12:29:00+00:00
+COM-00241,Log complaint,2026-01-13 14:17:00+00:00
+COM-00241,Assign complaint to relevant department,2026-01-13 17:25:00+00:00
+COM-00241,Review complaint details,2026-01-13 17:51:00+00:00
+COM-00241,Reject and notify customer,2026-01-13 19:13:00+00:00
+COM-00241,Resolve complaint,2026-01-13 21:04:00+00:00
+COM-00241,Provide feedback,2026-01-13 22:26:00+00:00
+COM-00242,File complaint,2026-01-13 13:22:00+00:00
+COM-00242,Log complaint,2026-01-13 14:59:00+00:00
+COM-00242,Assign complaint to relevant department,2026-01-13 15:40:00+00:00
+COM-00242,Review complaint details,2026-01-13 18:37:00+00:00
+COM-00242,Reject and notify customer,2026-01-13 22:35:00+00:00
+COM-00242,Resolve complaint,2026-01-14 00:38:00+00:00
+COM-00242,Provide feedback,2026-01-14 00:57:00+00:00
+COM-00243,File complaint,2026-01-13 16:05:00+00:00
+COM-00243,Log complaint,2026-01-13 16:28:00+00:00
+COM-00243,Assign complaint to relevant department,2026-01-13 16:53:00+00:00
+COM-00243,Review complaint details,2026-01-13 18:45:00+00:00
+COM-00243,Reject and notify customer,2026-01-13 19:11:00+00:00
+COM-00243,Resolve complaint,2026-01-13 22:23:00+00:00
+COM-00243,Provide feedback,2026-01-14 01:34:00+00:00
+COM-00244,File complaint,2026-01-13 16:52:00+00:00
+COM-00244,Log complaint,2026-01-13 17:27:00+00:00
+COM-00244,Assign complaint to relevant department,2026-01-13 19:51:00+00:00
+COM-00244,Review complaint details,2026-01-13 20:08:00+00:00
+COM-00244,Reject and notify customer,2026-01-13 22:40:00+00:00
+COM-00244,Resolve complaint,2026-01-14 01:05:00+00:00
+COM-00245,File complaint,2026-01-13 16:05:00+00:00
+COM-00245,Log complaint,2026-01-13 18:58:00+00:00
+COM-00245,Assign complaint to relevant department,2026-01-13 19:31:00+00:00
+COM-00245,Review complaint details,2026-01-13 21:18:00+00:00
+COM-00245,Reject and notify customer,2026-01-13 22:50:00+00:00
+COM-00245,Resolve complaint,2026-01-14 02:35:00+00:00
+COM-00245,Provide feedback,2026-01-14 05:27:00+00:00
+COM-00246,File complaint,2026-01-13 19:22:00+00:00
+COM-00246,Log complaint,2026-01-13 23:18:00+00:00
+COM-00246,Assign complaint to relevant department,2026-01-14 02:24:00+00:00
+COM-00246,Review complaint details,2026-01-14 02:39:00+00:00
+COM-00246,Approve and notify customer,2026-01-14 03:54:00+00:00
+COM-00246,Process reimbursement,2026-01-14 06:29:00+00:00
+COM-00246,Resolve complaint,2026-01-14 07:50:00+00:00
+COM-00247,File complaint,2026-01-13 16:56:00+00:00
+COM-00247,Log complaint,2026-01-13 19:25:00+00:00
+COM-00247,Assign complaint to relevant department,2026-01-13 21:36:00+00:00
+COM-00247,Review complaint details,2026-01-13 22:32:00+00:00
+COM-00247,Reject and notify customer,2026-01-13 23:13:00+00:00
+COM-00247,Resolve complaint,2026-01-14 02:03:00+00:00
+COM-00248,File complaint,2026-01-13 18:33:00+00:00
+COM-00248,Log complaint,2026-01-13 22:11:00+00:00
+COM-00248,Assign complaint to relevant department,2026-01-13 22:40:00+00:00
+COM-00248,Review complaint details,2026-01-14 00:11:00+00:00
+COM-00248,Reject and notify customer,2026-01-14 03:49:00+00:00
+COM-00248,Resolve complaint,2026-01-14 06:13:00+00:00
+COM-00248,Provide feedback,2026-01-14 07:49:00+00:00
+COM-00249,File complaint,2026-01-13 21:10:00+00:00
+COM-00249,Log complaint,2026-01-13 22:23:00+00:00
+COM-00249,Assign complaint to relevant department,2026-01-14 00:51:00+00:00
+COM-00249,Review complaint details,2026-01-14 01:50:00+00:00
+COM-00249,Approve and notify customer,2026-01-14 05:18:00+00:00
+COM-00249,Process reimbursement,2026-01-14 07:09:00+00:00
+COM-00249,Resolve complaint,2026-01-14 10:47:00+00:00
+COM-00250,File complaint,2026-01-13 22:27:00+00:00
+COM-00250,Log complaint,2026-01-14 01:58:00+00:00
+COM-00250,Assign complaint to relevant department,2026-01-14 04:39:00+00:00
+COM-00250,Review complaint details,2026-01-14 07:18:00+00:00
+COM-00250,Approve and notify customer,2026-01-14 10:12:00+00:00
+COM-00250,Process reimbursement,2026-01-14 12:58:00+00:00
+COM-00250,Resolve complaint,2026-01-14 15:22:00+00:00
+COM-00250,Provide feedback,2026-01-14 15:30:00+00:00
+COM-00251,File complaint,2026-01-14 00:30:00+00:00
+COM-00251,Log complaint,2026-01-14 03:20:00+00:00
+COM-00251,Assign complaint to relevant department,2026-01-14 06:54:00+00:00
+COM-00251,Review complaint details,2026-01-14 09:53:00+00:00
+COM-00251,Reject and notify customer,2026-01-14 11:03:00+00:00
+COM-00251,Resolve complaint,2026-01-14 11:12:00+00:00
+COM-00252,File complaint,2026-01-13 22:10:00+00:00
+COM-00252,Log complaint,2026-01-14 01:11:00+00:00
+COM-00252,Assign complaint to relevant department,2026-01-14 04:28:00+00:00
+COM-00252,Review complaint details,2026-01-14 05:49:00+00:00
+COM-00252,Reject and notify customer,2026-01-14 09:46:00+00:00
+COM-00252,Resolve complaint,2026-01-14 11:14:00+00:00
+COM-00252,Provide feedback,2026-01-14 12:45:00+00:00
+COM-00253,File complaint,2026-01-13 21:52:00+00:00
+COM-00253,Log complaint,2026-01-14 01:36:00+00:00
+COM-00253,Assign complaint to relevant department,2026-01-14 02:14:00+00:00
+COM-00253,Review complaint details,2026-01-14 04:40:00+00:00
+COM-00253,Reject and notify customer,2026-01-14 07:30:00+00:00
+COM-00253,Resolve complaint,2026-01-14 09:14:00+00:00
+COM-00254,File complaint,2026-01-13 21:55:00+00:00
+COM-00254,Log complaint,2026-01-14 01:06:00+00:00
+COM-00254,Assign complaint to relevant department,2026-01-14 03:50:00+00:00
+COM-00254,Review complaint details,2026-01-14 03:59:00+00:00
+COM-00254,Approve and notify customer,2026-01-14 04:24:00+00:00
+COM-00254,Process reimbursement,2026-01-14 07:37:00+00:00
+COM-00254,Resolve complaint,2026-01-14 09:54:00+00:00
+COM-00255,File complaint,2026-01-13 23:27:00+00:00
+COM-00255,Log complaint,2026-01-14 01:16:00+00:00
+COM-00255,Assign complaint to relevant department,2026-01-14 03:14:00+00:00
+COM-00255,Review complaint details,2026-01-14 04:43:00+00:00
+COM-00255,Reject and notify customer,2026-01-14 05:25:00+00:00
+COM-00255,Resolve complaint,2026-01-14 07:01:00+00:00
+COM-00255,Provide feedback,2026-01-14 08:22:00+00:00
+COM-00256,File complaint,2026-01-14 01:55:00+00:00
+COM-00256,Log complaint,2026-01-14 04:22:00+00:00
+COM-00256,Assign complaint to relevant department,2026-01-14 06:56:00+00:00
+COM-00256,Review complaint details,2026-01-14 07:19:00+00:00
+COM-00256,Approve and notify customer,2026-01-14 11:07:00+00:00
+COM-00256,Process reimbursement,2026-01-14 11:22:00+00:00
+COM-00256,Resolve complaint,2026-01-14 12:03:00+00:00
+COM-00257,File complaint,2026-01-14 02:15:00+00:00
+COM-00257,Log complaint,2026-01-14 04:55:00+00:00
+COM-00257,Assign complaint to relevant department,2026-01-14 05:09:00+00:00
+COM-00257,Review complaint details,2026-01-14 08:03:00+00:00
+COM-00257,Reject and notify customer,2026-01-14 08:25:00+00:00
+COM-00257,Resolve complaint,2026-01-14 09:36:00+00:00
+COM-00258,File complaint,2026-01-14 02:52:00+00:00
+COM-00258,Log complaint,2026-01-14 04:42:00+00:00
+COM-00258,Assign complaint to relevant department,2026-01-14 06:48:00+00:00
+COM-00258,Review complaint details,2026-01-14 09:25:00+00:00
+COM-00258,Reject and notify customer,2026-01-14 11:20:00+00:00
+COM-00258,Resolve complaint,2026-01-14 13:08:00+00:00
+COM-00259,File complaint,2026-01-14 01:37:00+00:00
+COM-00259,Log complaint,2026-01-14 04:52:00+00:00
+COM-00259,Assign complaint to relevant department,2026-01-14 07:05:00+00:00
+COM-00259,Review complaint details,2026-01-14 07:36:00+00:00
+COM-00259,Approve and notify customer,2026-01-14 09:06:00+00:00
+COM-00259,Process reimbursement,2026-01-14 10:58:00+00:00
+COM-00259,Resolve complaint,2026-01-14 11:28:00+00:00
+COM-00259,Provide feedback,2026-01-14 12:42:00+00:00
+COM-00260,File complaint,2026-01-14 04:06:00+00:00
+COM-00260,Log complaint,2026-01-14 06:22:00+00:00
+COM-00260,Assign complaint to relevant department,2026-01-14 09:14:00+00:00
+COM-00260,Review complaint details,2026-01-14 10:34:00+00:00
+COM-00260,Approve and notify customer,2026-01-14 10:47:00+00:00
+COM-00260,Process reimbursement,2026-01-14 11:45:00+00:00
+COM-00260,Resolve complaint,2026-01-14 13:28:00+00:00
+COM-00260,Provide feedback,2026-01-14 16:03:00+00:00
+COM-00261,File complaint,2026-01-14 02:15:00+00:00
+COM-00261,Log complaint,2026-01-14 03:09:00+00:00
+COM-00261,Assign complaint to relevant department,2026-01-14 04:28:00+00:00
+COM-00261,Review complaint details,2026-01-14 05:24:00+00:00
+COM-00261,Approve and notify customer,2026-01-14 08:42:00+00:00
+COM-00261,Process reimbursement,2026-01-14 09:19:00+00:00
+COM-00261,Resolve complaint,2026-01-14 12:36:00+00:00
+COM-00261,Provide feedback,2026-01-14 13:43:00+00:00
+COM-00262,File complaint,2026-01-14 04:19:00+00:00
+COM-00262,Log complaint,2026-01-14 04:51:00+00:00
+COM-00262,Assign complaint to relevant department,2026-01-14 04:54:00+00:00
+COM-00262,Review complaint details,2026-01-14 07:03:00+00:00
+COM-00262,Reject and notify customer,2026-01-14 10:16:00+00:00
+COM-00262,Resolve complaint,2026-01-14 12:08:00+00:00
+COM-00263,File complaint,2026-01-14 03:56:00+00:00
+COM-00263,Log complaint,2026-01-14 05:35:00+00:00
+COM-00263,Assign complaint to relevant department,2026-01-14 07:53:00+00:00
+COM-00263,Review complaint details,2026-01-14 10:55:00+00:00
+COM-00263,Approve and notify customer,2026-01-14 11:55:00+00:00
+COM-00263,Process reimbursement,2026-01-14 14:05:00+00:00
+COM-00263,Resolve complaint,2026-01-14 16:30:00+00:00
+COM-00264,File complaint,2026-01-14 08:19:00+00:00
+COM-00264,Log complaint,2026-01-14 09:51:00+00:00
+COM-00264,Assign complaint to relevant department,2026-01-14 10:11:00+00:00
+COM-00264,Review complaint details,2026-01-14 11:54:00+00:00
+COM-00264,Approve and notify customer,2026-01-14 15:36:00+00:00
+COM-00264,Process reimbursement,2026-01-14 18:47:00+00:00
+COM-00264,Resolve complaint,2026-01-14 18:59:00+00:00
+COM-00264,Provide feedback,2026-01-14 20:52:00+00:00
+COM-00265,File complaint,2026-01-14 06:57:00+00:00
+COM-00265,Log complaint,2026-01-14 10:54:00+00:00
+COM-00265,Assign complaint to relevant department,2026-01-14 11:15:00+00:00
+COM-00265,Review complaint details,2026-01-14 14:57:00+00:00
+COM-00265,Reject and notify customer,2026-01-14 16:19:00+00:00
+COM-00265,Resolve complaint,2026-01-14 18:48:00+00:00
+COM-00265,Provide feedback,2026-01-14 20:39:00+00:00
+COM-00266,File complaint,2026-01-14 08:01:00+00:00
+COM-00266,Log complaint,2026-01-14 11:04:00+00:00
+COM-00266,Assign complaint to relevant department,2026-01-14 13:49:00+00:00
+COM-00266,Review complaint details,2026-01-14 15:37:00+00:00
+COM-00266,Approve and notify customer,2026-01-14 16:53:00+00:00
+COM-00266,Process reimbursement,2026-01-14 17:24:00+00:00
+COM-00266,Resolve complaint,2026-01-14 19:09:00+00:00
+COM-00266,Provide feedback,2026-01-14 19:16:00+00:00
+COM-00267,File complaint,2026-01-14 07:47:00+00:00
+COM-00267,Log complaint,2026-01-14 11:14:00+00:00
+COM-00267,Assign complaint to relevant department,2026-01-14 13:54:00+00:00
+COM-00267,Review complaint details,2026-01-14 15:53:00+00:00
+COM-00267,Reject and notify customer,2026-01-14 19:27:00+00:00
+COM-00267,Resolve complaint,2026-01-14 22:25:00+00:00
+COM-00268,File complaint,2026-01-14 08:17:00+00:00
+COM-00268,Log complaint,2026-01-14 10:10:00+00:00
+COM-00268,Assign complaint to relevant department,2026-01-14 13:48:00+00:00
+COM-00268,Review complaint details,2026-01-14 14:17:00+00:00
+COM-00268,Reject and notify customer,2026-01-14 15:21:00+00:00
+COM-00268,Resolve complaint,2026-01-14 17:14:00+00:00
+COM-00269,File complaint,2026-01-14 10:57:00+00:00
+COM-00269,Log complaint,2026-01-14 13:13:00+00:00
+COM-00269,Assign complaint to relevant department,2026-01-14 13:35:00+00:00
+COM-00269,Review complaint details,2026-01-14 15:18:00+00:00
+COM-00269,Approve and notify customer,2026-01-14 19:02:00+00:00
+COM-00269,Process reimbursement,2026-01-14 20:23:00+00:00
+COM-00269,Resolve complaint,2026-01-14 23:35:00+00:00
+COM-00270,File complaint,2026-01-14 10:59:00+00:00
+COM-00270,Log complaint,2026-01-14 12:26:00+00:00
+COM-00270,Assign complaint to relevant department,2026-01-14 15:47:00+00:00
+COM-00270,Review complaint details,2026-01-14 16:32:00+00:00
+COM-00270,Reject and notify customer,2026-01-14 16:53:00+00:00
+COM-00270,Resolve complaint,2026-01-14 19:05:00+00:00
+COM-00271,File complaint,2026-01-14 11:58:00+00:00
+COM-00271,Log complaint,2026-01-14 14:15:00+00:00
+COM-00271,Assign complaint to relevant department,2026-01-14 16:27:00+00:00
+COM-00271,Review complaint details,2026-01-14 17:18:00+00:00
+COM-00271,Reject and notify customer,2026-01-14 21:11:00+00:00
+COM-00271,Resolve complaint,2026-01-15 00:31:00+00:00
+COM-00271,Provide feedback,2026-01-15 02:02:00+00:00
+COM-00272,File complaint,2026-01-14 15:24:00+00:00
+COM-00272,Log complaint,2026-01-14 18:55:00+00:00
+COM-00272,Assign complaint to relevant department,2026-01-14 21:42:00+00:00
+COM-00272,Review complaint details,2026-01-15 01:12:00+00:00
+COM-00272,Approve and notify customer,2026-01-15 01:51:00+00:00
+COM-00272,Process reimbursement,2026-01-15 02:53:00+00:00
+COM-00272,Resolve complaint,2026-01-15 03:21:00+00:00
+COM-00272,Provide feedback,2026-01-15 04:00:00+00:00
+COM-00273,File complaint,2026-01-14 13:45:00+00:00
+COM-00273,Log complaint,2026-01-14 14:31:00+00:00
+COM-00273,Assign complaint to relevant department,2026-01-14 17:07:00+00:00
+COM-00273,Review complaint details,2026-01-14 17:48:00+00:00
+COM-00273,Approve and notify customer,2026-01-14 21:04:00+00:00
+COM-00273,Process reimbursement,2026-01-15 00:20:00+00:00
+COM-00273,Resolve complaint,2026-01-15 03:09:00+00:00
+COM-00273,Provide feedback,2026-01-15 03:30:00+00:00
+COM-00274,File complaint,2026-01-14 16:39:00+00:00
+COM-00274,Log complaint,2026-01-14 19:21:00+00:00
+COM-00274,Assign complaint to relevant department,2026-01-14 21:29:00+00:00
+COM-00274,Review complaint details,2026-01-14 23:29:00+00:00
+COM-00274,Reject and notify customer,2026-01-15 02:44:00+00:00
+COM-00274,Resolve complaint,2026-01-15 05:10:00+00:00
+COM-00274,Provide feedback,2026-01-15 08:26:00+00:00
+COM-00275,File complaint,2026-01-14 16:35:00+00:00
+COM-00275,Log complaint,2026-01-14 19:31:00+00:00
+COM-00275,Assign complaint to relevant department,2026-01-14 23:29:00+00:00
+COM-00275,Review complaint details,2026-01-15 03:16:00+00:00
+COM-00275,Approve and notify customer,2026-01-15 05:42:00+00:00
+COM-00275,Process reimbursement,2026-01-15 08:28:00+00:00
+COM-00275,Resolve complaint,2026-01-15 11:12:00+00:00
+COM-00275,Provide feedback,2026-01-15 13:53:00+00:00
+COM-00276,File complaint,2026-01-14 19:08:00+00:00
+COM-00276,Log complaint,2026-01-14 21:50:00+00:00
+COM-00276,Assign complaint to relevant department,2026-01-14 23:12:00+00:00
+COM-00276,Review complaint details,2026-01-14 23:52:00+00:00
+COM-00276,Reject and notify customer,2026-01-15 01:46:00+00:00
+COM-00276,Resolve complaint,2026-01-15 02:05:00+00:00
+COM-00277,File complaint,2026-01-14 18:25:00+00:00
+COM-00277,Log complaint,2026-01-14 21:08:00+00:00
+COM-00277,Assign complaint to relevant department,2026-01-14 22:27:00+00:00
+COM-00277,Review complaint details,2026-01-15 01:52:00+00:00
+COM-00277,Approve and notify customer,2026-01-15 03:04:00+00:00
+COM-00277,Process reimbursement,2026-01-15 05:37:00+00:00
+COM-00277,Resolve complaint,2026-01-15 05:53:00+00:00
+COM-00277,Provide feedback,2026-01-15 07:25:00+00:00
+COM-00278,File complaint,2026-01-14 17:59:00+00:00
+COM-00278,Log complaint,2026-01-14 19:20:00+00:00
+COM-00278,Assign complaint to relevant department,2026-01-14 21:20:00+00:00
+COM-00278,Review complaint details,2026-01-14 23:17:00+00:00
+COM-00278,Reject and notify customer,2026-01-14 23:28:00+00:00
+COM-00278,Resolve complaint,2026-01-14 23:44:00+00:00
+COM-00278,Provide feedback,2026-01-15 01:20:00+00:00
+COM-00279,File complaint,2026-01-14 18:41:00+00:00
+COM-00279,Log complaint,2026-01-14 21:28:00+00:00
+COM-00279,Assign complaint to relevant department,2026-01-15 01:11:00+00:00
+COM-00279,Review complaint details,2026-01-15 04:51:00+00:00
+COM-00279,Reject and notify customer,2026-01-15 05:16:00+00:00
+COM-00279,Resolve complaint,2026-01-15 07:55:00+00:00
+COM-00280,File complaint,2026-01-14 21:52:00+00:00
+COM-00280,Log complaint,2026-01-14 23:32:00+00:00
+COM-00280,Assign complaint to relevant department,2026-01-15 01:32:00+00:00
+COM-00280,Review complaint details,2026-01-15 04:02:00+00:00
+COM-00280,Approve and notify customer,2026-01-15 06:25:00+00:00
+COM-00280,Process reimbursement,2026-01-15 09:49:00+00:00
+COM-00280,Resolve complaint,2026-01-15 13:00:00+00:00
+COM-00281,File complaint,2026-01-14 21:48:00+00:00
+COM-00281,Log complaint,2026-01-15 01:42:00+00:00
+COM-00281,Assign complaint to relevant department,2026-01-15 05:11:00+00:00
+COM-00281,Review complaint details,2026-01-15 07:39:00+00:00
+COM-00281,Approve and notify customer,2026-01-15 10:27:00+00:00
+COM-00281,Process reimbursement,2026-01-15 11:17:00+00:00
+COM-00281,Resolve complaint,2026-01-15 12:41:00+00:00
+COM-00281,Provide feedback,2026-01-15 15:17:00+00:00
+COM-00282,File complaint,2026-01-14 23:06:00+00:00
+COM-00282,Log complaint,2026-01-14 23:46:00+00:00
+COM-00282,Assign complaint to relevant department,2026-01-15 00:03:00+00:00
+COM-00282,Review complaint details,2026-01-15 02:00:00+00:00
+COM-00282,Reject and notify customer,2026-01-15 02:28:00+00:00
+COM-00282,Resolve complaint,2026-01-15 05:57:00+00:00
+COM-00282,Provide feedback,2026-01-15 09:49:00+00:00
+COM-00283,File complaint,2026-01-15 00:48:00+00:00
+COM-00283,Log complaint,2026-01-15 01:11:00+00:00
+COM-00283,Assign complaint to relevant department,2026-01-15 03:22:00+00:00
+COM-00283,Review complaint details,2026-01-15 06:09:00+00:00
+COM-00283,Reject and notify customer,2026-01-15 06:55:00+00:00
+COM-00283,Resolve complaint,2026-01-15 07:07:00+00:00
+COM-00284,File complaint,2026-01-15 01:23:00+00:00
+COM-00284,Log complaint,2026-01-15 03:17:00+00:00
+COM-00284,Assign complaint to relevant department,2026-01-15 05:11:00+00:00
+COM-00284,Review complaint details,2026-01-15 07:27:00+00:00
+COM-00284,Reject and notify customer,2026-01-15 09:42:00+00:00
+COM-00284,Resolve complaint,2026-01-15 12:20:00+00:00
+COM-00285,File complaint,2026-01-15 00:20:00+00:00
+COM-00285,Log complaint,2026-01-15 01:57:00+00:00
+COM-00285,Assign complaint to relevant department,2026-01-15 05:53:00+00:00
+COM-00285,Review complaint details,2026-01-15 07:07:00+00:00
+COM-00285,Approve and notify customer,2026-01-15 08:48:00+00:00
+COM-00285,Process reimbursement,2026-01-15 10:34:00+00:00
+COM-00285,Resolve complaint,2026-01-15 13:54:00+00:00
+COM-00285,Provide feedback,2026-01-15 15:22:00+00:00
+COM-00286,File complaint,2026-01-15 00:21:00+00:00
+COM-00286,Log complaint,2026-01-15 03:45:00+00:00
+COM-00286,Assign complaint to relevant department,2026-01-15 06:28:00+00:00
+COM-00286,Review complaint details,2026-01-15 09:15:00+00:00
+COM-00286,Approve and notify customer,2026-01-15 10:42:00+00:00
+COM-00286,Process reimbursement,2026-01-15 11:00:00+00:00
+COM-00286,Resolve complaint,2026-01-15 12:26:00+00:00
+COM-00286,Provide feedback,2026-01-15 12:52:00+00:00
+COM-00287,File complaint,2026-01-15 04:17:00+00:00
+COM-00287,Log complaint,2026-01-15 05:57:00+00:00
+COM-00287,Assign complaint to relevant department,2026-01-15 07:11:00+00:00
+COM-00287,Review complaint details,2026-01-15 08:17:00+00:00
+COM-00287,Approve and notify customer,2026-01-15 11:24:00+00:00
+COM-00287,Process reimbursement,2026-01-15 15:04:00+00:00
+COM-00287,Resolve complaint,2026-01-15 17:54:00+00:00
+COM-00287,Provide feedback,2026-01-15 21:48:00+00:00
+COM-00288,File complaint,2026-01-15 06:29:00+00:00
+COM-00288,Log complaint,2026-01-15 07:09:00+00:00
+COM-00288,Assign complaint to relevant department,2026-01-15 08:36:00+00:00
+COM-00288,Review complaint details,2026-01-15 08:58:00+00:00
+COM-00288,Reject and notify customer,2026-01-15 11:29:00+00:00
+COM-00288,Resolve complaint,2026-01-15 14:20:00+00:00
+COM-00289,File complaint,2026-01-15 07:03:00+00:00
+COM-00289,Log complaint,2026-01-15 08:34:00+00:00
+COM-00289,Assign complaint to relevant department,2026-01-15 09:55:00+00:00
+COM-00289,Review complaint details,2026-01-15 12:44:00+00:00
+COM-00289,Approve and notify customer,2026-01-15 15:44:00+00:00
+COM-00289,Process reimbursement,2026-01-15 18:35:00+00:00
+COM-00289,Resolve complaint,2026-01-15 20:17:00+00:00
+COM-00290,File complaint,2026-01-15 06:02:00+00:00
+COM-00290,Log complaint,2026-01-15 09:05:00+00:00
+COM-00290,Assign complaint to relevant department,2026-01-15 09:28:00+00:00
+COM-00290,Review complaint details,2026-01-15 10:49:00+00:00
+COM-00290,Approve and notify customer,2026-01-15 13:14:00+00:00
+COM-00290,Process reimbursement,2026-01-15 14:52:00+00:00
+COM-00290,Resolve complaint,2026-01-15 17:38:00+00:00
+COM-00291,File complaint,2026-01-15 07:45:00+00:00
+COM-00291,Log complaint,2026-01-15 08:19:00+00:00
+COM-00291,Assign complaint to relevant department,2026-01-15 11:12:00+00:00
+COM-00291,Review complaint details,2026-01-15 14:13:00+00:00
+COM-00291,Approve and notify customer,2026-01-15 17:47:00+00:00
+COM-00291,Process reimbursement,2026-01-15 20:58:00+00:00
+COM-00291,Resolve complaint,2026-01-15 23:55:00+00:00
+COM-00291,Provide feedback,2026-01-16 03:50:00+00:00
+COM-00292,File complaint,2026-01-15 05:52:00+00:00
+COM-00292,Log complaint,2026-01-15 08:39:00+00:00
+COM-00292,Assign complaint to relevant department,2026-01-15 11:32:00+00:00
+COM-00292,Review complaint details,2026-01-15 13:22:00+00:00
+COM-00292,Reject and notify customer,2026-01-15 15:34:00+00:00
+COM-00292,Resolve complaint,2026-01-15 17:08:00+00:00
+COM-00293,File complaint,2026-01-15 07:08:00+00:00
+COM-00293,Log complaint,2026-01-15 08:29:00+00:00
+COM-00293,Assign complaint to relevant department,2026-01-15 09:17:00+00:00
+COM-00293,Review complaint details,2026-01-15 10:13:00+00:00
+COM-00293,Approve and notify customer,2026-01-15 11:42:00+00:00
+COM-00293,Process reimbursement,2026-01-15 15:00:00+00:00
+COM-00293,Resolve complaint,2026-01-15 17:06:00+00:00
+COM-00294,File complaint,2026-01-15 07:02:00+00:00
+COM-00294,Log complaint,2026-01-15 07:39:00+00:00
+COM-00294,Assign complaint to relevant department,2026-01-15 08:20:00+00:00
+COM-00294,Review complaint details,2026-01-15 08:41:00+00:00
+COM-00294,Reject and notify customer,2026-01-15 09:58:00+00:00
+COM-00294,Resolve complaint,2026-01-15 13:36:00+00:00
+COM-00295,File complaint,2026-01-15 08:31:00+00:00
+COM-00295,Log complaint,2026-01-15 11:50:00+00:00
+COM-00295,Assign complaint to relevant department,2026-01-15 14:10:00+00:00
+COM-00295,Review complaint details,2026-01-15 17:45:00+00:00
+COM-00295,Reject and notify customer,2026-01-15 20:56:00+00:00
+COM-00295,Resolve complaint,2026-01-16 00:44:00+00:00
+COM-00296,File complaint,2026-01-15 07:43:00+00:00
+COM-00296,Log complaint,2026-01-15 10:34:00+00:00
+COM-00296,Assign complaint to relevant department,2026-01-15 12:02:00+00:00
+COM-00296,Review complaint details,2026-01-15 15:48:00+00:00
+COM-00296,Approve and notify customer,2026-01-15 19:06:00+00:00
+COM-00296,Process reimbursement,2026-01-15 21:46:00+00:00
+COM-00296,Resolve complaint,2026-01-15 22:21:00+00:00
+COM-00296,Provide feedback,2026-01-16 00:55:00+00:00
+COM-00297,File complaint,2026-01-15 09:06:00+00:00
+COM-00297,Log complaint,2026-01-15 09:49:00+00:00
+COM-00297,Assign complaint to relevant department,2026-01-15 10:37:00+00:00
+COM-00297,Review complaint details,2026-01-15 14:11:00+00:00
+COM-00297,Reject and notify customer,2026-01-15 17:10:00+00:00
+COM-00297,Resolve complaint,2026-01-15 20:29:00+00:00
+COM-00298,File complaint,2026-01-15 13:18:00+00:00
+COM-00298,Log complaint,2026-01-15 17:11:00+00:00
+COM-00298,Assign complaint to relevant department,2026-01-15 17:55:00+00:00
+COM-00298,Review complaint details,2026-01-15 21:01:00+00:00
+COM-00298,Approve and notify customer,2026-01-15 22:55:00+00:00
+COM-00298,Process reimbursement,2026-01-15 23:08:00+00:00
+COM-00298,Resolve complaint,2026-01-16 00:55:00+00:00
+COM-00299,File complaint,2026-01-15 13:35:00+00:00
+COM-00299,Log complaint,2026-01-15 16:41:00+00:00
+COM-00299,Assign complaint to relevant department,2026-01-15 17:43:00+00:00
+COM-00299,Review complaint details,2026-01-15 19:38:00+00:00
+COM-00299,Reject and notify customer,2026-01-15 22:16:00+00:00
+COM-00299,Resolve complaint,2026-01-15 23:30:00+00:00
+COM-00299,Provide feedback,2026-01-16 02:44:00+00:00
+COM-00300,File complaint,2026-01-15 12:43:00+00:00
+COM-00300,Log complaint,2026-01-15 15:01:00+00:00
+COM-00300,Assign complaint to relevant department,2026-01-15 16:04:00+00:00
+COM-00300,Review complaint details,2026-01-15 17:25:00+00:00
+COM-00300,Reject and notify customer,2026-01-15 20:54:00+00:00
+COM-00300,Resolve complaint,2026-01-16 00:16:00+00:00

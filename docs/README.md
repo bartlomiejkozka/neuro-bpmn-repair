@@ -17,6 +17,7 @@ research artifacts, not runtime subsystems.
 | Understand repair modes and safety policy | [`repair-loop.md`](repair-loop.md) |
 | Understand request configuration and the generic sweep runner | [`experiments.md`](experiments.md) |
 | Understand response provenance | [`run.md`](run.md) |
+| Decompose a model or event log into subprocesses (Hierarchy tab) | [`decomposition.md`](decomposition.md) |
 | Build or audit the evaluation dataset | [`../evaluation/README.md`](../evaluation/README.md) |
 | Inspect or reproduce E1–E9 | [`../experiments/README.md`](../experiments/README.md) |
 | Inspect the stored benchmark format | [`../data/eval/README.md`](../data/eval/README.md) |

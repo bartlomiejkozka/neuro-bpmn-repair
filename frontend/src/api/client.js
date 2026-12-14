@@ -48,6 +48,7 @@ export async function sendChatMessage(
   sessionId = null,
   snapshotChanges = true,
   config = {},
+  focus = null,
 ) {
   return request("/chat", {
     method: "POST",
@@ -59,6 +60,7 @@ export async function sendChatMessage(
       session_id: sessionId,
       snapshot_changes: snapshotChanges,
       config,
+      ...(focus ? { focus } : {}),
     }),
   });
 }
@@ -68,6 +70,7 @@ export async function repairDiagram(
   issues = [],
   config = {},
   singlePlan = true,
+  focusElementIds = null,
 ) {
   return request("/repair", {
     method: "POST",
@@ -77,6 +80,7 @@ export async function repairDiagram(
       issues,
       config,
       single_plan: singlePlan,
+      ...(focusElementIds ? { focus_element_ids: focusElementIds } : {}),
     }),
   });
 }
@@ -148,4 +152,41 @@ export async function getEnhancementComparison(caseId, signal) {
     `/evaluation/datasets/enhancement/comparisons/${encodeURIComponent(caseId)}`,
     { signal },
   );
+}
+
+// --- hierarchical decomposition (process tree → subprocess views) ---
+
+export async function decomposeDiagram(diagram, level, names = {}, signal) {
+  return request("/decompose", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ diagram, level, names }),
+    signal,
+  });
+}
+
+export async function nameSubprocesses(blocks, processContext, config = {}, signal) {
+  return request("/decompose/name", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ blocks, process_context: processContext, config }),
+    signal,
+  });
+}
+
+export async function getLlmStatus(config = {}, signal) {
+  return request("/decompose/llm-status", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ config }),
+    signal,
+  });
+}
+
+export async function importEventLog(file, noiseThreshold = 0) {
+  const form = new FormData();
+  form.append("file", file);
+  form.append("noise_threshold", String(noiseThreshold));
+  form.append("with_metrics", "true");
+  return request("/decompose/log", { method: "POST", body: form });
 }

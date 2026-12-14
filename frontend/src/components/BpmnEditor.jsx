@@ -155,6 +155,31 @@ const BpmnEditor = forwardRef(function BpmnEditor({ xml, onXmlChange }, ref) {
       }
     },
 
+    // highlight a subprocess and bring it into view (Hierarchy tab → Diagram)
+    focusElements(ids = []) {
+      const modeler = modelerRef.current;
+      if (!modeler) return;
+      const canvas = modeler.get("canvas");
+      const elementRegistry = modeler.get("elementRegistry");
+      this.highlightElements(ids);
+      const shapes = ids
+        .map((id) => elementRegistry.get(id))
+        .filter((element) => element && element.width !== undefined);
+      if (!shapes.length) return;
+      const minX = Math.min(...shapes.map((s) => s.x));
+      const minY = Math.min(...shapes.map((s) => s.y));
+      const maxX = Math.max(...shapes.map((s) => s.x + s.width));
+      const maxY = Math.max(...shapes.map((s) => s.y + s.height));
+      const pad = 80;
+      canvas.resized();
+      canvas.viewbox({
+        x: minX - pad,
+        y: minY - pad,
+        width: maxX - minX + 2 * pad,
+        height: maxY - minY + 2 * pad,
+      });
+    },
+
     highlightElements(ids = []) {
       const modeler = modelerRef.current;
       if (!modeler) return;
