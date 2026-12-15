@@ -1,0 +1,14 @@
+// Process tree discovered by imd.py for data/test_cases/06_order_handling_example.bpmn
+digraph tree {
+  rankdir=TB; ordering=out; bgcolor="white"; nodesep=0.25; ranksep=0.45;
+  node [fontname="Helvetica", fontsize=11];
+  edge [color="#555555", arrowhead=none];
+  node [shape=circle, style=filled, fillcolor="#2e7d6b", fontcolor="white", color="#2e7d6b", width=0.45, fixedsize=true, fontsize=15];
+  seq [label="→"]; and [label="∧"]; xor [label="×"]; loop [label="↺"];
+  node [shape=box, style="rounded,filled", fillcolor="#f4f7f6", fontcolor="black", color="#2e7d6b", fixedsize=false, fontsize=11];
+  A [label="Receive order"]; B [label="Check stock"]; C [label="Check credit"];
+  D [label="Ship order"]; E [label="Reject order"]; F [label="Send invoice\n(body)"];
+  G [label="Send reminder\n(redo)"]; H [label="Archive order"];
+  seq -> A; seq -> and; seq -> xor; seq -> loop; seq -> H;
+  and -> B; and -> C; xor -> D; xor -> E; loop -> F; loop -> G;
+}

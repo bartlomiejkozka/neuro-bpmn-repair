@@ -1,0 +1,17 @@
+// DFG of data/test_cases/06_order_handling_example.bpmn (computed by model_dfg.py)
+digraph dfg {
+  rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fillcolor="#f4f7f6", color="#2e7d6b", fontname="Helvetica", fontsize=11];
+  edge [color="#555555", arrowsize=0.7];
+  start [shape=circle, label="", width=0.25, fillcolor="white", color="#333333"];
+  end [shape=doublecircle, label="", width=0.2, fillcolor="white", color="#333333"];
+  A [label="A\nReceive order"]; B [label="B\nCheck stock"]; C [label="C\nCheck credit"];
+  D [label="D\nShip order"]; E [label="E\nReject order"]; F [label="F\nSend invoice"];
+  G [label="G\nSend reminder"]; H [label="H\nArchive order"];
+  start -> A;
+  A -> B; A -> C; B -> C; C -> B;
+  B -> D; B -> E; C -> D; C -> E;
+  D -> F; E -> F; F -> G; G -> F; F -> H;
+  H -> end;
+  { rank=same; B; C; } { rank=same; D; E; } { rank=same; F; G; }
+}

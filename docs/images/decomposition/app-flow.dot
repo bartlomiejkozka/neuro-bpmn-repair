@@ -1,0 +1,47 @@
+// High-level flow of the Hierarchy feature (no classes or files), see docs/decomposition.md
+digraph flow {
+  rankdir=TB; bgcolor="white"; nodesep=0.6; ranksep=0.55; compound=true;
+  fontname="Helvetica";
+  node [fontname="Helvetica", fontsize=12, shape=box, style="rounded,filled", fillcolor="#f4f7f6", color="#2e7d6b", penwidth=1.3, margin="0.18,0.10"];
+  edge [fontname="Helvetica", fontsize=10, color="#555555", fontcolor="#333333", arrowsize=0.8];
+
+  // inputs
+  user [label="User\nImport ▾", shape=box, style="rounded,filled", fillcolor="#2e7d6b", fontcolor="white"];
+  log  [label="Event log\n(.xes / .xes.gz / .csv)", shape=note, fillcolor="#fff8e6", color="#b7791f"];
+  bpmn [label="BPMN model\n(.bpmn)", shape=note, fillcolor="#fff8e6", color="#b7791f"];
+
+  // core pipeline
+  dfg  [label="Directly-follows graph\n(DFG)"];
+  imd  [label="Inductive Miner IMd / IMfD\n(paper 1: Leemans et al. 2018)\ncuts × → ∧ ↺, recursion", fillcolor="#e3f1ec", penwidth=2];
+  tree [label="Process tree\n(blocks = candidate subprocesses)"];
+  hier [label="Hierarchy of subprocesses\nfor the chosen level 1–5"];
+  names [label="Named subprocesses"];
+
+  // outputs
+  editor [label="Full BPMN model\nin the editor (Diagram tab)", fillcolor="#eef3fb", color="#2c5aa0"];
+  ui [label="Hierarchy tab\ntree + BPMN view of one subprocess\n(zoom, open / close)", fillcolor="#eef3fb", color="#2c5aa0"];
+  scoped [label="Chat / repair limited\nto the selected subprocess\n(paper 2: van der Aalst 2013)", fillcolor="#eef3fb", color="#2c5aa0"];
+  validation [label="Validation issues\n(rules, Woflan, LLM)", shape=note, fillcolor="#fdf0ee", color="#c4402f"];
+
+  user -> log  [label="Event log"];
+  user -> bpmn [label="BPMN model"];
+
+  log  -> dfg [label="PM4Py reads the log;\ncount which activity\ndirectly follows which"];
+  bpmn -> dfg [label="PM4Py: BPMN → Petri net;\nexplore reachability graph\n(silent steps skipped)"];
+
+  dfg -> imd [label="noise filter (logs only)"];
+  imd -> tree;
+  tree -> hier [label="collapse blocks until each\nview fits the level's budget"];
+  hier -> names [label="LLM / SLM (chat model)\nnames only; without it:\nstructural names"];
+  names -> ui;
+
+  tree -> editor [label="log path only:\ntree → BPMN with layout", style=dashed, color="#2c5aa0", fontcolor="#2c5aa0"];
+  editor -> bpmn [label="then treated as\nany BPMN model", style=dashed, color="#2c5aa0", fontcolor="#2c5aa0", constraint=false];
+
+  ui -> scoped [label="Ask chat / Repair\nthis subprocess"];
+  validation -> ui [label="issue badges on the\nsubprocess they belong to", color="#c4402f", fontcolor="#c4402f"];
+
+  { rank=same; log; bpmn; }
+  { rank=same; hier; validation; }
+  { rank=same; names; editor; }
+}

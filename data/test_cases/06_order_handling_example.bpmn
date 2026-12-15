@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Worked example from docs/decomposition.md: one sequence containing a parallel block,
+     an exclusive choice and a loop. IMd yields ->(Receive order, AND(Check stock, Check credit),
+     XOR(Ship order, Reject order), LOOP(Send invoice, Send reminder), Archive order). -->
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_order" targetNamespace="http://example.org/order">
+  <process id="Order" name="Order handling" isExecutable="false">
+    <startEvent id="Start">
+      <outgoing>f1</outgoing>
+    </startEvent>
+    <task id="A" name="Receive order">
+      <incoming>f1</incoming>
+      <outgoing>f2</outgoing>
+    </task>
+    <task id="B" name="Check stock">
+      <incoming>f3</incoming>
+      <outgoing>f5</outgoing>
+    </task>
+    <task id="C" name="Check credit">
+      <incoming>f4</incoming>
+      <outgoing>f6</outgoing>
+    </task>
+    <task id="D" name="Ship order">
+      <incoming>f8</incoming>
+      <outgoing>f10</outgoing>
+    </task>
+    <task id="E" name="Reject order">
+      <incoming>f9</incoming>
+      <outgoing>f11</outgoing>
+    </task>
+    <task id="F" name="Send invoice">
+      <incoming>f13</incoming>
+      <outgoing>f14</outgoing>
+    </task>
+    <task id="G" name="Send reminder">
+      <incoming>f15</incoming>
+      <outgoing>f16</outgoing>
+    </task>
+    <task id="H" name="Archive order">
+      <incoming>f17</incoming>
+      <outgoing>f18</outgoing>
+    </task>
+    <parallelGateway id="G_and_split">
+      <incoming>f2</incoming>
+      <outgoing>f3</outgoing>
+      <outgoing>f4</outgoing>
+    </parallelGateway>
+    <parallelGateway id="G_and_join">
+      <incoming>f5</incoming>
+      <incoming>f6</incoming>
+      <outgoing>f7</outgoing>
+    </parallelGateway>
+    <exclusiveGateway id="G_xor_split">
+      <incoming>f7</incoming>
+      <outgoing>f8</outgoing>
+      <outgoing>f9</outgoing>
+    </exclusiveGateway>
+    <exclusiveGateway id="G_xor_join">
+      <incoming>f10</incoming>
+      <incoming>f11</incoming>
+      <outgoing>f12</outgoing>
+    </exclusiveGateway>
+    <exclusiveGateway id="G_loop_join">
+      <incoming>f12</incoming>
+      <incoming>f16</incoming>
+      <outgoing>f13</outgoing>
+    </exclusiveGateway>
+    <exclusiveGateway id="G_loop_split">
+      <incoming>f14</incoming>
+      <outgoing>f15</outgoing>
+      <outgoing>f17</outgoing>
+    </exclusiveGateway>
+    <endEvent id="End">
+      <incoming>f18</incoming>
+    </endEvent>
+    <sequenceFlow id="f1" sourceRef="Start" targetRef="A"/>
+    <sequenceFlow id="f2" sourceRef="A" targetRef="G_and_split"/>
+    <sequenceFlow id="f3" sourceRef="G_and_split" targetRef="B"/>
+    <sequenceFlow id="f4" sourceRef="G_and_split" targetRef="C"/>
+    <sequenceFlow id="f5" sourceRef="B" targetRef="G_and_join"/>
+    <sequenceFlow id="f6" sourceRef="C" targetRef="G_and_join"/>
+    <sequenceFlow id="f7" sourceRef="G_and_join" targetRef="G_xor_split"/>
+    <sequenceFlow id="f8" sourceRef="G_xor_split" targetRef="D"/>
+    <sequenceFlow id="f9" sourceRef="G_xor_split" targetRef="E"/>
+    <sequenceFlow id="f10" sourceRef="D" targetRef="G_xor_join"/>
+    <sequenceFlow id="f11" sourceRef="E" targetRef="G_xor_join"/>
+    <sequenceFlow id="f12" sourceRef="G_xor_join" targetRef="G_loop_join"/>
+    <sequenceFlow id="f13" sourceRef="G_loop_join" targetRef="F"/>
+    <sequenceFlow id="f14" sourceRef="F" targetRef="G_loop_split"/>
+    <sequenceFlow id="f15" sourceRef="G_loop_split" targetRef="G"/>
+    <sequenceFlow id="f16" sourceRef="G" targetRef="G_loop_join"/>
+    <sequenceFlow id="f17" sourceRef="G_loop_split" targetRef="H"/>
+    <sequenceFlow id="f18" sourceRef="H" targetRef="End"/>
+  </process>
+  <bpmndi:BPMNDiagram id="Diagram_order">
+    <bpmndi:BPMNPlane id="Plane_order" bpmnElement="Order">
+      <bpmndi:BPMNShape id="Start_di" bpmnElement="Start"><dc:Bounds x="100" y="182" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="A_di" bpmnElement="A"><dc:Bounds x="180" y="160" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_and_split_di" bpmnElement="G_and_split"><dc:Bounds x="330" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="B_di" bpmnElement="B"><dc:Bounds x="430" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_di" bpmnElement="C"><dc:Bounds x="430" y="240" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_and_join_di" bpmnElement="G_and_join"><dc:Bounds x="580" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_xor_split_di" bpmnElement="G_xor_split"><dc:Bounds x="680" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_di" bpmnElement="D"><dc:Bounds x="780" y="80" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="E_di" bpmnElement="E"><dc:Bounds x="780" y="240" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_xor_join_di" bpmnElement="G_xor_join"><dc:Bounds x="930" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_loop_join_di" bpmnElement="G_loop_join"><dc:Bounds x="1030" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="F_di" bpmnElement="F"><dc:Bounds x="1130" y="160" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_loop_split_di" bpmnElement="G_loop_split"><dc:Bounds x="1280" y="175" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_di" bpmnElement="G"><dc:Bounds x="1130" y="300" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="H_di" bpmnElement="H"><dc:Bounds x="1380" y="160" width="100" height="80"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_di" bpmnElement="End"><dc:Bounds x="1530" y="182" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="f1_di" bpmnElement="f1"><di:waypoint x="136" y="200"/><di:waypoint x="180" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f2_di" bpmnElement="f2"><di:waypoint x="280" y="200"/><di:waypoint x="330" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f3_di" bpmnElement="f3"><di:waypoint x="355" y="175"/><di:waypoint x="355" y="120"/><di:waypoint x="430" y="120"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f4_di" bpmnElement="f4"><di:waypoint x="355" y="225"/><di:waypoint x="355" y="280"/><di:waypoint x="430" y="280"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f5_di" bpmnElement="f5"><di:waypoint x="530" y="120"/><di:waypoint x="605" y="120"/><di:waypoint x="605" y="175"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f6_di" bpmnElement="f6"><di:waypoint x="530" y="280"/><di:waypoint x="605" y="280"/><di:waypoint x="605" y="225"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f7_di" bpmnElement="f7"><di:waypoint x="630" y="200"/><di:waypoint x="680" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f8_di" bpmnElement="f8"><di:waypoint x="705" y="175"/><di:waypoint x="705" y="120"/><di:waypoint x="780" y="120"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f9_di" bpmnElement="f9"><di:waypoint x="705" y="225"/><di:waypoint x="705" y="280"/><di:waypoint x="780" y="280"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f10_di" bpmnElement="f10"><di:waypoint x="880" y="120"/><di:waypoint x="955" y="120"/><di:waypoint x="955" y="175"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f11_di" bpmnElement="f11"><di:waypoint x="880" y="280"/><di:waypoint x="955" y="280"/><di:waypoint x="955" y="225"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f12_di" bpmnElement="f12"><di:waypoint x="980" y="200"/><di:waypoint x="1030" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f13_di" bpmnElement="f13"><di:waypoint x="1080" y="200"/><di:waypoint x="1130" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f14_di" bpmnElement="f14"><di:waypoint x="1230" y="200"/><di:waypoint x="1280" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f15_di" bpmnElement="f15"><di:waypoint x="1305" y="225"/><di:waypoint x="1305" y="340"/><di:waypoint x="1230" y="340"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f16_di" bpmnElement="f16"><di:waypoint x="1130" y="340"/><di:waypoint x="1055" y="340"/><di:waypoint x="1055" y="225"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f17_di" bpmnElement="f17"><di:waypoint x="1330" y="200"/><di:waypoint x="1380" y="200"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f18_di" bpmnElement="f18"><di:waypoint x="1480" y="200"/><di:waypoint x="1530" y="200"/></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>
